@@ -13,6 +13,15 @@ export const placeOrder = async (data, client = 'web') => {
                 },
             }
         )
+
+        // Optional direct sync to Etimad Suite IMS
+        try {
+            const imsUrl = import.meta.env.VITE_ETIMAD_SUITE_URL;
+            if (imsUrl) {
+                axios.post(`${imsUrl}/api/storefront/etimadmart/orders`, data).catch(() => {});
+            }
+        } catch (_) {}
+
         return response?.data
     } catch (error) {
         console.log("Error in creating order", error)

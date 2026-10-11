@@ -189,6 +189,33 @@ const creatOrder = async (req, res) => {
 
     const savedOrder = await newOrder.save();
 
+    // Real-Time Bridge: Automatically sync order to Etimad Suite IMS Single Dashboard
+    try {
+      const imsApiUrl = process.env.ETIMAD_SUITE_API_URL || 'https://etimad-mart-api.onrender.com/api/storefront/etimadmart/orders';
+      const axiosLib = require('axios');
+      axiosLib.post(imsApiUrl, {
+        customer: {
+          name: shippingAddress.fullName || '',
+          phone: cleanMobile,
+          address: shippingAddress.streetAddress || '',
+          city: shippingAddress.city || '',
+          province: 'Punjab',
+        },
+        items: cartSummary.map((item) => ({
+          productId: item.productId || item.product || item._id,
+          name: item.title || 'Online Item',
+          quantity: Number(item.count || 1),
+          unitPrice: Number(item.price || 0),
+        })),
+        shippingFee: Number(deliveryCharges || 0),
+        discount: Number(discountAmount || 0),
+        paymentMethod: 'cod',
+        customerNotes: `Synced from etimadmart.com (ShortID #${orderShortId})`,
+      }).catch((err) => console.warn('Non-blocking Etimad Suite IMS bridge notice:', err.message));
+    } catch (imsErr) {
+      console.warn('Etimad Suite IMS bridge sync notice:', imsErr.message);
+    }
+
     // Increment coupon usage if applied (best-effort, do not block response)
     if (couponCode) {
       try {
