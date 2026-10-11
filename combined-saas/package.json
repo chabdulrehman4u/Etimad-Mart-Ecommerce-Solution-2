@@ -1,0 +1,13 @@
+{
+  "name": "etimad-business-suite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix storefront/frontend run build && npm --prefix inventory/frontend run build",
+    "build:vercel": "npm run build && node scripts/package-vercel.mjs",
+    "package:vercel": "node scripts/package-vercel.mjs",
+    "start": "node gateway.mjs",
+    "start:local": "node scripts/start-local.mjs",
+    "test": "node --test test/gateway.test.mjs"
+  }
+}

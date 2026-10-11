@@ -33,3 +33,6 @@ yarn-error.log*
 .vscode/
 .idea/
 Thumbs.db
+
+# Local recovery snapshots (include private configuration)
+.integration-backups/

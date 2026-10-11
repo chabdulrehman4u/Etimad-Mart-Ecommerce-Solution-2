@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --prefix storefront/frontend && npm ci --prefix inventory/frontend",
+  "buildCommand": "npm run build:vercel"
+}
