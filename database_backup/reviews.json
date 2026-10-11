@@ -1,0 +1,320 @@
+[
+  {
+    "_id": "67a33433ba2a25a40e9d5538",
+    "productSlug": "markhor-cap",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "👍👍👍👍👍👍",
+    "rating": 1,
+    "createdAt": "2025-02-05T09:49:39.620Z",
+    "updatedAt": "2025-02-05T09:49:39.620Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a335dff1e815c48e61b9b5",
+    "productSlug": "socks-for-children",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "Not too good.",
+    "rating": 2,
+    "createdAt": "2025-02-05T09:56:47.878Z",
+    "updatedAt": "2025-02-05T09:56:47.878Z",
+    "__v": 0
+  },
+  {
+    "_id": "67b995b44b571e12c55958ea",
+    "productSlug": "test-product",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "nice",
+    "rating": 2,
+    "createdAt": "2025-02-22T09:15:32.230Z",
+    "updatedAt": "2025-02-22T09:15:32.230Z",
+    "__v": 0
+  },
+  {
+    "_id": "67b997dc4b571e12c55959c5",
+    "productSlug": "test-product",
+    "reviewerId": "677e4cd3210d680261233f9c",
+    "email": "hello@gmail.com",
+    "reviewText": "good",
+    "rating": 1,
+    "createdAt": "2025-02-22T09:24:44.067Z",
+    "updatedAt": "2025-02-22T09:24:44.067Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a3362ef1e815c48e61ba72",
+    "productSlug": "vgr-071-hair-trimmer",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "Well done good job.",
+    "rating": 5,
+    "createdAt": "2025-02-05T09:58:06.954Z",
+    "updatedAt": "2025-02-05T09:58:06.954Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a333f7ba2a25a40e9d5524",
+    "productSlug": "markhor-cap",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "Yeah its nice.",
+    "rating": 3,
+    "createdAt": "2025-02-05T09:48:39.755Z",
+    "updatedAt": "2025-02-05T09:48:39.755Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a3380999e7b4ccce5e349d",
+    "productSlug": "tea-tree-facewash",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "its good.",
+    "rating": 3,
+    "createdAt": "2025-02-05T10:06:01.913Z",
+    "updatedAt": "2025-02-05T10:06:01.913Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a597306846bc5c29e56747",
+    "productSlug": "winter-caps",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "nice",
+    "rating": 4,
+    "createdAt": "2025-02-07T05:16:32.346Z",
+    "updatedAt": "2025-02-07T05:16:32.346Z",
+    "__v": 0
+  },
+  {
+    "_id": "67da9646a0fbb759584aa1fc",
+    "productSlug": "tea-tree-facewash",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "good",
+    "rating": 5,
+    "createdAt": "2025-03-19T10:02:46.330Z",
+    "updatedAt": "2025-03-19T10:02:46.330Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a33397041ac8e08e64676e",
+    "productSlug": "markhor-cap",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "Its good product",
+    "rating": 5,
+    "createdAt": "2025-02-05T09:47:03.682Z",
+    "updatedAt": "2025-02-05T09:47:03.682Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a335c6f1e815c48e61b96b",
+    "productSlug": "armani-shirts",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "its good thanks",
+    "rating": 3,
+    "createdAt": "2025-02-05T09:56:22.910Z",
+    "updatedAt": "2025-02-05T09:56:22.910Z",
+    "__v": 0
+  },
+  {
+    "_id": "67a335b4f1e815c48e61b921",
+    "productSlug": "leather-belt",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "Nice.",
+    "rating": 4,
+    "createdAt": "2025-02-05T09:56:04.647Z",
+    "updatedAt": "2025-02-05T09:56:04.647Z",
+    "__v": 0
+  },
+  {
+    "_id": "68031f4f2e10d241b12c02fe",
+    "productSlug": "buy-the-north-face-color-block-t-shirt-for-men-online",
+    "reviewerId": "68031f0c2e10d241b12c0297",
+    "email": "dummy@gmail.com",
+    "reviewText": "It's a good product",
+    "rating": 5,
+    "createdAt": "2025-04-19T03:58:07.735Z",
+    "updatedAt": "2025-04-19T03:58:07.735Z",
+    "__v": 0
+  },
+  {
+    "_id": "68159c099911356d40c3a8d5",
+    "productSlug": "markhor-cap-for-men-premium-quality-and-adjustable",
+    "reviewerId": "677ba4d775719e24de05985e",
+    "email": "test@gmail.com",
+    "reviewText": "nice product 👍👍👍👍.",
+    "rating": 5,
+    "createdAt": "2025-05-03T04:31:05.598Z",
+    "updatedAt": "2025-05-03T04:31:05.598Z",
+    "__v": 0
+  },
+  {
+    "_id": "68529f4ffefa14ccd5477adb",
+    "productSlug": "markhor-cap-for-men",
+    "reviewerId": "677e4cd3210d680261233f9c",
+    "email": "hello@gmail.com",
+    "reviewText": "Nice Cap. I liked it. Recommended!",
+    "rating": 5,
+    "createdAt": "2025-06-18T11:13:19.638Z",
+    "updatedAt": "2025-06-18T11:13:19.638Z",
+    "__v": 0
+  },
+  {
+    "_id": "685e75a4b05d2a4b2ae48896",
+    "productSlug": "vgr-956-hair-trimmer-for-men",
+    "reviewerId": "684a618075beac7ab784d9e4",
+    "email": "rmrashid4u@gmail.com",
+    "reviewText": "bahi jaan machine use kr li thanks alot pesy zya ni hua. bhot zbrdst chez h bhot shukria bhi chez achi mily to dil kush o jta h.jo bahi lena chata h lay lian.yh am market se ni milti compni ki chez h",
+    "rating": 5,
+    "createdAt": "2025-06-27T10:42:44.205Z",
+    "updatedAt": "2025-06-27T10:42:44.205Z",
+    "__v": 0
+  },
+  {
+    "_id": "685e76ebb05d2a4b2ae48d64",
+    "productSlug": "vgr-956-hair-trimmer-for-men",
+    "reviewerId": "685e768ab05d2a4b2ae48b3f",
+    "email": "crickethit60@gmail.com",
+    "reviewText": "what a amazing machine same as looking in pictures",
+    "rating": 5,
+    "createdAt": "2025-06-27T10:48:11.397Z",
+    "updatedAt": "2025-06-27T10:48:11.397Z",
+    "__v": 0
+  },
+  {
+    "_id": "6881d876c2fddd1306155cf2",
+    "productSlug": "original-vintage-metal-body-t9-hair-trimmer-for-men",
+    "reviewerId": "6881d80dc2fddd1306155a66",
+    "email": "wakaifshahzad23@gmail.com",
+    "reviewText": "Main ne T9 trimmer kuch haftay pehle order kiya tha, aur honestly kehna parega ke yeh mere expectations se kaafi behtar nikla.",
+    "rating": 5,
+    "images": [
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753340019/product-images/v8ttuadsohfcpdvcjrw3.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753340020/product-images/wgph1ve6aqbjzvkl682a.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753340020/product-images/v2kecdahqbydvnob89ml.jpg"
+    ],
+    "createdAt": "2025-07-24T06:53:42.163Z",
+    "updatedAt": "2025-07-24T06:53:42.163Z",
+    "__v": 0
+  },
+  {
+    "_id": "689339938f78c0f54033aa86",
+    "productSlug": "original-vintage-metal-body-t9-hair-trimmer-for-men",
+    "reviewerId": "689338d58f78c0f54033a699",
+    "email": "ha3840273@gmail.com",
+    "reviewText": "Yeh trimmer bohat acha hai. Mein ne isay use kiya aur yeh waqai lajawab nikla. Mein sab ko suggest karta hoon ke yeh asli aur acha T9 Trimmer hai.",
+    "rating": 5,
+    "images": [
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754478985/product-images/fp5klcsa7liuynhbiwe6.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754478994/product-images/hik4iba6g18rxttshufp.jpg"
+    ],
+    "createdAt": "2025-08-06T11:16:35.580Z",
+    "updatedAt": "2025-08-06T11:16:35.580Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ce510af8db2e4e99d7f27b",
+    "productSlug": "electric-kids-baby-bottle-feeder-warmer",
+    "reviewerId": "68cd430af8db2e4e99d6a669",
+    "email": "sakinamukhtar887@gmail.com",
+    "reviewText": "Good product ",
+    "rating": 5,
+    "images": [],
+    "createdAt": "2025-09-20T07:00:26.554Z",
+    "updatedAt": "2025-09-20T07:00:26.554Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ce532cf8db2e4e99d80939",
+    "productSlug": "electric-kids-baby-bottle-feeder-warmer",
+    "reviewerId": "68cd430af8db2e4e99d6a669",
+    "email": "sakinamukhtar887@gmail.com",
+    "reviewText": "Good product ",
+    "rating": 3,
+    "images": [],
+    "createdAt": "2025-09-20T07:09:32.532Z",
+    "updatedAt": "2025-09-20T07:09:32.532Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ce53adf8db2e4e99d818e0",
+    "productSlug": "electric-kids-baby-bottle-feeder-warmer",
+    "reviewerId": "68cd430af8db2e4e99d6a669",
+    "email": "sakinamukhtar887@gmail.com",
+    "reviewText": "Good ",
+    "rating": 2,
+    "images": [],
+    "createdAt": "2025-09-20T07:11:41.754Z",
+    "updatedAt": "2025-09-20T07:11:41.754Z",
+    "__v": 0
+  },
+  {
+    "_id": "68e8b0b94eab6bd8b14f2e75",
+    "productSlug": "daling-dl-9218-3-in-1-multifunction-grooming-kit-shaver-and-nose-trimmer",
+    "reviewerId": "68afe0f666874e9bedd5a277",
+    "email": "muhammadbilalmahar308@gmail.com",
+    "reviewText": "Highly recommended for anyone looking for a reliable and affordable grooming kit that covers all your needs in one device",
+    "rating": 5,
+    "images": [
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760080054/product-images/dsz18msss3lbwvbpd97q.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760080055/product-images/ez56kilw3bldxmvwpjuj.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760080057/product-images/pv6uro9gqhqxzvu3utsh.jpg"
+    ],
+    "createdAt": "2025-10-10T07:07:37.867Z",
+    "updatedAt": "2025-10-10T07:07:37.867Z",
+    "__v": 0
+  },
+  {
+    "_id": "68e8fa34b886f07749660c42",
+    "productSlug": "jawa-jw-812-3-in-1-digital-grooming-kit",
+    "reviewerId": "688dfc54b96f8f2770ec2ba1",
+    "email": "test@gmail.com",
+    "reviewText": "Good product and timely arrived . Thank you etimad. 👍👍",
+    "rating": 5,
+    "images": [
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760098862/product-images/dpi0kcmnvcu4zkcaxucx.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760098865/product-images/ascyha5d9ffchmpuk8z2.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760098867/product-images/hawrk2yqhhp6ddoskkkv.jpg"
+    ],
+    "createdAt": "2025-10-10T12:21:08.316Z",
+    "updatedAt": "2025-10-10T12:21:08.316Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ea00f8b886f07749670415",
+    "productSlug": "kemei-km-6330-3-in-1-grooming-kit-for-men-hair-trimmer",
+    "reviewerId": "6863b5306df01938047b3b10",
+    "email": "sajidgul325@gmail.com",
+    "reviewText": "Today I received my parcel. It was delivered timely. Product was amazing and mark my expectations. Thank you etimad mart",
+    "rating": 5,
+    "images": [
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760166134/product-images/duoicgfzoqfs9ffbsi6m.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760166136/product-images/pauusy67lurcb9yr3ytl.jpg"
+    ],
+    "createdAt": "2025-10-11T07:02:16.927Z",
+    "updatedAt": "2025-10-11T07:02:16.927Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ee3bf3b886f077496d0690",
+    "productSlug": "jawa-jw-812-3-in-1-digital-grooming-kit",
+    "reviewerId": "68ee3bb4b886f077496d0616",
+    "email": "bscs432@gmail.com",
+    "reviewText": "I have received my parcel. It was packed with great care and precision. The shaving machine is of excellent quality — I’m truly impressed by it.",
+    "rating": 5,
+    "images": [
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760443373/product-images/z6qjwocqduperimr35ge.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760443374/product-images/tx2p9vzp3ulpjzpos5xy.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760443376/product-images/fnvg5eohl4ryi0dlpayq.jpg",
+      "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760443378/product-images/slpgssfh5ariktn86xln.jpg"
+    ],
+    "createdAt": "2025-10-14T12:02:59.772Z",
+    "updatedAt": "2025-10-14T12:02:59.772Z",
+    "__v": 0
+  }
+]

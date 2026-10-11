@@ -1,0 +1,39 @@
+[
+  {
+    "_id": "688c4588f840df59ca89c6e2",
+    "title": "Azadi sale",
+    "content": "Everything 50% OFF – Today Only!\r\nDon't miss your chance to grab your favorites at HALF the price.\r\n🛍️ Limited time. Limited stock. Shop now!",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754043979/product-images/brwqsrksu2xu4iuqqmym.webp",
+    "imagePublicId": "product-images/brwqsrksu2xu4iuqqmym",
+    "productLink": "https://etimadmart.com/product/kemei-km-6558-3-in-1-electric-hair-clipper-and-grooming-kit",
+    "buttonText": "Shop Now",
+    "isActive": false,
+    "displaySettings": {
+      "delay": 1000,
+      "frequency": "once",
+      "showOnMobile": true,
+      "showOnDesktop": true
+    },
+    "targeting": {
+      "showOnPages": [
+        "home",
+        "product",
+        "shop",
+        "category",
+        "search"
+      ],
+      "excludePages": [],
+      "userType": "all"
+    },
+    "analytics": {
+      "impressions": 178,
+      "clicks": 4,
+      "dismissals": 68
+    },
+    "startDate": "2025-08-02T00:00:00.000Z",
+    "endDate": "2025-08-04T00:00:00.000Z",
+    "createdAt": "2025-08-01T04:41:44.101Z",
+    "updatedAt": "2025-08-02T05:36:48.008Z",
+    "__v": 0
+  }
+]

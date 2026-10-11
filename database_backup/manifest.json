@@ -1,0 +1,127 @@
+{
+  "exportedAt": "2026-08-29T05:46:42.077Z",
+  "databaseName": "my-comm",
+  "totalCollections": 24,
+  "collections": {
+    "notifications": {
+      "count": 1869,
+      "file": "notifications.json",
+      "sizeBytes": 1092660
+    },
+    "products": {
+      "count": 313,
+      "file": "products.json",
+      "sizeBytes": 2931416
+    },
+    "carts": {
+      "count": 228,
+      "file": "carts.json",
+      "sizeBytes": 135351
+    },
+    "brands": {
+      "count": 19,
+      "file": "brands.json",
+      "sizeBytes": 7138
+    },
+    "tags": {
+      "count": 3,
+      "file": "tags.json",
+      "sizeBytes": 525
+    },
+    "popups": {
+      "count": 1,
+      "file": "popups.json",
+      "sizeBytes": 1210
+    },
+    "orders": {
+      "count": 254,
+      "file": "orders.json",
+      "sizeBytes": 250762
+    },
+    "blogs": {
+      "count": 4,
+      "file": "blogs.json",
+      "sizeBytes": 56665
+    },
+    "footers": {
+      "count": 1,
+      "file": "footers.json",
+      "sizeBytes": 2296
+    },
+    "productviews": {
+      "count": 9250,
+      "file": "productviews.json",
+      "sizeBytes": 2988751
+    },
+    "reviews": {
+      "count": 26,
+      "file": "reviews.json",
+      "sizeBytes": 11694
+    },
+    "colorsettings": {
+      "count": 1,
+      "file": "colorsettings.json",
+      "sizeBytes": 354
+    },
+    "banners": {
+      "count": 2,
+      "file": "banners.json",
+      "sizeBytes": 854
+    },
+    "subcategories": {
+      "count": 9,
+      "file": "subcategories.json",
+      "sizeBytes": 5616
+    },
+    "pagelayouts": {
+      "count": 0,
+      "file": "pagelayouts.json",
+      "sizeBytes": 2
+    },
+    "dynamicpages": {
+      "count": 7,
+      "file": "dynamicpages.json",
+      "sizeBytes": 50489
+    },
+    "users": {
+      "count": 19,
+      "file": "users.json",
+      "sizeBytes": 7314
+    },
+    "sitevisits": {
+      "count": 15504,
+      "file": "sitevisits.json",
+      "sizeBytes": 6675511
+    },
+    "coupons": {
+      "count": 1,
+      "file": "coupons.json",
+      "sizeBytes": 488
+    },
+    "logos": {
+      "count": 1,
+      "file": "logos.json",
+      "sizeBytes": 356
+    },
+    "categories": {
+      "count": 14,
+      "file": "categories.json",
+      "sizeBytes": 7883
+    },
+    "redirects": {
+      "count": 39,
+      "file": "redirects.json",
+      "sizeBytes": 11940
+    },
+    "counters": {
+      "count": 2,
+      "file": "counters.json",
+      "sizeBytes": 118
+    },
+    "topbars": {
+      "count": 2,
+      "file": "topbars.json",
+      "sizeBytes": 425
+    }
+  }
+}

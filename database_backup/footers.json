@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "6878e2e773c2f56dfda35580",
+    "__v": 0,
+    "aboutText": "Shopping Karain Etimad K Sath",
+    "contactInfo": {
+      "address": "Zahir Pir, Rahim Yar Khan",
+      "whatsapp": "+923071111832",
+      "email": "info@etimadmart.com"
+    },
+    "copyright": "Etimad Mart © 2025. All Rights Reserved.",
+    "createdAt": "2025-07-17T11:47:51.100Z",
+    "logoUrl": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759575787/product-images/l17gxqrn1zmxa0uyyctx.webp",
+    "quickLinks": [
+      {
+        "label": "About Us",
+        "url": "https://etimadmart.com/about",
+        "_id": "6878e2e7a0708e4d8a75719c"
+      },
+      {
+        "label": "Blogs",
+        "url": "https://etimadmart.com/blogs",
+        "_id": "6878e2e7a0708e4d8a75719d"
+      },
+      {
+        "label": "Terms and Conditions",
+        "url": "https://etimadmart.com/terms-and-conditions",
+        "_id": "6878e2e7a0708e4d8a75719e"
+      },
+      {
+        "label": "Privacy Policy",
+        "url": "https://etimadmart.com/privacy-policy",
+        "_id": "6879ed390103cba3e0b18923"
+      },
+      {
+        "label": "Shipping Policy",
+        "url": "https://etimadmart.com/shipping-policy",
+        "_id": "6879ed390103cba3e0b18924"
+      },
+      {
+        "label": "Return Policy",
+        "url": "https://etimadmart.com/return-policy",
+        "_id": "6879ed390103cba3e0b18925"
+      },
+      {
+        "label": "Contact Us",
+        "url": "https://etimadmart.com/contact-us",
+        "_id": "688dfcbdb96f8f2770ec339a"
+      },
+      {
+        "label": "Shop",
+        "url": "https://etimadmart.com/shop",
+        "_id": "69269d218b6010b246df19ab"
+      }
+    ],
+    "socialLinks": [
+      {
+        "icon": "facebook",
+        "url": "https://www.facebook.com/EtimadMart",
+        "_id": "6878e2e7a0708e4d8a75719f"
+      },
+      {
+        "icon": "instagram",
+        "url": "https://instagram.com/etimad_mart",
+        "_id": "6878e2e7a0708e4d8a7571a0"
+      },
+      {
+        "icon": "tiktok",
+        "url": "https://www.tiktok.com/@etimaadmart",
+        "_id": "6878e2e7a0708e4d8a7571a1"
+      },
+      {
+        "icon": "youtube",
+        "url": "https://www.youtube.com/@etimadmart",
+        "_id": "689ec7a75f4d61beab30deac"
+      }
+    ],
+    "updatedAt": "2025-11-26T06:24:59.071Z"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "6809e0e1500e1a081cf6a9f7",
+    "name": "pants and trousers",
+    "category": "680b1388517cca6019acac84",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745477856/product-images/idpw2xhvwokit4vimtlo.webp",
+    "imagePublicId": "product-images/idpw2xhvwokit4vimtlo",
+    "createdAt": "2025-04-24T06:57:37.039Z",
+    "updatedAt": "2025-08-06T11:39:48.028Z",
+    "slug": "pants-and-trousers",
+    "__v": 0,
+    "metaDescription": "Men's pants and trousers: find stylish, comfortable, and durable options including casual, formal, slim-fit, and cotton trousers perfect for every occasion."
+  },
+  {
+    "_id": "6809e40d500e1a081cf6abeb",
+    "name": "markhor cap",
+    "category": "6809dcdb21202118cf1a7003",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745478669/product-images/xixjzb0lyhdryvl5sdxq.png",
+    "imagePublicId": "product-images/xixjzb0lyhdryvl5sdxq",
+    "createdAt": "2025-04-24T07:11:09.593Z",
+    "updatedAt": "2025-08-06T11:30:35.815Z",
+    "slug": "markhor-cap",
+    "__v": 0,
+    "metaDescription": "Markhor Caps– premium quality cotton caps with adjustable straps, perfect for men seeking comfort and a trendy look. Ideal for casual wear and outdoor use."
+  },
+  {
+    "_id": "680b023c093e5f32377614c7",
+    "name": "nail tools",
+    "category": "680b01ce093e5f3237761482",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745551933/product-images/ttwyvsiqtpkbbyyod6gc.jpg",
+    "imagePublicId": "product-images/ttwyvsiqtpkbbyyod6gc",
+    "createdAt": "2025-04-25T03:32:12.042Z",
+    "updatedAt": "2025-08-06T11:33:04.303Z",
+    "slug": "nail-tools",
+    "__v": 0,
+    "metaDescription": "Nail tools for nail care and grooming. Find high-quality nail clippers, files, cuticle pushers, buffers, and manicure sets perfect for salon and home use."
+  },
+  {
+    "_id": "680b13a8517cca6019acaca0",
+    "name": "t-shirts",
+    "category": "680b1388517cca6019acac84",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745556393/product-images/a52aoeztkwefjiziyham.webp",
+    "imagePublicId": "product-images/a52aoeztkwefjiziyham",
+    "createdAt": "2025-04-25T04:46:32.375Z",
+    "updatedAt": "2025-08-02T11:37:56.126Z",
+    "slug": "t-shirts",
+    "__v": 0,
+    "metaDescription": "A wide variety of premium quality top brands t-shirts for men and women, featuring trendy designs, vibrant colors, and soft fabrics perfect for casual wear."
+  },
+  {
+    "_id": "685cf2f0abf3299aa7842ed7",
+    "name": "henna stencils stickers",
+    "category": "685cf2b1abf3299aa7842e69",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1750921966/product-images/d49cszys1dg6j7rnrpfb.jpg",
+    "imagePublicId": "product-images/d49cszys1dg6j7rnrpfb",
+    "createdAt": "2025-06-26T07:12:48.356Z",
+    "updatedAt": "2025-08-02T09:22:49.099Z",
+    "slug": "henna-stencils-stickers",
+    "__v": 0,
+    "metaDescription": "Shop Henna Stencil Stickers in Pakistan – easy‑to‑use mehndi stencil sheets & tattoo‑style temporary stickers for bridal, hand & foot designs at EtimadMart."
+  },
+  {
+    "_id": "685cf396abf3299aa7842ede",
+    "name": "henna tattoo stickers",
+    "category": "685cf2b1abf3299aa7842e69",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754131091/product-images/d1hdqjxvhlkgykfpkmbs.png",
+    "imagePublicId": "product-images/d1hdqjxvhlkgykfpkmbs",
+    "createdAt": "2025-06-26T07:15:34.580Z",
+    "updatedAt": "2025-08-02T10:38:11.495Z",
+    "slug": "henna-tattoo-stickers",
+    "__v": 0,
+    "metaDescription": "Shop temporary waterproof henna tattoo stickers for women - Arabic & tribal mehndi designs, easy-apply high-quality body art for festivals & occasions."
+  },
+  {
+    "_id": "688de45bee708376f0ee6121",
+    "name": "watches",
+    "category": "680b01ce093e5f3237761482",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754129498/product-images/wsk2bobh6dcoofamypdc.webp",
+    "imagePublicId": "product-images/wsk2bobh6dcoofamypdc",
+    "metaDescription": "Shop trending men's & women's watches in Pakistan: smartwatches, analog & digital sport, stainless steel, leather & water‑resistant timepieces—top brands& deals",
+    "createdAt": "2025-08-02T10:11:39.217Z",
+    "updatedAt": "2025-08-02T10:11:39.217Z",
+    "slug": "watches",
+    "__v": 0
+  },
+  {
+    "_id": "68ad542cdfda05baa6bdacd4",
+    "name": "men's shaver & trimmer",
+    "category": "6809daf821202118cf1a6f68",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756189739/product-images/fqvkieuzmt6tiyfupyqt.webp",
+    "imagePublicId": "product-images/fqvkieuzmt6tiyfupyqt",
+    "metaDescription": "Men's shavers and trimmers designed for a smooth, precise grooming experience. Find the perfect device for shaving, trimming, and styling your beard and hair.",
+    "createdAt": "2025-08-26T06:29:00.339Z",
+    "updatedAt": "2025-08-26T06:29:00.339Z",
+    "slug": "mens-shaver-and-trimmer",
+    "__v": 0
+  },
+  {
+    "_id": "68ad54cbdfda05baa6bdad0a",
+    "name": "women's shaver & trimmer",
+    "category": "6809daf821202118cf1a6f68",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756189899/product-images/laei8e3fg63y8iyrspmj.webp",
+    "imagePublicId": "product-images/laei8e3fg63y8iyrspmj",
+    "metaDescription": "Women's shavers and trimmers designed for gentle, smooth, and precise hair removal. Achieve flawless grooming and styling with tools made for your unique needs",
+    "createdAt": "2025-08-26T06:31:39.973Z",
+    "updatedAt": "2025-08-26T06:31:39.973Z",
+    "slug": "womens-shaver-and-trimmer",
+    "__v": 0
+  }
+]

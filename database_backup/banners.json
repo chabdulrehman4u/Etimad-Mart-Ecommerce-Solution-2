@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "69033d85ac465818877be046",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761896209/banners/tsyuzulq2tg3y7aumffm.webp",
+    "imagePublicId": "banners/tsyuzulq2tg3y7aumffm",
+    "link": "https://etimadmart.com/brand/vgr",
+    "isActive": true,
+    "alt": "trimmer banner",
+    "createdAt": "2025-10-30T10:27:17.962Z",
+    "updatedAt": "2025-10-31T07:36:50.847Z",
+    "__v": 0
+  },
+  {
+    "_id": "69033da6ac465818877be05c",
+    "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761896226/banners/ljzk0vyzepsx3silbr8o.webp",
+    "imagePublicId": "banners/ljzk0vyzepsx3silbr8o",
+    "link": "https://etimadmart.com/category/hair-styling-tools",
+    "isActive": true,
+    "alt": "straightner banner",
+    "createdAt": "2025-10-30T10:27:50.310Z",
+    "updatedAt": "2025-10-31T07:37:07.482Z",
+    "__v": 0
+  }
+]

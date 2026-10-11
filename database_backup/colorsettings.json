@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "688b1d965bc64a3b6d777012",
+    "primary": "#000000",
+    "secondary": "#FD9422",
+    "main": "#02076C",
+    "accent": "#F59728",
+    "success": "#10B981",
+    "error": "#EF4444",
+    "warning": "#F59E0B",
+    "info": "#3B82F6",
+    "createdAt": "2025-07-31T07:39:02.453Z",
+    "updatedAt": "2025-09-23T05:43:12.550Z",
+    "__v": 0
+  }
+]

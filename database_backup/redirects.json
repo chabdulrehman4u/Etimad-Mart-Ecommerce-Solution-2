@@ -1,0 +1,392 @@
+[
+  {
+    "_id": "687a4cbe3bb8d9f955c61205",
+    "from": "test-slug-redirection",
+    "to": "/category/tracksuits",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-07-18T13:31:42.177Z",
+    "updatedAt": "2025-07-18T13:31:42.177Z",
+    "__v": 0
+  },
+  {
+    "_id": "68836ab699a893562576e351",
+    "from": "gemei-gm-6050-professional-hair-and-beard-trimmer-cordless-rechargeable-with-12-length-settings-image-2-gemei-gm-6050-professional-hair-and-beard-trimmer-cordless-rechargeable-with-12-length-settings-image-3-gemei-gm-6050-professional-hair-and-beard-trimmer-cordless-rechargeable-with-12-length-settings-image-4-gemei-gm-6050-professional-hair-and-beard-trimmer-cordless-rechargeable-with-12-length-settings",
+    "to": "/category/trimmers-and-shaver",
+    "count": 4,
+    "type": "product",
+    "createdAt": "2025-07-25T11:29:58.239Z",
+    "updatedAt": "2026-01-14T20:49:50.883Z",
+    "__v": 0
+  },
+  {
+    "_id": "688b3c41d5908de7d2f49645",
+    "from": "daling-dl-1631-full-transparent-body",
+    "to": "/category/trimmers-and-shavers",
+    "count": 47,
+    "type": "product",
+    "createdAt": "2025-07-31T09:49:53.656Z",
+    "updatedAt": "2026-02-15T06:03:42.239Z",
+    "__v": 0
+  },
+  {
+    "_id": "688b5272d5908de7d2f4d11f",
+    "from": "vgr-v-081-cordless-hair-trimmer-with-t-blades-professional-rechargeable-beard-and-hair-clipper-for-men",
+    "to": "/category/trimmers-and-shavers",
+    "count": 1,
+    "type": "product",
+    "createdAt": "2025-07-31T11:24:34.834Z",
+    "updatedAt": "2025-07-31T11:24:43.138Z",
+    "__v": 0
+  },
+  {
+    "_id": "68918b6aee708376f0f09037",
+    "from": "kemei-km-3024-professional-hair-clipper-precision-grooming-for-home-and-salon-use",
+    "to": "/category/trimmers-and-shavers",
+    "count": 7,
+    "type": "product",
+    "createdAt": "2025-08-05T04:41:14.222Z",
+    "updatedAt": "2025-12-14T09:12:40.460Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891a67be81c852f9ebeccdd",
+    "from": "kemei-km2016-wetdry-cordless-foil-shaver-for-men",
+    "to": "/category/trimmers-and-shavers",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-08-05T06:36:43.108Z",
+    "updatedAt": "2025-08-05T06:36:43.108Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891ac86e81c852f9ebf00cc",
+    "from": "kemei-km-189a-rechargeable-electric-epilator",
+    "to": "/category/trimmers-and-shavers",
+    "count": 38,
+    "type": "product",
+    "createdAt": "2025-08-05T07:02:30.773Z",
+    "updatedAt": "2026-01-13T19:30:05.699Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891b5a68f78c0f54033024a",
+    "from": "vgr-v-366-3-in-1-cordless-beard-shaver-for-men",
+    "to": "/category/trimmers-and-shavers",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-08-05T07:41:26.286Z",
+    "updatedAt": "2025-08-05T07:41:26.286Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891d2358f78c0f540331b56",
+    "from": "gr-v-282-adjustable-hair-cutting-machine-for-barber-use",
+    "to": "/category/trimmers-and-shavers",
+    "count": 2,
+    "type": "product",
+    "createdAt": "2025-08-05T09:43:17.167Z",
+    "updatedAt": "2025-08-05T09:43:45.600Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891e5728f78c0f540332faf",
+    "from": "vgr-v732-3in1-epilator-facial-body-and-bikini-trimmer",
+    "to": "/category/trimmers-and-shavers",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-08-05T11:05:22.633Z",
+    "updatedAt": "2025-08-05T11:05:22.633Z",
+    "__v": 0
+  },
+  {
+    "_id": "68934495287d0798fa692749",
+    "from": "test-slug",
+    "to": "/category/beauty-and-personal-care",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-08-06T12:03:33.172Z",
+    "updatedAt": "2025-08-06T12:03:33.172Z",
+    "__v": 0
+  },
+  {
+    "_id": "6894598a8f78c0f540347176",
+    "from": "dingling-rf-627-electric-hair-clipper-or-usb-rechargeable-trimme",
+    "to": "/category/trimmers-and-shavers",
+    "count": 13,
+    "type": "product",
+    "createdAt": "2025-08-07T07:45:14.981Z",
+    "updatedAt": "2025-12-13T08:25:03.797Z",
+    "__v": 0
+  },
+  {
+    "_id": "689ac3de5f4d61beab2f1d65",
+    "from": "kemei-km-5031-11-in-1-grooming-kit-or-perfect-for-all-your-grooming-needs",
+    "to": "/category/grooming",
+    "count": 51,
+    "type": "product",
+    "createdAt": "2025-08-12T04:32:30.013Z",
+    "updatedAt": "2026-01-13T17:16:23.525Z",
+    "__v": 0
+  },
+  {
+    "_id": "689c2ae85f4d61beab2fe6a0",
+    "from": "usb-360-flexible-arc-lighter-with-led-display-windproof",
+    "to": "/category/kitchen-items",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-08-13T06:04:24.434Z",
+    "updatedAt": "2025-08-13T06:04:24.434Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a4093a34560e9b4294c3cf",
+    "from": "kemei-km-6330-3-in-1-grooming-kit",
+    "to": "/category/trimmers-and-shavers",
+    "count": 21,
+    "type": "product",
+    "createdAt": "2025-08-19T05:18:50.488Z",
+    "updatedAt": "2025-12-14T09:41:08.985Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ad41dddfda05baa6bd2698",
+    "from": "kemei-km-2068-2-in-1-shaver-and-epilator-or-versatile-hair-removal-for-smooth-skin",
+    "to": "/category/trimmers-and-shavers",
+    "count": 18,
+    "type": "product",
+    "createdAt": "2025-08-26T05:10:53.485Z",
+    "updatedAt": "2025-12-13T23:24:26.757Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ad50e2dfda05baa6bd9e7c",
+    "from": "gemei-gm-6050-professional-hair-and-beard-trimmer",
+    "to": "/category/trimmers-and-shavers",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-08-26T06:14:58.035Z",
+    "updatedAt": "2025-08-26T06:14:58.035Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ad5e55dfda05baa6be324a",
+    "from": "kemei-km-1015-the-ultimate-10-in-1-grooming-kit-for-the-modern-man-and-women",
+    "to": "/category/trimmers-and-shavers",
+    "count": 14,
+    "type": "product",
+    "createdAt": "2025-08-26T07:12:21.120Z",
+    "updatedAt": "2025-10-04T10:25:58.140Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ad5e87dfda05baa6be32d7",
+    "from": "kemei-km-600-11-in-1-super-grooming-kit-or-ideal-for-home-or-salon-use",
+    "to": "/category/grooming",
+    "count": 17,
+    "type": "product",
+    "createdAt": "2025-08-26T07:13:11.568Z",
+    "updatedAt": "2025-12-12T23:14:09.221Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ad5e9adfda05baa6be3306",
+    "from": "kemei-km-6619-nose-and-ear-hair-trimmer-for-unisex-or-effortless-hair-removal",
+    "to": "/category/trimmers-and-shavers",
+    "count": 18,
+    "type": "product",
+    "createdAt": "2025-08-26T07:13:30.784Z",
+    "updatedAt": "2025-12-14T08:24:51.788Z",
+    "__v": 0
+  },
+  {
+    "_id": "68adf4aa067e09613a4e4a18",
+    "from": "test",
+    "to": "/category/caps-and-hats",
+    "count": 13,
+    "type": "product",
+    "createdAt": "2025-08-26T17:53:46.612Z",
+    "updatedAt": "2025-09-29T00:18:51.413Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b69ca08a100fe13987f07e",
+    "from": "original-vintage-metal-body-t9-hair-trimmer-for-men",
+    "to": "/category/trimmers-and-shavers",
+    "count": 60,
+    "type": "product",
+    "createdAt": "2025-09-02T07:28:32.746Z",
+    "updatedAt": "2026-01-26T16:05:28.837Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b6e6d08a100fe13988c8d4",
+    "from": "vgr-v-649-hair-trimmer-shaver-kit",
+    "to": "/category/trimmers-and-shavers",
+    "count": 34,
+    "type": "product",
+    "createdAt": "2025-09-02T12:45:04.016Z",
+    "updatedAt": "2026-01-13T20:21:39.102Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b6e71b8a100fe13988cef5",
+    "from": "gemei-gm-6050-professional-hair-beard-trimmer-cordless-rechargeable-12-length-settings",
+    "to": "/category/trimmers-and-shavers",
+    "count": 22,
+    "type": "product",
+    "createdAt": "2025-09-02T12:46:19.771Z",
+    "updatedAt": "2026-01-06T23:08:43.485Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b8244a8a100fe139898503",
+    "from": "dingling-rf-610-professional-hair-and-beard-trimmer-rechargeable-for-cordless-use",
+    "to": "/category/trimmers-and-shavers",
+    "count": 104,
+    "type": "product",
+    "createdAt": "2025-09-03T11:19:38.779Z",
+    "updatedAt": "2026-02-17T02:57:51.345Z",
+    "__v": 0
+  },
+  {
+    "_id": "6904970ade5d583ff152150a",
+    "from": "new-stylish-cargo-trouser-for-men",
+    "to": "/category/mens-wear",
+    "count": 45,
+    "type": "product",
+    "createdAt": "2025-10-31T11:01:30.425Z",
+    "updatedAt": "2026-02-22T03:56:33.793Z",
+    "__v": 0
+  },
+  {
+    "_id": "69049786de5d583ff1521d99",
+    "from": "wearium-summer-tracksuit",
+    "to": "/category/mens-wear",
+    "count": 48,
+    "type": "product",
+    "createdAt": "2025-10-31T11:03:34.236Z",
+    "updatedAt": "2026-02-13T13:22:59.379Z",
+    "__v": 0
+  },
+  {
+    "_id": "69049873de5d583ff1522810",
+    "from": "jako-sports-training-football-pants-or-comfortable-bottoms",
+    "to": "/category/mens-wear",
+    "count": 28,
+    "type": "product",
+    "createdAt": "2025-10-31T11:07:31.259Z",
+    "updatedAt": "2026-01-14T22:40:06.673Z",
+    "__v": 0
+  },
+  {
+    "_id": "6904987dde5d583ff1522836",
+    "from": "emporio-armani-polo-shirt-for-men-or-premium-quality",
+    "to": "/category/mens-wear",
+    "count": 11,
+    "type": "product",
+    "createdAt": "2025-10-31T11:07:41.714Z",
+    "updatedAt": "2025-12-27T00:23:42.099Z",
+    "__v": 0
+  },
+  {
+    "_id": "6904992dde5d583ff15232cd",
+    "from": "best-socks-for-men-and-women-perfect-for-all-day-wear",
+    "to": "/category/footwears",
+    "count": 16,
+    "type": "product",
+    "createdAt": "2025-10-31T11:10:37.594Z",
+    "updatedAt": "2025-12-26T04:52:42.374Z",
+    "__v": 0
+  },
+  {
+    "_id": "69049930de5d583ff15232e6",
+    "from": "buy-the-north-face-color-block-t-shirt-for-men-online",
+    "to": "/category/mens-wear",
+    "count": 26,
+    "type": "product",
+    "createdAt": "2025-10-31T11:10:40.766Z",
+    "updatedAt": "2026-01-13T16:49:04.544Z",
+    "__v": 0
+  },
+  {
+    "_id": "6932c4918b6010b246f6216e",
+    "from": "kemei-km6330-and-km6331-3in1-trimmer",
+    "to": "/category/trimmers-and-shavers",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2025-12-05T11:40:01.487Z",
+    "updatedAt": "2025-12-05T11:40:01.487Z",
+    "__v": 0
+  },
+  {
+    "_id": "693534c88b6010b246faa3b6",
+    "from": "kemei-6330-6331-3in1-trimmer",
+    "to": "/category/trimmers-and-shavers",
+    "count": 45,
+    "type": "product",
+    "createdAt": "2025-12-07T08:03:20.128Z",
+    "updatedAt": "2026-01-11T06:54:38.654Z",
+    "__v": 0
+  },
+  {
+    "_id": "693919b938f8822c5dcd6b0e",
+    "from": "infrared-hot-plate-electric-stove-quick-boiling-and-cooking",
+    "to": "/category/kitchen-items",
+    "count": 2,
+    "type": "product",
+    "createdAt": "2025-12-10T06:56:57.116Z",
+    "updatedAt": "2025-12-15T16:27:41.345Z",
+    "__v": 0
+  },
+  {
+    "_id": "6939412f38f8822c5dcdcaf9",
+    "from": "panasonic-reflector-electric-heater-300600w",
+    "to": "/category/accessories",
+    "count": 2,
+    "type": "product",
+    "createdAt": "2025-12-10T09:45:19.564Z",
+    "updatedAt": "2025-12-17T11:31:17.264Z",
+    "__v": 0
+  },
+  {
+    "_id": "6946382496a6e760fbcc619a",
+    "from": "top-quality-digital-lint-and-hair-ball-removal-machine",
+    "to": "/category/accessories",
+    "count": 2,
+    "type": "product",
+    "createdAt": "2025-12-20T05:46:12.389Z",
+    "updatedAt": "2025-12-27T07:44:40.291Z",
+    "__v": 0
+  },
+  {
+    "_id": "69770734973c35e5c01e86e1",
+    "from": "kemei-km-1804-professional-hair-clipper-for-men",
+    "to": "/category/trimmers-and-shavers",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2026-01-26T06:18:28.518Z",
+    "updatedAt": "2026-01-26T06:18:28.518Z",
+    "__v": 0
+  },
+  {
+    "_id": "6977074a85669386d7dcfc19",
+    "from": "kemei-km-2273",
+    "to": "/category/trimmers-and-shavers",
+    "count": 1,
+    "type": "product",
+    "createdAt": "2026-01-26T06:18:50.264Z",
+    "updatedAt": "2026-01-26T06:21:42.471Z",
+    "__v": 0
+  },
+  {
+    "_id": "69770762c085123255da9e34",
+    "from": "kemei-km-1804",
+    "to": "/category/trimmers-and-shavers",
+    "count": 0,
+    "type": "product",
+    "createdAt": "2026-01-26T06:19:14.229Z",
+    "updatedAt": "2026-01-26T06:19:14.229Z",
+    "__v": 0
+  }
+]

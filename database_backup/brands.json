@@ -1,0 +1,194 @@
+[
+  {
+    "_id": "6809e5df500e1a081cf6ac5b",
+    "name": "adidas",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745479134/product-images/ghhhhzemhhjllfrryloy.png",
+    "logo_public_id": "product-images/ghhhhzemhhjllfrryloy",
+    "createdAt": "2025-04-24T07:18:55.204Z",
+    "updatedAt": "2025-08-02T04:45:28.943Z",
+    "__v": 0,
+    "slug": "adidas"
+  },
+  {
+    "_id": "6809e5ff500e1a081cf6ac82",
+    "name": "wearium",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745479167/product-images/mielsauadlygtahuzn2e.png",
+    "logo_public_id": "product-images/mielsauadlygtahuzn2e",
+    "createdAt": "2025-04-24T07:19:27.941Z",
+    "updatedAt": "2025-08-02T04:45:29.125Z",
+    "__v": 0,
+    "slug": "wearium"
+  },
+  {
+    "_id": "6809e76c500e1a081cf6ac8f",
+    "name": "daling",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745479532/product-images/lodk9ag3suk5pdraa78x.jpg",
+    "logo_public_id": "product-images/lodk9ag3suk5pdraa78x",
+    "createdAt": "2025-04-24T07:25:32.798Z",
+    "updatedAt": "2025-08-02T04:45:29.279Z",
+    "__v": 0,
+    "slug": "daling"
+  },
+  {
+    "_id": "6809e7df500e1a081cf6ac94",
+    "name": "north face",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745479646/product-images/iekq77pi13t9b3xppezc.png",
+    "logo_public_id": "product-images/iekq77pi13t9b3xppezc",
+    "createdAt": "2025-04-24T07:27:27.040Z",
+    "updatedAt": "2025-08-02T04:45:29.460Z",
+    "__v": 0,
+    "slug": "north-face"
+  },
+  {
+    "_id": "6809e832500e1a081cf6acbf",
+    "name": "puma",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745479729/product-images/wuiksxfazehuuw5w0hz2.png",
+    "logo_public_id": "product-images/wuiksxfazehuuw5w0hz2",
+    "createdAt": "2025-04-24T07:28:50.305Z",
+    "updatedAt": "2025-08-02T04:45:29.638Z",
+    "__v": 0,
+    "slug": "puma"
+  },
+  {
+    "_id": "6809e958500e1a081cf6ace6",
+    "name": "nike",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758259089/product-images/tl3ld6ralxqu9vjvg0tc.webp",
+    "logo_public_id": "product-images/tl3ld6ralxqu9vjvg0tc",
+    "createdAt": "2025-04-24T07:33:44.962Z",
+    "updatedAt": "2025-09-19T05:18:10.452Z",
+    "__v": 0,
+    "slug": "nike"
+  },
+  {
+    "_id": "6809ea2e500e1a081cf6acf0",
+    "name": "kemei",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745480238/product-images/ndr0otjdqkuc4f6ejumz.png",
+    "logo_public_id": "product-images/ndr0otjdqkuc4f6ejumz",
+    "createdAt": "2025-04-24T07:37:18.913Z",
+    "updatedAt": "2025-08-02T04:45:29.955Z",
+    "__v": 0,
+    "slug": "kemei"
+  },
+  {
+    "_id": "6809eaad500e1a081cf6ad1b",
+    "name": "armani",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745480364/product-images/ygqcgawvatu81ztxzza7.png",
+    "logo_public_id": "product-images/ygqcgawvatu81ztxzza7",
+    "createdAt": "2025-04-24T07:39:25.233Z",
+    "updatedAt": "2025-08-02T05:09:50.908Z",
+    "__v": 0,
+    "slug": "armani"
+  },
+  {
+    "_id": "6809eff0500e1a081cf6ade5",
+    "name": "vgr",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745481711/product-images/whlsnzmi2sdxs7qx1pp5.webp",
+    "logo_public_id": "product-images/whlsnzmi2sdxs7qx1pp5",
+    "createdAt": "2025-04-24T08:01:52.267Z",
+    "updatedAt": "2025-08-02T04:45:30.276Z",
+    "__v": 0,
+    "slug": "vgr"
+  },
+  {
+    "_id": "680b03b9093e5f3237761503",
+    "name": "no brand",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745552314/product-images/vyirb1l0e16fbpm35yc4.webp",
+    "logo_public_id": "product-images/vyirb1l0e16fbpm35yc4",
+    "createdAt": "2025-04-25T03:38:33.093Z",
+    "updatedAt": "2025-08-02T04:45:30.425Z",
+    "__v": 0,
+    "slug": "no-brand"
+  },
+  {
+    "_id": "688d94e9d5908de7d2f579c1",
+    "name": "boli",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754109160/product-images/ousctl7hj16qrhmwmkgs.webp",
+    "logo_public_id": "product-images/ousctl7hj16qrhmwmkgs",
+    "createdAt": "2025-08-02T04:32:41.267Z",
+    "updatedAt": "2025-08-02T04:45:30.591Z",
+    "__v": 0,
+    "slug": "boli"
+  },
+  {
+    "_id": "689c3bd95f4d61beab2ff6f0",
+    "name": "dingling",
+    "slug": "dingling",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755069400/product-images/yqlaujlwbz56parhzztv.webp",
+    "logo_public_id": "product-images/yqlaujlwbz56parhzztv",
+    "createdAt": "2025-08-13T07:16:41.036Z",
+    "updatedAt": "2025-08-13T07:16:41.036Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ac3348dfda05baa6bc3f63",
+    "name": "jawa",
+    "slug": "jawa",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756115783/product-images/vnl4i6shxk7bhkkhuqhj.png",
+    "logo_public_id": "product-images/vnl4i6shxk7bhkkhuqhj",
+    "createdAt": "2025-08-25T09:56:24.423Z",
+    "updatedAt": "2025-08-25T09:56:24.423Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b54afc8a100fe13986e58a",
+    "name": "remington",
+    "slug": "remington",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756711676/product-images/cyivn4weq5e7h9inlvb6.webp",
+    "logo_public_id": "product-images/cyivn4weq5e7h9inlvb6",
+    "createdAt": "2025-09-01T07:27:56.704Z",
+    "updatedAt": "2025-09-01T07:27:56.704Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b56b7b8a100fe1398705ca",
+    "name": "keune",
+    "slug": "keune",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756719994/product-images/jlyozuwdemtyyp8rj1bt.png",
+    "logo_public_id": "product-images/jlyozuwdemtyyp8rj1bt",
+    "createdAt": "2025-09-01T09:46:35.068Z",
+    "updatedAt": "2025-09-01T09:46:35.068Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b56c638a100fe13987062b",
+    "name": "philips",
+    "slug": "philips",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756720226/product-images/jg2f1ogktwq2upjjevgd.webp",
+    "logo_public_id": "product-images/jg2f1ogktwq2upjjevgd",
+    "createdAt": "2025-09-01T09:50:27.019Z",
+    "updatedAt": "2025-09-01T09:50:27.019Z",
+    "__v": 0
+  },
+  {
+    "_id": "68e3679bed3313d734505eea",
+    "name": "sokany",
+    "slug": "sokany",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759733658/product-images/bahipvthxxozrgul1t7m.webp",
+    "logo_public_id": "product-images/bahipvthxxozrgul1t7m",
+    "createdAt": "2025-10-06T06:54:19.667Z",
+    "updatedAt": "2025-10-06T06:54:19.667Z",
+    "__v": 0
+  },
+  {
+    "_id": "6933da4e8b6010b246f83651",
+    "name": "geemy",
+    "slug": "geemy",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765005902/product-images/vinsshsmlbh0repu2zar.png",
+    "logo_public_id": "product-images/vinsshsmlbh0repu2zar",
+    "alt": "Geemy logo",
+    "createdAt": "2025-12-06T07:25:02.740Z",
+    "updatedAt": "2025-12-06T07:25:02.740Z",
+    "__v": 0
+  },
+  {
+    "_id": "6937f97238f8822c5dcb7859",
+    "name": "raf",
+    "slug": "raf",
+    "logo": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765276018/product-images/cvaqcolkafmmum8wpa5z.webp",
+    "logo_public_id": "product-images/cvaqcolkafmmum8wpa5z",
+    "alt": "RAF Logo",
+    "createdAt": "2025-12-09T10:26:58.779Z",
+    "updatedAt": "2025-12-09T10:26:58.779Z",
+    "__v": 0
+  }
+]

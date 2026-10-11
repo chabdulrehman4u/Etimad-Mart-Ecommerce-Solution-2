@@ -1,0 +1,4634 @@
+[
+  {
+    "_id": "68013417b1593c0e58bd5b16",
+    "products": [
+      {
+        "product": "67bd6f19865c70e39544c182",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [],
+        "_id": "68013417b1593c0e58bd5b17"
+      },
+      {
+        "product": "67b3082f4146915c72cb8286",
+        "count": 1,
+        "price": 100,
+        "selectedVariants": [],
+        "_id": "68013417b1593c0e58bd5b18"
+      },
+      {
+        "product": "67a1ad11d3623bdea75feb0b",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [],
+        "_id": "68013417b1593c0e58bd5b19"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 500,
+    "guestId": "deb55d04-ae22-4b37-b961-89f57574a690",
+    "createdAt": "2025-04-17T17:02:15.254Z",
+    "updatedAt": "2025-04-17T17:02:15.254Z",
+    "__v": 0
+  },
+  {
+    "_id": "680205848e7cf71518015e8d",
+    "products": [
+      {
+        "product": "67d28ef7af6fda98cc185eec",
+        "count": 1,
+        "price": 340,
+        "selectedVariants": [
+          {
+            "name": "color",
+            "values": [
+              "yellow"
+            ],
+            "_id": "680205848e7cf71518015e8f"
+          },
+          {
+            "name": "size",
+            "values": [
+              "m"
+            ],
+            "_id": "680205848e7cf71518015e90"
+          }
+        ],
+        "_id": "680205848e7cf71518015e8e"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 340,
+    "guestId": "1ad1ecdf-87eb-4506-b5ad-ee9977ceeafb",
+    "createdAt": "2025-04-18T07:55:48.194Z",
+    "updatedAt": "2025-04-18T07:55:48.194Z",
+    "__v": 0
+  },
+  {
+    "_id": "680205e28e7cf71518015f35",
+    "products": [
+      {
+        "product": "67d28ef7af6fda98cc185eec",
+        "count": 1,
+        "price": 500,
+        "selectedVariants": [
+          {
+            "name": "color",
+            "values": [
+              "black"
+            ],
+            "_id": "680205e28e7cf71518015f37"
+          }
+        ],
+        "_id": "680205e28e7cf71518015f36"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 500,
+    "guestId": "49171d97-4de3-4740-8ad4-00184c8454bf",
+    "createdAt": "2025-04-18T07:57:22.312Z",
+    "updatedAt": "2025-04-18T07:57:22.312Z",
+    "__v": 0
+  },
+  {
+    "_id": "680225dc8c774b75346ffcf9",
+    "products": [
+      {
+        "product": "680b0bc05acbd0d689228a26",
+        "count": 1,
+        "price": 99,
+        "selectedVariants": [],
+        "_id": "681b0c19ce0720a94b43bb28"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 99,
+    "guestId": "76f281e9-8c8f-4304-9e20-1e274fcd4628",
+    "createdAt": "2025-04-18T10:13:48.376Z",
+    "updatedAt": "2025-05-07T07:30:33.012Z",
+    "__v": 21
+  },
+  {
+    "_id": "680316958e7cf7151801611c",
+    "products": [
+      {
+        "product": "67d28ef7af6fda98cc185eec",
+        "count": 1,
+        "price": 900,
+        "selectedVariants": [],
+        "_id": "680316958e7cf7151801611d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 900,
+    "guestId": "9eba9da2-2e2b-4a10-bf3f-e24f14b8e345",
+    "createdAt": "2025-04-19T03:20:53.965Z",
+    "updatedAt": "2025-04-19T03:20:53.965Z",
+    "__v": 0
+  },
+  {
+    "_id": "680317ef8e7cf71518016120",
+    "products": [
+      {
+        "product": "67d28ef7af6fda98cc185eec",
+        "count": 1,
+        "price": 900,
+        "selectedVariants": [],
+        "_id": "680317ef8e7cf71518016121"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 900,
+    "guestId": "d5d67030-0b38-4a7e-9b45-e302994524ec",
+    "createdAt": "2025-04-19T03:26:39.578Z",
+    "updatedAt": "2025-04-19T03:26:39.578Z",
+    "__v": 0
+  },
+  {
+    "_id": "6803197d8e7cf71518016124",
+    "products": [
+      {
+        "product": "67d28ef7af6fda98cc185eec",
+        "count": 1,
+        "price": 900,
+        "selectedVariants": [],
+        "_id": "6803197d8e7cf71518016125"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 900,
+    "guestId": "6f2c4537-66fd-4be6-b278-c5dcd5ac2f0e",
+    "createdAt": "2025-04-19T03:33:17.225Z",
+    "updatedAt": "2025-04-19T03:33:17.225Z",
+    "__v": 0
+  },
+  {
+    "_id": "68031d9c2e10d241b12c00f9",
+    "products": [
+      {
+        "product": "67d28ef7af6fda98cc185eec",
+        "count": 1,
+        "price": 900,
+        "selectedVariants": [],
+        "_id": "68031d9c2e10d241b12c00fa"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 900,
+    "guestId": "55717ff3-879c-4c15-af79-062bcef26b3f",
+    "createdAt": "2025-04-19T03:50:52.059Z",
+    "updatedAt": "2025-04-19T03:50:52.059Z",
+    "__v": 0
+  },
+  {
+    "_id": "68031e112e10d241b12c0103",
+    "products": [],
+    "deliveryCharges": 0,
+    "cartTotal": 0,
+    "guestId": "9c6e002f-bfa7-4964-a4b9-304f936299ee",
+    "createdAt": "2025-04-19T03:52:49.048Z",
+    "updatedAt": "2025-04-21T07:46:44.909Z",
+    "__v": 1
+  },
+  {
+    "_id": "68031f802e10d241b12c030c",
+    "products": [
+      {
+        "product": "67d28ef7af6fda98cc185eec",
+        "count": 1,
+        "price": 700,
+        "selectedVariants": [
+          {
+            "name": "color",
+            "values": [
+              "white"
+            ],
+            "_id": "68031f992e10d241b12c0336"
+          },
+          {
+            "name": "size",
+            "values": [
+              "m"
+            ],
+            "_id": "68031f992e10d241b12c0337"
+          }
+        ],
+        "_id": "68031f992e10d241b12c0335"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 700,
+    "orderedBy": "68031f0c2e10d241b12c0297",
+    "createdAt": "2025-04-19T03:58:56.756Z",
+    "updatedAt": "2025-04-19T03:59:21.483Z",
+    "__v": 2
+  },
+  {
+    "_id": "680321552e10d241b12c070c",
+    "products": [
+      {
+        "product": "67bd6f19865c70e39544c182",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [],
+        "_id": "680321552e10d241b12c070d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 200,
+    "guestId": "87e0de27-c91e-4217-aaa6-3e7e1377db1f",
+    "createdAt": "2025-04-19T04:06:45.765Z",
+    "updatedAt": "2025-04-19T04:06:45.765Z",
+    "__v": 0
+  },
+  {
+    "_id": "6803564da89431b569b33a9f",
+    "products": [
+      {
+        "product": "67d7d06ccfd325b76b8b5f88",
+        "count": 1,
+        "price": 500,
+        "selectedVariants": [],
+        "_id": "6805ecb5a89431b569b387f7"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 500,
+    "guestId": "a8f18118-8aa1-45d3-8aff-97ccc4c41f68",
+    "createdAt": "2025-04-19T07:52:45.721Z",
+    "updatedAt": "2025-04-21T06:59:01.070Z",
+    "__v": 2
+  },
+  {
+    "_id": "683019e0b7b791d2dde190cf",
+    "products": [
+      {
+        "product": "680b0bc05acbd0d689228a26",
+        "count": 1,
+        "price": 99,
+        "selectedVariants": [],
+        "_id": "683043ba82abac183cbe6f25"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 99,
+    "guestId": "22c2e6a8-de8b-4cbb-bd09-470775552d5a",
+    "createdAt": "2025-05-23T06:46:56.761Z",
+    "updatedAt": "2025-05-23T09:45:30.029Z",
+    "__v": 21
+  },
+  {
+    "_id": "6830443f82abac183cbe704f",
+    "products": [
+      {
+        "product": "680b147e517cca6019acacfd",
+        "count": 1,
+        "price": 1200,
+        "selectedVariants": [
+          {
+            "name": "color",
+            "values": [
+              "white",
+              "black"
+            ],
+            "_id": "6847b175b29299374f954e7a"
+          },
+          {
+            "name": "size",
+            "values": [
+              "m"
+            ],
+            "_id": "6847b175b29299374f954e7b"
+          }
+        ],
+        "_id": "6847b175b29299374f954e79"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1200,
+    "guestId": "a2a467e1-3062-4370-915c-f04e93fec18f",
+    "createdAt": "2025-05-23T09:47:43.896Z",
+    "updatedAt": "2025-06-10T04:15:49.409Z",
+    "__v": 11
+  },
+  {
+    "_id": "684ff613397d197cf7df32c5",
+    "products": [
+      {
+        "product": "684eb6ff61fda069b7bb6235",
+        "count": 1,
+        "price": 470,
+        "selectedVariants": [],
+        "_id": "684ff613397d197cf7df32ca"
+      },
+      {
+        "product": "684eb6ff61fda069b7bb6235",
+        "count": 1,
+        "price": 470,
+        "selectedVariants": [],
+        "_id": "684ff613397d197cf7df32cb"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 940,
+    "guestId": "7507fcce-21f0-4dbe-9e16-02de25384067",
+    "createdAt": "2025-06-16T10:46:43.174Z",
+    "updatedAt": "2025-06-16T10:46:43.892Z",
+    "__v": 1
+  },
+  {
+    "_id": "68511fa858e5d12c2915f07c",
+    "products": [
+      {
+        "product": "6852425157ace56635e0b371",
+        "count": 1,
+        "price": 4499,
+        "selectedVariants": [],
+        "_id": "685265bb57ace56635e0b56b"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 4499,
+    "guestId": "bc83043f-0e10-46a3-b281-74676fbfef30",
+    "createdAt": "2025-06-17T07:56:24.766Z",
+    "updatedAt": "2025-06-18T07:07:39.140Z",
+    "__v": 9
+  },
+  {
+    "_id": "6852702457ace56635e0bd76",
+    "products": [
+      {
+        "product": "6852425157ace56635e0b371",
+        "count": 1,
+        "price": 4499,
+        "selectedVariants": [],
+        "_id": "6852702457ace56635e0bd77"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 4499,
+    "guestId": "663b39d4-2bfc-45b0-93cc-39c3f44d0ee5",
+    "createdAt": "2025-06-18T07:52:04.431Z",
+    "updatedAt": "2025-06-18T07:52:04.431Z",
+    "__v": 0
+  },
+  {
+    "_id": "6852706e57ace56635e0be2b",
+    "products": [
+      {
+        "product": "684eaea761fda069b7bb5f2f",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [],
+        "_id": "6852706e57ace56635e0be2c"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 200,
+    "guestId": "e87e399e-5869-40b3-a9f1-e135b6b0d171",
+    "createdAt": "2025-06-18T07:53:18.483Z",
+    "updatedAt": "2025-06-18T07:53:18.483Z",
+    "__v": 0
+  },
+  {
+    "_id": "685d20a05eea33e673162f44",
+    "products": [
+      {
+        "product": "685905de1d02bff5f46dd91b",
+        "count": 1,
+        "price": 1200,
+        "selectedVariants": [],
+        "_id": "685d20da5eea33e673163017"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1200,
+    "guestId": "6410594d-6fa2-4a4b-b4ff-ca0cf710efe9",
+    "createdAt": "2025-06-26T10:27:44.026Z",
+    "updatedAt": "2025-06-26T10:28:42.141Z",
+    "__v": 1
+  },
+  {
+    "_id": "685d8972abf3299aa78462cc",
+    "products": [
+      {
+        "product": "685d0f8aabf3299aa7843ea9",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [],
+        "_id": "685d8974abf3299aa78462d1"
+      },
+      {
+        "product": "685d0f8aabf3299aa7843ea9",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [],
+        "_id": "685d8974abf3299aa78462d2"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 400,
+    "guestId": "a75bba72-dcc8-4528-b469-36cd58400042",
+    "createdAt": "2025-06-26T17:54:58.151Z",
+    "updatedAt": "2025-06-26T17:55:00.213Z",
+    "__v": 1
+  },
+  {
+    "_id": "68623206e42ec193c492f3cd",
+    "products": [
+      {
+        "product": "685151a226d6fc6ab5b14fc5",
+        "count": 1,
+        "price": 2899,
+        "selectedVariants": [],
+        "_id": "686396776df01938047b0bc2"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2899,
+    "guestId": "9821fceb-ba73-4c66-8676-ab21449736ba",
+    "createdAt": "2025-06-30T06:43:18.782Z",
+    "updatedAt": "2025-07-01T08:04:07.159Z",
+    "__v": 1
+  },
+  {
+    "_id": "68655a9bbd280da8889cdc1e",
+    "products": [
+      {
+        "product": "685151a226d6fc6ab5b14fc5",
+        "count": 1,
+        "price": 2899,
+        "selectedVariants": [],
+        "_id": "68655a9bbd280da8889cdc1f"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2899,
+    "guestId": "029f11ba-0321-45cd-b91c-e629d951a417",
+    "createdAt": "2025-07-02T16:13:15.266Z",
+    "updatedAt": "2025-07-02T16:13:15.266Z",
+    "__v": 0
+  },
+  {
+    "_id": "68659247bd280da8889ce499",
+    "products": [
+      {
+        "product": "685151a226d6fc6ab5b14fc5",
+        "count": 1,
+        "price": 2899,
+        "selectedVariants": [],
+        "_id": "68659247bd280da8889ce49a"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2899,
+    "guestId": "dd956c68-0382-4e03-817d-a49a00b67976",
+    "createdAt": "2025-07-02T20:10:47.243Z",
+    "updatedAt": "2025-07-02T20:10:47.243Z",
+    "__v": 0
+  },
+  {
+    "_id": "68664f100c30b5aae1bbe132",
+    "products": [
+      {
+        "product": "680c7f3e9bfe3edfb6df5a2a",
+        "count": 1,
+        "price": 799,
+        "selectedVariants": [],
+        "_id": "68664f100c30b5aae1bbe133"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 799,
+    "guestId": "0f35b06e-cbc4-4a81-8a6b-bd492c665dd4",
+    "createdAt": "2025-07-03T09:36:16.039Z",
+    "updatedAt": "2025-07-03T09:36:16.039Z",
+    "__v": 0
+  },
+  {
+    "_id": "6867b868bd280da8889e7d68",
+    "products": [
+      {
+        "product": "6863bd786df01938047b52ef",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [
+          {
+            "name": "Design 1",
+            "values": [
+              "ETFH-2"
+            ],
+            "_id": "6867b88dbd280da8889e7e4d"
+          }
+        ],
+        "_id": "6867b88dbd280da8889e7e4c"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 200,
+    "orderedBy": "6867b7f1bd280da8889e7709",
+    "createdAt": "2025-07-04T11:18:00.716Z",
+    "updatedAt": "2025-07-04T11:18:37.424Z",
+    "__v": 1
+  },
+  {
+    "_id": "686a2a33bd280da8889eb4b3",
+    "products": [
+      {
+        "product": "6871fea833c2c6b4fabc7aa5",
+        "count": 1,
+        "price": 300,
+        "selectedVariants": [],
+        "_id": "68749af133c2c6b4fabd0713"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 300,
+    "guestId": "a78dba95-33a6-478b-85e4-392ed6c5450e",
+    "createdAt": "2025-07-06T07:48:03.021Z",
+    "updatedAt": "2025-07-14T05:51:45.437Z",
+    "__v": 1
+  },
+  {
+    "_id": "686b5a3685560475b58d73d0",
+    "products": [
+      {
+        "product": "680c7f3e9bfe3edfb6df5a2a",
+        "count": 1,
+        "price": 799,
+        "selectedVariants": [],
+        "_id": "686b5a3685560475b58d73d1"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 799,
+    "guestId": "5bb16087-fa98-420a-8c17-8b6e87f847a9",
+    "createdAt": "2025-07-07T05:25:10.430Z",
+    "updatedAt": "2025-07-07T05:25:10.430Z",
+    "__v": 0
+  },
+  {
+    "_id": "686b9330b732dbb059192cad",
+    "products": [
+      {
+        "product": "6871fea833c2c6b4fabc7aa5",
+        "count": 1,
+        "price": 300,
+        "selectedVariants": [],
+        "_id": "687f44709b8f04cfdce0e896"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 300,
+    "guestId": "f6ae9c6d-c7b2-4c77-85b2-a5b309692ba8",
+    "createdAt": "2025-07-07T09:28:16.261Z",
+    "updatedAt": "2025-07-22T07:57:36.906Z",
+    "__v": 1
+  },
+  {
+    "_id": "686b9989e5b4f0bee9308c28",
+    "products": [
+      {
+        "product": "685e218eabf3299aa7846811",
+        "count": 1,
+        "price": 200,
+        "selectedVariants": [
+          {
+            "name": "Stencil Stickers",
+            "values": [
+              "ESHL-7"
+            ],
+            "_id": "686b9989e5b4f0bee9308c2a"
+          }
+        ],
+        "_id": "686b9989e5b4f0bee9308c29"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 200,
+    "guestId": "ae84cbb2-a28c-4299-9c51-eb288858fe25",
+    "createdAt": "2025-07-07T09:55:21.842Z",
+    "updatedAt": "2025-07-07T09:55:21.842Z",
+    "__v": 0
+  },
+  {
+    "_id": "686d2e38a899b855145a57f6",
+    "products": [
+      {
+        "product": "684e7cb061fda069b7bb4e91",
+        "count": 1,
+        "price": 1399,
+        "selectedVariants": [],
+        "_id": "686d2e38a899b855145a57f7"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1399,
+    "guestId": "256a8517-a3a4-448f-bfcc-8e8ae25c9553",
+    "createdAt": "2025-07-08T14:42:00.079Z",
+    "updatedAt": "2025-07-08T14:42:00.079Z",
+    "__v": 0
+  },
+  {
+    "_id": "686f9d0a517b67adbf6c68f1",
+    "products": [
+      {
+        "product": "685d0f8aabf3299aa7843ea9",
+        "count": 1,
+        "price": 300,
+        "selectedVariants": [],
+        "_id": "686fa362517b67adbf6c7a91"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 300,
+    "guestId": "7c183e18-e274-4c8e-9497-fc623e19e938",
+    "createdAt": "2025-07-10T10:59:22.269Z",
+    "updatedAt": "2025-07-10T11:26:26.432Z",
+    "__v": 2
+  },
+  {
+    "_id": "6870dd9533c2c6b4fabc0a92",
+    "products": [
+      {
+        "product": "6863bd786df01938047b52ef",
+        "count": 1,
+        "price": 300,
+        "selectedVariants": [],
+        "_id": "6870dd9533c2c6b4fabc0a93"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 300,
+    "guestId": "f8ace84f-785b-4e58-b57c-e7e47e3f2a9f",
+    "createdAt": "2025-07-11T09:47:01.077Z",
+    "updatedAt": "2025-07-11T09:47:01.077Z",
+    "__v": 0
+  },
+  {
+    "_id": "6875ee8c637fd56a9297c9a6",
+    "products": [
+      {
+        "product": "680c6854d29d9a6f03383061",
+        "count": 1,
+        "price": 650,
+        "selectedVariants": [],
+        "_id": "6875ee8c637fd56a9297c9a7"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 650,
+    "guestId": "a7bccdf9-3a6f-43f9-8181-6a28c2fde0c1",
+    "createdAt": "2025-07-15T06:00:44.547Z",
+    "updatedAt": "2025-07-15T06:00:44.547Z",
+    "__v": 0
+  },
+  {
+    "_id": "6875fece5628bbcfc0089c90",
+    "products": [
+      {
+        "product": "6853c380fefa14ccd5479185",
+        "count": 1,
+        "price": 599,
+        "selectedVariants": [],
+        "_id": "68760978490c8c5ad43d575c"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 599,
+    "guestId": "80734680-4951-488e-80ee-093b84bb3851",
+    "createdAt": "2025-07-15T07:10:06.496Z",
+    "updatedAt": "2025-07-15T07:55:36.304Z",
+    "__v": 1
+  },
+  {
+    "_id": "687cdf326403cabadc11c3c7",
+    "products": [
+      {
+        "product": "680c69bd9bfe3edfb6df4b89",
+        "count": 1,
+        "price": 2499,
+        "selectedVariants": [],
+        "_id": "687cdf326403cabadc11c3c8"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2499,
+    "guestId": "2ee6703f-1de6-4262-92ab-d353aed5a2c1",
+    "createdAt": "2025-07-20T12:21:06.762Z",
+    "updatedAt": "2025-07-20T12:21:06.762Z",
+    "__v": 0
+  },
+  {
+    "_id": "687defdd3517205180cfecfe",
+    "products": [
+      {
+        "product": "685d0f8aabf3299aa7843ea9",
+        "count": 2,
+        "price": 300,
+        "selectedVariants": [
+          {
+            "name": "Bridal Stencil ",
+            "values": [
+              "ESB-1"
+            ],
+            "_id": "687defdd3517205180cfed00"
+          }
+        ],
+        "_id": "687defdd3517205180cfecff"
+      },
+      {
+        "product": "685d0f8aabf3299aa7843ea9",
+        "count": 1,
+        "price": 300,
+        "selectedVariants": [
+          {
+            "name": "Bridal Stencil ",
+            "values": [
+              "ESB-2"
+            ],
+            "_id": "687defdd3517205180cfed02"
+          }
+        ],
+        "_id": "687defdd3517205180cfed01"
+      },
+      {
+        "product": "685d0f8aabf3299aa7843ea9",
+        "count": 1,
+        "price": 300,
+        "selectedVariants": [
+          {
+            "name": "Bridal Stencil ",
+            "values": [
+              "ESB-3"
+            ],
+            "_id": "687defdd3517205180cfed04"
+          }
+        ],
+        "_id": "687defdd3517205180cfed03"
+      }
+    ],
+    "deliveryCharges": 200,
+    "cartTotal": 1200,
+    "guestId": "a50dc5fb-51e8-48be-ba98-dc030b9fbfc8",
+    "createdAt": "2025-07-21T07:44:29.923Z",
+    "updatedAt": "2025-07-21T07:44:29.923Z",
+    "__v": 0
+  },
+  {
+    "_id": "6881cf0ac2fddd1306153c55",
+    "products": [
+      {
+        "product": "6880b81ec2fddd130614f262",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "6881cf0ac2fddd1306153c56"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "3fe32b98-c5ff-4224-b5ed-02c1e634a0ed",
+    "createdAt": "2025-07-24T06:13:30.899Z",
+    "updatedAt": "2025-07-24T06:13:30.899Z",
+    "__v": 0
+  },
+  {
+    "_id": "68826d03c2fddd130615daed",
+    "products": [
+      {
+        "product": "6880b81ec2fddd130614f262",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "68826d03c2fddd130615daee"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "03cafdb6-ab35-43ed-87e6-c71d71e7eb1f",
+    "createdAt": "2025-07-24T17:27:31.180Z",
+    "updatedAt": "2025-07-24T17:27:31.180Z",
+    "__v": 0
+  },
+  {
+    "_id": "6888b62e5a6ac27ac0bc65cb",
+    "products": [
+      {
+        "product": "6880b81ec2fddd130614f262",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "6888b62e5a6ac27ac0bc65cc"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "00deeda5-86f0-4975-904a-9798be27b416",
+    "createdAt": "2025-07-29T11:53:18.558Z",
+    "updatedAt": "2025-07-29T11:53:18.558Z",
+    "__v": 0
+  },
+  {
+    "_id": "6889f3d4d3205e86514a1d84",
+    "products": [
+      {
+        "product": "687dd5b16403cabadc11d7f6",
+        "count": 1,
+        "price": 199,
+        "selectedVariants": [],
+        "_id": "6889f3d4d3205e86514a1d85"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 199,
+    "guestId": "2250b1a0-6083-47fa-adac-da24bc120e7b",
+    "createdAt": "2025-07-30T10:28:36.903Z",
+    "updatedAt": "2025-07-30T10:28:36.903Z",
+    "__v": 0
+  },
+  {
+    "_id": "688dc2c86f471f86ac11a51d",
+    "products": [
+      {
+        "product": "6871fea833c2c6b4fabc7aa5",
+        "count": 1,
+        "price": 300,
+        "selectedVariants": [
+          {
+            "name": "design 2",
+            "values": [
+              "ETHT 11"
+            ],
+            "_id": "688dc2c86f471f86ac11a51f"
+          }
+        ],
+        "_id": "688dc2c86f471f86ac11a51e"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 300,
+    "orderedBy": "677ba4d775719e24de05985e",
+    "createdAt": "2025-08-02T07:48:24.695Z",
+    "updatedAt": "2025-08-02T07:48:24.695Z",
+    "__v": 0
+  },
+  {
+    "_id": "688dc46b6f471f86ac11a97a",
+    "products": [
+      {
+        "product": "6850f56c37ea3289f6087572",
+        "count": 1,
+        "price": 3199,
+        "selectedVariants": [],
+        "_id": "688dc46b6f471f86ac11a97b"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 3199,
+    "guestId": "439e53c9-106a-4319-b352-9e143f71a681",
+    "createdAt": "2025-08-02T07:55:23.698Z",
+    "updatedAt": "2025-08-02T07:55:23.698Z",
+    "__v": 0
+  },
+  {
+    "_id": "6890645a85ea2eb1c76be9f9",
+    "products": [
+      {
+        "product": "688a09b8d5908de7d2f404a1",
+        "count": 1,
+        "price": 4599,
+        "selectedVariants": [],
+        "_id": "689067e3f09e1a5b56514623"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 4599,
+    "guestId": "5e69a304-25f6-4f3a-b910-c770b8541d9c",
+    "createdAt": "2025-08-04T07:42:18.797Z",
+    "updatedAt": "2025-08-04T07:57:23.555Z",
+    "__v": 2
+  },
+  {
+    "_id": "68906706ee708376f0efbb27",
+    "products": [
+      {
+        "product": "6853c380fefa14ccd5479185",
+        "count": 1,
+        "price": 599,
+        "selectedVariants": [],
+        "_id": "68906706ee708376f0efbb28"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 599,
+    "guestId": "cf21df16-d569-4b1b-a0da-7faca2e9cf68",
+    "createdAt": "2025-08-04T07:53:42.137Z",
+    "updatedAt": "2025-08-04T07:53:42.137Z",
+    "__v": 0
+  },
+  {
+    "_id": "689069edee708376f0efbda7",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689069edee708376f0efbda8"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "a3743c2c-466a-45c5-9e3f-52ca801dc5bb",
+    "createdAt": "2025-08-04T08:06:05.085Z",
+    "updatedAt": "2025-08-04T08:06:05.085Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891e4e38f78c0f540332e33",
+    "products": [
+      {
+        "product": "684e7cb061fda069b7bb4e91",
+        "count": 1,
+        "price": 1299,
+        "selectedVariants": [],
+        "_id": "6891e4e38f78c0f540332e34"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "guestId": "9e9035f5-1ba6-4ccd-a9ed-2eb945e73a66",
+    "createdAt": "2025-08-05T11:02:59.557Z",
+    "updatedAt": "2025-08-05T11:02:59.557Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891e4e38f78c0f540332e3c",
+    "products": [
+      {
+        "product": "684e7cb061fda069b7bb4e91",
+        "count": 1,
+        "price": 1299,
+        "selectedVariants": [],
+        "_id": "6891e4e38f78c0f540332e3d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "guestId": "77cb4b11-107b-44f4-80ba-d3fd710b1f4d",
+    "createdAt": "2025-08-05T11:02:59.564Z",
+    "updatedAt": "2025-08-05T11:02:59.564Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891e4e38f78c0f540332e39",
+    "products": [
+      {
+        "product": "684e7cb061fda069b7bb4e91",
+        "count": 1,
+        "price": 1299,
+        "selectedVariants": [],
+        "_id": "6891e4e38f78c0f540332e3a"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "guestId": "1f1f2635-bc14-4a72-8512-751eecfdf65a",
+    "createdAt": "2025-08-05T11:02:59.563Z",
+    "updatedAt": "2025-08-05T11:02:59.563Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891e4e38f78c0f540332e36",
+    "products": [
+      {
+        "product": "684e7cb061fda069b7bb4e91",
+        "count": 1,
+        "price": 1299,
+        "selectedVariants": [],
+        "_id": "6891e4e38f78c0f540332e37"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "guestId": "e646b244-52b0-475f-8019-19cd16b8cd63",
+    "createdAt": "2025-08-05T11:02:59.560Z",
+    "updatedAt": "2025-08-05T11:02:59.560Z",
+    "__v": 0
+  },
+  {
+    "_id": "6891e4e38f78c0f540332e3f",
+    "products": [
+      {
+        "product": "684e7cb061fda069b7bb4e91",
+        "count": 1,
+        "price": 1299,
+        "selectedVariants": [],
+        "_id": "6891e4e38f78c0f540332e40"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "guestId": "0aa9ef31-c2e6-41ca-b54f-e5bcd3803447",
+    "createdAt": "2025-08-05T11:02:59.566Z",
+    "updatedAt": "2025-08-05T11:02:59.566Z",
+    "__v": 0
+  },
+  {
+    "_id": "68923a508f78c0f540334fb4",
+    "products": [
+      {
+        "product": "689051a0ee708376f0ef59e6",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "68923a508f78c0f540334fb5"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "c669a1b5-10d9-4587-ba7f-4e12abe980b1",
+    "createdAt": "2025-08-05T17:07:28.007Z",
+    "updatedAt": "2025-08-05T17:07:28.007Z",
+    "__v": 0
+  },
+  {
+    "_id": "689338e58f78c0f54033a7d7",
+    "products": [
+      {
+        "product": "684e7cb061fda069b7bb4e91",
+        "count": 1,
+        "price": 1299,
+        "selectedVariants": [],
+        "_id": "689338e58f78c0f54033a7d8"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "orderedBy": "689338d58f78c0f54033a699",
+    "createdAt": "2025-08-06T11:13:41.387Z",
+    "updatedAt": "2025-08-06T11:13:41.387Z",
+    "__v": 0
+  },
+  {
+    "_id": "68938e3b8f78c0f54034102f",
+    "products": [
+      {
+        "product": "688b4970d5908de7d2f4bde2",
+        "count": 1,
+        "price": 1599,
+        "selectedVariants": [],
+        "_id": "68938e3b8f78c0f540341030"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1599,
+    "guestId": "623e6e14-7552-40d2-8e2f-06208d8f8ebd",
+    "createdAt": "2025-08-06T17:17:47.104Z",
+    "updatedAt": "2025-08-06T17:17:47.104Z",
+    "__v": 0
+  },
+  {
+    "_id": "68976a328f78c0f54035a12c",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "68976a328f78c0f54035a12d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "d31b8033-68ff-4fb6-95ab-38c0b5f70497",
+    "createdAt": "2025-08-09T15:33:06.688Z",
+    "updatedAt": "2025-08-09T15:33:06.688Z",
+    "__v": 0
+  },
+  {
+    "_id": "68981b738f78c0f54035c37c",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "68981b738f78c0f54035c37d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "850e78ce-5890-47a6-ae11-caa66096480a",
+    "createdAt": "2025-08-10T04:09:23.027Z",
+    "updatedAt": "2025-08-10T04:09:23.027Z",
+    "__v": 0
+  },
+  {
+    "_id": "68988b138f78c0f54035f066",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "68988b938f78c0f54035f172"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "44b98e5f-6e3e-4695-8e5b-4502e3bb46b2",
+    "createdAt": "2025-08-10T12:05:39.924Z",
+    "updatedAt": "2025-08-10T12:07:47.408Z",
+    "__v": 1
+  },
+  {
+    "_id": "6899adb68f78c0f540367852",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "6899adb68f78c0f540367853"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "7000a78c-dbfc-44fa-9800-8cf6561fa359",
+    "createdAt": "2025-08-11T08:45:42.117Z",
+    "updatedAt": "2025-08-11T08:45:42.117Z",
+    "__v": 0
+  },
+  {
+    "_id": "689b91f45f4d61beab2fcac6",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689b91f45f4d61beab2fcac7"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "691db9a7-c4c8-4684-9cf8-e28b73c209b9",
+    "createdAt": "2025-08-12T19:11:48.421Z",
+    "updatedAt": "2025-08-12T19:11:48.421Z",
+    "__v": 0
+  },
+  {
+    "_id": "689c2d315f4d61beab2fe8ea",
+    "products": [
+      {
+        "product": "680b36f67db304105011416f",
+        "count": 1,
+        "price": 2599,
+        "selectedVariants": [],
+        "_id": "689c2d315f4d61beab2fe8eb"
+      },
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689c2d315f4d61beab2fe8ec"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 4598,
+    "guestId": "63508a91-81ed-4c36-89af-cebf67420395",
+    "createdAt": "2025-08-13T06:14:09.700Z",
+    "updatedAt": "2025-08-13T06:14:09.700Z",
+    "__v": 0
+  },
+  {
+    "_id": "689c9fdf5f4d61beab303017",
+    "products": [
+      {
+        "product": "6896f14c8f78c0f540353579",
+        "count": 1,
+        "price": 2199,
+        "selectedVariants": [],
+        "_id": "689c9fdf5f4d61beab303018"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2199,
+    "guestId": "a6f6c4be-00f4-4df5-acf7-985b2790cda2",
+    "createdAt": "2025-08-13T14:23:27.788Z",
+    "updatedAt": "2025-08-13T14:23:27.788Z",
+    "__v": 0
+  },
+  {
+    "_id": "689d6ae65f4d61beab3055e4",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689d6ae65f4d61beab3055e5"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "e5d97336-483d-4568-afd9-031c18465e5f",
+    "createdAt": "2025-08-14T04:49:42.083Z",
+    "updatedAt": "2025-08-14T04:49:42.083Z",
+    "__v": 0
+  },
+  {
+    "_id": "689d78aa5f4d61beab305b29",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689d78aa5f4d61beab305b2a"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "6f1bb78e-a180-41c4-bfb3-35b1785393d0",
+    "createdAt": "2025-08-14T05:48:26.718Z",
+    "updatedAt": "2025-08-14T05:48:26.718Z",
+    "__v": 0
+  },
+  {
+    "_id": "689d8b135f4d61beab30692e",
+    "products": [
+      {
+        "product": "689c32805f4d61beab2fedf3",
+        "count": 1,
+        "price": 1749,
+        "selectedVariants": [],
+        "_id": "689d8b135f4d61beab30692f"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1749,
+    "guestId": "2f41bae3-d988-4aeb-900b-4148855bff52",
+    "createdAt": "2025-08-14T07:06:59.832Z",
+    "updatedAt": "2025-08-14T07:06:59.832Z",
+    "__v": 0
+  },
+  {
+    "_id": "689dcfce5f4d61beab30977b",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689dcfce5f4d61beab30977c"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "900f7906-ad5c-44ed-ae87-d30449ce85a1",
+    "createdAt": "2025-08-14T12:00:14.875Z",
+    "updatedAt": "2025-08-14T12:00:14.875Z",
+    "__v": 0
+  },
+  {
+    "_id": "689de9055f4d61beab309cbe",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689dea8a5f4d61beab309e27"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "74a8cb61-64d4-40f6-a041-315b166ba707",
+    "createdAt": "2025-08-14T13:47:49.199Z",
+    "updatedAt": "2025-08-14T13:54:18.415Z",
+    "__v": 1
+  },
+  {
+    "_id": "689e26795f4d61beab30bd9e",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "selectedVariants": [],
+        "_id": "689e26795f4d61beab30bd9f"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "664eb8f0-e44b-4b4a-9e48-57c7e3f4a90e",
+    "createdAt": "2025-08-14T18:10:01.813Z",
+    "updatedAt": "2025-08-14T18:10:01.813Z",
+    "__v": 0
+  },
+  {
+    "_id": "689ed34e5f4d61beab30e974",
+    "products": [
+      {
+        "product": "6896e2be8f78c0f540352427",
+        "count": 1,
+        "price": 1499,
+        "selectedVariants": [],
+        "_id": "689ed34e5f4d61beab30e975"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1499,
+    "guestId": "4f9712a5-23ea-4579-9c1f-6e07d8937c84",
+    "createdAt": "2025-08-15T06:27:26.443Z",
+    "updatedAt": "2025-08-15T06:27:26.443Z",
+    "__v": 0
+  },
+  {
+    "_id": "689efc44be694fe2878e36a7",
+    "products": [
+      {
+        "product": "6896f14c8f78c0f540353579",
+        "count": 1,
+        "price": 2199,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754723951/product-images/edhtub5zri7bujndgdjd.webp",
+        "selectedVariants": [],
+        "_id": "689efc44be694fe2878e36a8"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2199,
+    "guestId": "afe577c4-fdf3-407e-a0ce-62db91363e45",
+    "createdAt": "2025-08-15T09:22:12.984Z",
+    "updatedAt": "2025-08-15T09:22:12.984Z",
+    "__v": 0
+  },
+  {
+    "_id": "689f00eabe694fe2878e543a",
+    "products": [
+      {
+        "product": "680b34697db3041050114062",
+        "count": 1,
+        "price": 2299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754549814/product-images/eybrzlzi4vgpvbbrbboa.webp",
+        "selectedVariants": [],
+        "_id": "689f00eabe694fe2878e543b"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2299,
+    "guestId": "b3ed64ab-0ec0-42b7-965c-4de5ca473dd7",
+    "createdAt": "2025-08-15T09:42:02.191Z",
+    "updatedAt": "2025-08-15T09:42:02.191Z",
+    "__v": 0
+  },
+  {
+    "_id": "689f058fb95f44f2688abe0a",
+    "products": [
+      {
+        "product": "6896f14c8f78c0f540353579",
+        "count": 1,
+        "price": 2199,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754723951/product-images/edhtub5zri7bujndgdjd.webp",
+        "selectedVariants": [],
+        "_id": "689f058fb95f44f2688abe0b"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2199,
+    "guestId": "008e3e87-e8b9-413f-855d-7b5fa3e33760",
+    "createdAt": "2025-08-15T10:01:51.789Z",
+    "updatedAt": "2025-08-15T10:01:51.789Z",
+    "__v": 0
+  },
+  {
+    "_id": "689f3a8b6db65dccac40bf77",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "689f3ac16db65dccac40bfa7"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "7ef349b7-7d68-4538-b89b-d8209828e5b6",
+    "createdAt": "2025-08-15T13:47:55.534Z",
+    "updatedAt": "2025-08-15T13:48:49.047Z",
+    "__v": 1
+  },
+  {
+    "_id": "689f461a6db65dccac40ca12",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "689f461a6db65dccac40ca13"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "15e18e00-8709-4d3a-97e4-b564ff09d463",
+    "createdAt": "2025-08-15T14:37:14.270Z",
+    "updatedAt": "2025-08-15T14:37:14.270Z",
+    "__v": 0
+  },
+  {
+    "_id": "689f75566db65dccac410173",
+    "products": [
+      {
+        "product": "689700e98f78c0f540354976",
+        "count": 1,
+        "price": 2499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754726624/product-images/fpuscgm5qjf7pmj9rngp.webp",
+        "selectedVariants": [],
+        "_id": "689f75566db65dccac410174"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2499,
+    "guestId": "e74c5fd8-4866-40df-8c55-fb0f6015996e",
+    "createdAt": "2025-08-15T17:58:46.375Z",
+    "updatedAt": "2025-08-15T17:58:46.375Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a003146db65dccac412919",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a003146db65dccac41291a"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "8b8f1eec-dd78-44b9-9c36-d3939a436f51",
+    "createdAt": "2025-08-16T04:03:32.400Z",
+    "updatedAt": "2025-08-16T04:03:32.400Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a00ff56db65dccac413e7d",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a00ff56db65dccac413e7e"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "ffe86291-f2f9-4494-ad2b-c77f73422797",
+    "createdAt": "2025-08-16T04:58:29.121Z",
+    "updatedAt": "2025-08-16T04:58:29.121Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a0309a6db65dccac416f40",
+    "products": [
+      {
+        "product": "689c32805f4d61beab2fedf3",
+        "count": 1,
+        "price": 1749,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755066993/product-images/evuo8zbzptk4rrfulxey.webp",
+        "selectedVariants": [],
+        "_id": "68a0317e6db65dccac417202"
+      },
+      {
+        "product": "6896f14c8f78c0f540353579",
+        "count": 1,
+        "price": 2199,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754723951/product-images/edhtub5zri7bujndgdjd.webp",
+        "selectedVariants": [],
+        "_id": "68a0317e6db65dccac417203"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3948,
+    "guestId": "7b591508-2168-4582-a4b3-83cde5bdc3f1",
+    "createdAt": "2025-08-16T07:17:46.075Z",
+    "updatedAt": "2025-08-16T07:21:34.753Z",
+    "__v": 1
+  },
+  {
+    "_id": "68a03e276db65dccac419650",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a03e276db65dccac419651"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "3b190390-8b10-41ec-94a2-9835c66c3db0",
+    "createdAt": "2025-08-16T08:15:35.574Z",
+    "updatedAt": "2025-08-16T08:15:35.574Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a06c2b34560e9b429012c1",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a06c2b34560e9b429012c2"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "91dde43f-0bd7-4e6f-b388-130a5f19e50d",
+    "createdAt": "2025-08-16T11:31:55.050Z",
+    "updatedAt": "2025-08-16T11:31:55.050Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a0dce134560e9b42907d2d",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a0dce134560e9b42907d2e"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "298c6bed-93b8-45a5-a3cf-12b7125f5e69",
+    "createdAt": "2025-08-16T19:32:49.702Z",
+    "updatedAt": "2025-08-16T19:32:49.702Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a14ad834560e9b4290aa48",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a14ad834560e9b4290aa49"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "610f7c23-f167-44c4-ac7d-6206ae6e43d9",
+    "createdAt": "2025-08-17T03:22:00.330Z",
+    "updatedAt": "2025-08-17T03:22:00.330Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a15e5934560e9b4290b99a",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a15e5934560e9b4290b99b"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "c785234e-e99c-460c-a7e7-6480bb848c2d",
+    "createdAt": "2025-08-17T04:45:13.823Z",
+    "updatedAt": "2025-08-17T04:45:13.823Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a1642234560e9b4290bc67",
+    "products": [
+      {
+        "product": "689c2e9a5f4d61beab2fe9db",
+        "count": 1,
+        "price": 1299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755065990/product-images/ok45ubi2ebh68uehs4xa.webp",
+        "selectedVariants": [],
+        "_id": "68a1d3b334560e9b42911ee1"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "guestId": "217a6dcf-7f73-4ddb-bca2-1cae55637a0a",
+    "createdAt": "2025-08-17T05:09:54.390Z",
+    "updatedAt": "2025-08-17T13:05:55.025Z",
+    "__v": 1
+  },
+  {
+    "_id": "68a16ad834560e9b4290c983",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a16ad834560e9b4290c984"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "1950f762-3099-4d77-ba19-80b530017526",
+    "createdAt": "2025-08-17T05:38:32.635Z",
+    "updatedAt": "2025-08-17T05:38:32.635Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a1b42f34560e9b42910e9d",
+    "products": [
+      {
+        "product": "687dd5b16403cabadc11d7f6",
+        "count": 1,
+        "price": 199,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753077167/product-images/c8m3if273robrhntcwnp.webp",
+        "selectedVariants": [],
+        "_id": "68a1b42f34560e9b42910e9e"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 199,
+    "guestId": "c246a21b-5ffe-4b3a-8c99-eaff294c2601",
+    "createdAt": "2025-08-17T10:51:27.057Z",
+    "updatedAt": "2025-08-17T10:51:27.057Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a1d2e434560e9b42911ed0",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a1d3d034560e9b42911f7d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "4e2d2a3a-ebef-4273-acc3-e39a713027bf",
+    "createdAt": "2025-08-17T13:02:28.978Z",
+    "updatedAt": "2025-08-17T13:06:24.496Z",
+    "__v": 1
+  },
+  {
+    "_id": "68a204c534560e9b429149c4",
+    "products": [
+      {
+        "product": "6896e2be8f78c0f540352427",
+        "count": 1,
+        "price": 1499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754718908/product-images/rbnszuvnzxgarh9ua8os.webp",
+        "selectedVariants": [],
+        "_id": "68a204c534560e9b429149c5"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1499,
+    "guestId": "7da96876-8bbc-4042-a436-4f3d17dd2e59",
+    "createdAt": "2025-08-17T16:35:17.782Z",
+    "updatedAt": "2025-08-17T16:35:17.782Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a2369634560e9b4291742c",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a2369634560e9b4291742d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "6843865c-fdbd-4db8-aa16-6155561fa293",
+    "createdAt": "2025-08-17T20:07:50.420Z",
+    "updatedAt": "2025-08-17T20:07:50.420Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a275cf34560e9b42918f8e",
+    "products": [
+      {
+        "product": "680b34697db3041050114062",
+        "count": 1,
+        "price": 2299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754549814/product-images/eybrzlzi4vgpvbbrbboa.webp",
+        "selectedVariants": [],
+        "_id": "68a275cf34560e9b42918f8f"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2299,
+    "guestId": "068339ba-71ed-4ef9-843e-d8c8c3a9fd76",
+    "createdAt": "2025-08-18T00:37:35.615Z",
+    "updatedAt": "2025-08-18T00:37:35.615Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a283ac34560e9b4291a10a",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a283ac34560e9b4291a10b"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "d95fa7bb-a403-4510-8f61-67c68e167edc",
+    "createdAt": "2025-08-18T01:36:44.025Z",
+    "updatedAt": "2025-08-18T01:36:44.025Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a2bdeb34560e9b42926571",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765019339/product-images/jcshulwauaxmbr3bwduy.webp",
+        "selectedVariants": [],
+        "_id": "693535298b6010b246faaecd"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "orderedBy": "688ef091ee708376f0eed948",
+    "createdAt": "2025-08-18T05:45:15.590Z",
+    "updatedAt": "2025-12-07T08:04:57.374Z",
+    "__v": 2
+  },
+  {
+    "_id": "68a2e78934560e9b4292e79c",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a2e78934560e9b4292e79d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "e0a35ffe-3fa6-4a6c-ad18-66eb90175271",
+    "createdAt": "2025-08-18T08:42:49.378Z",
+    "updatedAt": "2025-08-18T08:42:49.378Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a316c434560e9b42938c71",
+    "products": [
+      {
+        "product": "68bff0127d2996e484e6e4a9",
+        "count": 2,
+        "price": 2799,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757409287/product-images/mxhumqzwvm6rkncc19ec.webp",
+        "selectedVariants": [],
+        "_id": "68ea30ddb886f07749684e1d"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5598,
+    "orderedBy": "684a618075beac7ab784d9e4",
+    "createdAt": "2025-08-18T12:04:20.211Z",
+    "updatedAt": "2025-10-11T10:26:37.840Z",
+    "__v": 7
+  },
+  {
+    "_id": "68a3468034560e9b4293bc11",
+    "products": [
+      {
+        "product": "689c32805f4d61beab2fedf3",
+        "count": 2,
+        "price": 1749,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755066993/product-images/evuo8zbzptk4rrfulxey.webp",
+        "selectedVariants": [],
+        "_id": "68a3481b34560e9b4293d62b"
+      },
+      {
+        "product": "680b34697db3041050114062",
+        "count": 1,
+        "price": 2299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754549814/product-images/eybrzlzi4vgpvbbrbboa.webp",
+        "selectedVariants": [],
+        "_id": "68a3481b34560e9b4293d62c"
+      },
+      {
+        "product": "680b32527db3041050113f99",
+        "count": 1,
+        "price": 2999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745564240/product-images/nzadligpacejefdgiphf.webp",
+        "selectedVariants": [],
+        "_id": "68a3481b34560e9b4293d62d"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 8796,
+    "guestId": "10113ec4-b076-4be2-9e91-7ce4a84b811f",
+    "createdAt": "2025-08-18T15:28:00.736Z",
+    "updatedAt": "2025-08-18T15:34:51.709Z",
+    "__v": 3
+  },
+  {
+    "_id": "68a3781434560e9b42940b57",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a3781434560e9b42940b58"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "18a84dfb-8984-43ee-840a-de2b15a6e17d",
+    "createdAt": "2025-08-18T18:59:32.671Z",
+    "updatedAt": "2025-08-18T18:59:32.671Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a384bd34560e9b429417fe",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a385ad34560e9b4294185d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "51becbe0-9c11-4f7a-a07f-2e55c31a7f1c",
+    "createdAt": "2025-08-18T19:53:33.852Z",
+    "updatedAt": "2025-08-18T19:57:33.545Z",
+    "__v": 2
+  },
+  {
+    "_id": "68a4046534560e9b42946bb2",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a4046534560e9b42946bb3"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "64ebe01e-0165-4b2a-b4c9-deff208286c9",
+    "createdAt": "2025-08-19T04:58:13.323Z",
+    "updatedAt": "2025-08-19T04:58:13.323Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a425b534560e9b4294e9c1",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a425b534560e9b4294e9c2"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "124240d2-5c4f-42bd-8e54-38a5a2c8dc6c",
+    "createdAt": "2025-08-19T07:20:21.050Z",
+    "updatedAt": "2025-08-19T07:20:21.050Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a49ce9dbd2f47a40d690b2",
+    "products": [
+      {
+        "product": "6880b81ec2fddd130614f262",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753266204/product-images/jaobisdtlalpvud1taaf.webp",
+        "selectedVariants": [],
+        "_id": "68a49ce9dbd2f47a40d690b3"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "29f1dc3b-2752-41e1-a871-0d388001aa46",
+    "createdAt": "2025-08-19T15:48:57.998Z",
+    "updatedAt": "2025-08-19T15:48:57.998Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a52ef1dbd2f47a40d6c44e",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a52ef1dbd2f47a40d6c44f"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "11196ba8-e2bc-4dda-90d7-c3173bcd064a",
+    "createdAt": "2025-08-20T02:12:01.161Z",
+    "updatedAt": "2025-08-20T02:12:01.161Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a603c4a87c4c5577390fe3",
+    "products": [
+      {
+        "product": "689c2e9a5f4d61beab2fe9db",
+        "count": 1,
+        "price": 1299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755065990/product-images/ok45ubi2ebh68uehs4xa.webp",
+        "selectedVariants": [],
+        "_id": "68a603c4a87c4c5577390fe4"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1299,
+    "guestId": "d16ff67e-fe2b-441a-8122-0bbea2a0735d",
+    "createdAt": "2025-08-20T17:20:04.783Z",
+    "updatedAt": "2025-08-20T17:20:04.783Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a6180ba87c4c5577392777",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a6180ba87c4c5577392778"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "355243e7-4678-419f-8df0-e946a716d5c3",
+    "createdAt": "2025-08-20T18:46:35.505Z",
+    "updatedAt": "2025-08-20T18:46:35.505Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a61969a87c4c5577392847",
+    "products": [
+      {
+        "product": "6896f14c8f78c0f540353579",
+        "count": 1,
+        "price": 2199,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754723951/product-images/edhtub5zri7bujndgdjd.webp",
+        "selectedVariants": [],
+        "_id": "68a61969a87c4c5577392848"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2199,
+    "guestId": "ab665556-1488-47e9-9dcd-3e4dffe53dca",
+    "createdAt": "2025-08-20T18:52:25.790Z",
+    "updatedAt": "2025-08-20T18:52:25.790Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a67eaaa87c4c5577393f10",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a67eaaa87c4c5577393f11"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "ef118c12-9668-4322-ac95-8b3b7c829a1b",
+    "createdAt": "2025-08-21T02:04:26.012Z",
+    "updatedAt": "2025-08-21T02:04:26.012Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a6ab0ba87c4c5577399df6",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68a6ac72a87c4c557739a052"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "da9f9fae-0330-4c0b-8eb3-9954f629e31a",
+    "createdAt": "2025-08-21T05:13:47.991Z",
+    "updatedAt": "2025-08-21T05:19:46.603Z",
+    "__v": 2
+  },
+  {
+    "_id": "68a6ba71a87c4c557739bcb5",
+    "products": [
+      {
+        "product": "689700e98f78c0f540354976",
+        "count": 1,
+        "price": 2499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754726624/product-images/fpuscgm5qjf7pmj9rngp.webp",
+        "selectedVariants": [],
+        "_id": "68a6ba71a87c4c557739bcb6"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2499,
+    "guestId": "9910b611-6fa4-4cf9-b423-45f5fb06293b",
+    "createdAt": "2025-08-21T06:19:29.755Z",
+    "updatedAt": "2025-08-21T06:19:29.755Z",
+    "__v": 0
+  },
+  {
+    "_id": "68a6ca0fa932870a7bfeb9bb",
+    "products": [
+      {
+        "product": "68a5bd42a5a139d5d05c7acd",
+        "count": 1,
+        "price": 2399,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755693070/product-images/of6ldinqqlmj3ijshj6l.webp",
+        "selectedVariants": [
+          {
+            "name": "Colors",
+            "values": [
+              "Pink"
+            ],
+            "_id": "68a6ee1ca932870a7bff2681"
+          }
+        ],
+        "_id": "68a6ee1ca932870a7bff2680"
+      },
+      {
+        "product": "68a5bd42a5a139d5d05c7acd",
+        "count": 1,
+        "price": 2399,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755751431/product-images/gq345bc8qv7iye6gb4qc.webp",
+        "selectedVariants": [
+          {
+            "name": "Colors",
+            "values": [
+              "Green"
+            ],
+            "_id": "68a6ee1ca932870a7bff2683"
+          }
+        ],
+        "_id": "68a6ee1ca932870a7bff2682"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 4798,
+    "guestId": "58974b17-286a-4466-8f1d-974b46ec3d0a",
+    "createdAt": "2025-08-21T07:26:07.744Z",
+    "updatedAt": "2025-08-21T09:59:56.237Z",
+    "__v": 1
+  },
+  {
+    "_id": "68b15c6c66874e9bedd74074",
+    "products": [
+      {
+        "product": "68afead066874e9bedd5d777",
+        "count": 1,
+        "price": 1399,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756359374/product-images/oyjxtkvlsxxz7lzy9roj.webp",
+        "selectedVariants": [],
+        "_id": "68b54abf8a100fe13986e1e8"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1399,
+    "guestId": "a290dd2b-6493-4a6f-89aa-4ab7219fd029",
+    "createdAt": "2025-08-29T07:53:16.704Z",
+    "updatedAt": "2025-09-01T07:26:55.202Z",
+    "__v": 3
+  },
+  {
+    "_id": "68b15d7166874e9bedd74a4f",
+    "products": [
+      {
+        "product": "68b2dd3d66874e9bedd86959",
+        "count": 1,
+        "price": 1549,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756552508/product-images/ud8lnoaxcwdnv1ik95mq.webp",
+        "selectedVariants": [],
+        "_id": "68d0edc9f8db2e4e99da7579"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1549,
+    "guestId": "4f9e30b5-bd6b-406c-9301-934f97eeafbd",
+    "createdAt": "2025-08-29T07:57:37.692Z",
+    "updatedAt": "2025-09-22T06:33:45.518Z",
+    "__v": 3
+  },
+  {
+    "_id": "68b16e8966874e9bedd76145",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68b16e8966874e9bedd76146"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "93284de4-9859-4406-a795-64a014c76da8",
+    "createdAt": "2025-08-29T09:10:33.925Z",
+    "updatedAt": "2025-08-29T09:10:33.925Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b2c46266874e9bedd80bad",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745648171/product-images/ihxu58gmn37xyfskzusz.webp",
+        "selectedVariants": [],
+        "_id": "68b2c46266874e9bedd80bae"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "0c0ac2b1-e7b4-4f71-970b-105577b49b3a",
+    "createdAt": "2025-08-30T09:29:06.858Z",
+    "updatedAt": "2025-08-30T09:29:06.858Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b5244266874e9bedd95d97",
+    "products": [
+      {
+        "product": "687b6e7e5dda3f2448e95cd7",
+        "count": 1,
+        "price": 5999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1752919675/product-images/ohn7gthw8mt43xwb7bao.webp",
+        "selectedVariants": [],
+        "_id": "68b5244266874e9bedd95d98"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5999,
+    "guestId": "4d8c8a48-20d9-4c67-a783-62ae2609fa43",
+    "createdAt": "2025-09-01T04:42:42.035Z",
+    "updatedAt": "2025-09-01T04:42:42.035Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b52ef5ebe4a8310a7faec9",
+    "products": [
+      {
+        "product": "68affaaa66874e9bedd5e8de",
+        "count": 1,
+        "price": 1399,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756363433/product-images/caikwdr2zpdrk3l1gdgb.webp",
+        "selectedVariants": [],
+        "_id": "68b52ef5ebe4a8310a7faeca"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1399,
+    "guestId": "129f5c45-0df1-4c71-b357-b305619daf0e",
+    "createdAt": "2025-09-01T05:28:21.941Z",
+    "updatedAt": "2025-09-01T05:28:21.941Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b5477a8a100fe13986ac04",
+    "products": [
+      {
+        "product": "68b2e46b66874e9bedd877c8",
+        "count": 1,
+        "price": 649,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756704671/product-images/r0s2jz9afdu0aiwpb7e3.webp",
+        "selectedVariants": [],
+        "_id": "68b5477a8a100fe13986ac05"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 649,
+    "guestId": "0f3d493c-5c85-45c5-82a5-97f93e57bd7a",
+    "createdAt": "2025-09-01T07:12:58.835Z",
+    "updatedAt": "2025-09-01T07:12:58.835Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b548aa8a100fe13986bbe3",
+    "products": [
+      {
+        "product": "685151a226d6fc6ab5b14fc5",
+        "count": 1,
+        "price": 3299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1751024061/product-images/uwjvwdbc9ixbxnvcpx0j.webp",
+        "selectedVariants": [],
+        "_id": "68b548aa8a100fe13986bbe4"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 3299,
+    "guestId": "78422ec5-3bba-43d8-8c3f-68bed0e7e8d3",
+    "createdAt": "2025-09-01T07:18:02.559Z",
+    "updatedAt": "2025-09-01T07:18:02.559Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b7c6d18a100fe1398903c9",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68b7c6d18a100fe1398903ca"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "d6614192-064c-40c2-9c86-2a5aaef55126",
+    "createdAt": "2025-09-03T04:40:49.810Z",
+    "updatedAt": "2025-09-03T04:40:49.810Z",
+    "__v": 0
+  },
+  {
+    "_id": "68b9e09ba211ff61534fe9e7",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68b9e09ba211ff61534fe9e8"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "d284dc5c-102a-4fef-adce-15df12fe0302",
+    "createdAt": "2025-09-04T18:55:23.420Z",
+    "updatedAt": "2025-09-04T18:55:23.420Z",
+    "__v": 0
+  },
+  {
+    "_id": "68bfae5e7d2996e484e6614b",
+    "products": [
+      {
+        "product": "684eb32261fda069b7bb615e",
+        "count": 1,
+        "price": 1699,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1749988128/product-images/dggxikyrdngwaihrn5sb.webp",
+        "selectedVariants": [],
+        "_id": "68bfae5e7d2996e484e6614c"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1699,
+    "guestId": "52eab1e4-ef91-4ff6-8c5c-4bfc23378c0e",
+    "createdAt": "2025-09-09T04:34:38.110Z",
+    "updatedAt": "2025-09-09T04:34:38.110Z",
+    "__v": 0
+  },
+  {
+    "_id": "68c3c5c0c52f65a8a511ddd9",
+    "products": [
+      {
+        "product": "68c2b5407d2996e484ecb3ee",
+        "count": 1,
+        "price": 3699,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757590836/product-images/kjpj1ojmclbyt8pd2au3.webp",
+        "selectedVariants": [],
+        "_id": "68c3c5c0c52f65a8a511ddda"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3699,
+    "guestId": "76b867f8-f260-40db-aada-e9f42210ae2d",
+    "createdAt": "2025-09-12T07:03:28.378Z",
+    "updatedAt": "2025-09-12T07:03:28.378Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ca3e6d1b9c2020632eb588",
+    "products": [
+      {
+        "product": "6879dc4111afdf9dfd51d621",
+        "count": 1,
+        "price": 1299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1752816705/product-images/l0lpdkzgstzr8ekayazo.webp",
+        "selectedVariants": [],
+        "_id": "68ca3e6d1b9c2020632eb589"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1299,
+    "guestId": "35e2a738-94c9-4f30-8af1-9ded9fe2ccf8",
+    "createdAt": "2025-09-17T04:51:57.465Z",
+    "updatedAt": "2025-09-17T04:51:57.465Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ca45851b9c2020632ec927",
+    "products": [
+      {
+        "product": "688b4970d5908de7d2f4bde2",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753958767/product-images/xqjcxfmbwsht49mpvcrg.webp",
+        "selectedVariants": [],
+        "_id": "68ca45851b9c2020632ec928"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "b0764037-50b1-4d9b-8887-6b0e2f3143d8",
+    "createdAt": "2025-09-17T05:22:13.232Z",
+    "updatedAt": "2025-09-17T05:22:13.232Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ca464b1b9c2020632eca8b",
+    "products": [
+      {
+        "product": "688b4970d5908de7d2f4bde2",
+        "count": 2,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753958767/product-images/xqjcxfmbwsht49mpvcrg.webp",
+        "selectedVariants": [],
+        "_id": "68ca464b1b9c2020632eca8c"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 3998,
+    "guestId": "14964e4d-104c-44b0-8ebe-6468e404a875",
+    "createdAt": "2025-09-17T05:25:31.123Z",
+    "updatedAt": "2025-09-17T05:25:31.123Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ca4b301b9c2020632ed2e8",
+    "products": [
+      {
+        "product": "6892e8be8f78c0f540337066",
+        "count": 1,
+        "price": 2200,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754458296/product-images/trsvrus9qtbvtaebmbhh.webp",
+        "selectedVariants": [
+          {
+            "name": "Size",
+            "values": [
+              "M"
+            ],
+            "_id": "68ca4b301b9c2020632ed2ea"
+          }
+        ],
+        "_id": "68ca4b301b9c2020632ed2e9"
+      },
+      {
+        "product": "6892e8be8f78c0f540337066",
+        "count": 1,
+        "price": 2200,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754458423/product-images/xhelghddkaxv8dfnpomq.webp",
+        "selectedVariants": [
+          {
+            "name": "Color",
+            "values": [
+              "Blue"
+            ],
+            "_id": "68ca4b301b9c2020632ed2ec"
+          }
+        ],
+        "_id": "68ca4b301b9c2020632ed2eb"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 4400,
+    "guestId": "3bb6fbba-9886-4b16-9407-525112e62ae4",
+    "createdAt": "2025-09-17T05:46:24.901Z",
+    "updatedAt": "2025-09-17T05:46:24.901Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ca4c961b9c2020632ed45e",
+    "products": [
+      {
+        "product": "6892e8be8f78c0f540337066",
+        "count": 2,
+        "price": 2200,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754458296/product-images/trsvrus9qtbvtaebmbhh.webp",
+        "selectedVariants": [
+          {
+            "name": "Size",
+            "values": [
+              "M"
+            ],
+            "_id": "68ca4c961b9c2020632ed460"
+          }
+        ],
+        "_id": "68ca4c961b9c2020632ed45f"
+      },
+      {
+        "product": "6892e8be8f78c0f540337066",
+        "count": 2,
+        "price": 2200,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754458423/product-images/xhelghddkaxv8dfnpomq.webp",
+        "selectedVariants": [
+          {
+            "name": "Color",
+            "values": [
+              "Blue"
+            ],
+            "_id": "68ca4c961b9c2020632ed462"
+          }
+        ],
+        "_id": "68ca4c961b9c2020632ed461"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 8800,
+    "guestId": "0bdb0d3d-42b8-48da-83ce-be0d28863412",
+    "createdAt": "2025-09-17T05:52:22.734Z",
+    "updatedAt": "2025-09-17T05:52:22.734Z",
+    "__v": 0
+  },
+  {
+    "_id": "68cbf926f8db2e4e99d2b4f0",
+    "products": [
+      {
+        "product": "680b34697db3041050114062",
+        "count": 1,
+        "price": 2599,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1754549814/product-images/eybrzlzi4vgpvbbrbboa.webp",
+        "selectedVariants": [],
+        "_id": "68cbf926f8db2e4e99d2b4f1"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2599,
+    "guestId": "e1f26c05-254a-42ce-a166-34aa38a82419",
+    "createdAt": "2025-09-18T12:20:54.086Z",
+    "updatedAt": "2025-09-18T12:20:54.086Z",
+    "__v": 0
+  },
+  {
+    "_id": "68d0f060f8db2e4e99da7bba",
+    "products": [
+      {
+        "product": "68b575858a100fe1398719f7",
+        "count": 1,
+        "price": 1099,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756722564/product-images/s4c4tgowpilz6no1rogc.webp",
+        "selectedVariants": [],
+        "_id": "68d0f060f8db2e4e99da7bbb"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1099,
+    "guestId": "5f330844-e9e9-4db4-a8eb-2bb73bc39351",
+    "createdAt": "2025-09-22T06:44:48.773Z",
+    "updatedAt": "2025-09-22T06:44:48.773Z",
+    "__v": 0
+  },
+  {
+    "_id": "68de61004b42fdc6f4f368c7",
+    "products": [
+      {
+        "product": "68bfef8d7d2996e484e6e1e5",
+        "count": 1,
+        "price": 5800,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757409145/product-images/i77gtefewbkutivqt3wl.webp",
+        "selectedVariants": [],
+        "_id": "68de61004b42fdc6f4f368c8"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5800,
+    "guestId": "f3e5a071-3342-48fe-9fa2-a86f4003ba69",
+    "createdAt": "2025-10-02T11:24:48.353Z",
+    "updatedAt": "2025-10-02T11:24:48.353Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ec7eefb886f077496a7fff",
+    "products": [
+      {
+        "product": "68bfcf5a7d2996e484e6a0c4",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757400907/product-images/n4qfb2jsb1y2yrurlibi.webp",
+        "selectedVariants": [],
+        "_id": "68ec7eefb886f077496a8000"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1999,
+    "guestId": "b704167f-bf22-4c43-8930-d2cac06868b4",
+    "createdAt": "2025-10-13T04:24:15.011Z",
+    "updatedAt": "2025-10-13T04:24:15.011Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ec8186b886f077496a8d02",
+    "products": [
+      {
+        "product": "68e4ac30ed3313d73450fd6c",
+        "count": 1,
+        "price": 2699,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760090817/product-images/wyxznd3b0wfb7ybq4euw.webp",
+        "selectedVariants": [],
+        "_id": "68ec8186b886f077496a8d03"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2699,
+    "guestId": "278794be-655e-4a97-a0db-c5c4b1bc9320",
+    "createdAt": "2025-10-13T04:35:18.014Z",
+    "updatedAt": "2025-10-13T04:35:18.014Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ec828bb886f077496a8e08",
+    "products": [
+      {
+        "product": "68e4ac30ed3313d73450fd6c",
+        "count": 2,
+        "price": 2699,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760090817/product-images/wyxznd3b0wfb7ybq4euw.webp",
+        "selectedVariants": [],
+        "_id": "68ec828bb886f077496a8e09"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5398,
+    "guestId": "a1803d4f-07b1-46b7-bd2d-52cb05de2990",
+    "createdAt": "2025-10-13T04:39:39.283Z",
+    "updatedAt": "2025-10-13T04:39:39.283Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ec9f52b886f077496b174a",
+    "products": [
+      {
+        "product": "68b2e46b66874e9bedd877c8",
+        "count": 1,
+        "price": 699,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760097929/product-images/zgkncp9t64hucndwpitk.webp",
+        "selectedVariants": [],
+        "_id": "68ec9f52b886f077496b174b"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 699,
+    "guestId": "1e202ecc-4839-4bac-b761-aa9c5693e2a6",
+    "createdAt": "2025-10-13T06:42:26.600Z",
+    "updatedAt": "2025-10-13T06:42:26.600Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f0e82eb886f077496e4860",
+    "products": [
+      {
+        "product": "680c7f3e9bfe3edfb6df5a2a",
+        "count": 1,
+        "price": 799,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745649468/product-images/w2dnsnficxrc2mzol4ok.webp",
+        "selectedVariants": [
+          {
+            "name": "color",
+            "values": [
+              "black"
+            ],
+            "_id": "68f0e82eb886f077496e4862"
+          }
+        ],
+        "_id": "68f0e82eb886f077496e4861"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 799,
+    "guestId": "81a5588b-482d-4ff6-9c82-050fcf362ef3",
+    "createdAt": "2025-10-16T12:42:22.362Z",
+    "updatedAt": "2025-10-16T12:42:22.362Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f3bd4fb886f077496ffb97",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68f3bd4fb886f077496ffb98"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "b5998290-8cc2-4182-8e6b-ba2fa06cc826",
+    "createdAt": "2025-10-18T16:16:15.405Z",
+    "updatedAt": "2025-10-18T16:16:15.405Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f4281bb886f07749704b93",
+    "products": [
+      {
+        "product": "68bfcf5a7d2996e484e6a0c4",
+        "count": 2,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757400907/product-images/n4qfb2jsb1y2yrurlibi.webp",
+        "selectedVariants": [],
+        "_id": "68f545f5b886f0774970f829"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3998,
+    "guestId": "a187f9ce-c55d-456a-a484-3677f9504e90",
+    "createdAt": "2025-10-18T23:51:55.468Z",
+    "updatedAt": "2025-10-19T20:11:33.949Z",
+    "__v": 1
+  },
+  {
+    "_id": "68f57e3db886f0774970fff1",
+    "products": [
+      {
+        "product": "68bfcf5a7d2996e484e6a0c4",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757400907/product-images/n4qfb2jsb1y2yrurlibi.webp",
+        "selectedVariants": [],
+        "_id": "68f57e3db886f0774970fff2"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1999,
+    "guestId": "ad9e805e-052c-4630-96e9-a20928425608",
+    "createdAt": "2025-10-20T00:11:41.468Z",
+    "updatedAt": "2025-10-20T00:11:41.468Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f5ef47b886f07749714e09",
+    "products": [
+      {
+        "product": "680b0bc05acbd0d689228a26",
+        "count": 4,
+        "price": 150,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745554367/product-images/udszlsmagrberuxsowlq.webp",
+        "selectedVariants": [],
+        "_id": "68f5ef47b886f07749714e0a"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 600,
+    "guestId": "2a8a7dc8-32e4-4d50-93e5-3d8ebf6c5f63",
+    "createdAt": "2025-10-20T08:13:59.704Z",
+    "updatedAt": "2025-10-20T08:13:59.704Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f61d4eb886f0774971cb32",
+    "products": [
+      {
+        "product": "685130d258bf3fb74dd11fa1",
+        "count": 1,
+        "price": 2599,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1750151378/product-images/suitgtxqq9ahmdeazmdx.webp",
+        "selectedVariants": [],
+        "_id": "68f61daeb886f0774971cb6e"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2599,
+    "guestId": "57692237-7fb8-48ea-a702-1956a41d1f21",
+    "createdAt": "2025-10-20T11:30:22.002Z",
+    "updatedAt": "2025-10-20T11:31:58.862Z",
+    "__v": 1
+  },
+  {
+    "_id": "68f6eaa9b886f0774972401b",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68fe2da72de7cf4c0c163235"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "2154ecc9-7808-4cc8-9f0e-d14bbfebb4b3",
+    "createdAt": "2025-10-21T02:06:33.688Z",
+    "updatedAt": "2025-10-26T14:18:15.334Z",
+    "__v": 2
+  },
+  {
+    "_id": "68f70f2fb886f077497262db",
+    "products": [
+      {
+        "product": "68bffd4a7d2996e484e74c9e",
+        "count": 1,
+        "price": 2599,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759572388/product-images/fjwxyaceeg7l0co3f77a.webp",
+        "selectedVariants": [],
+        "_id": "68f70f2fb886f077497262dc"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2599,
+    "guestId": "9fe2677d-0221-4905-910e-4da14dec0df0",
+    "createdAt": "2025-10-21T04:42:23.263Z",
+    "updatedAt": "2025-10-21T04:42:23.263Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f71045b886f07749726450",
+    "products": [
+      {
+        "product": "68bffd4a7d2996e484e74c9e",
+        "count": 2,
+        "price": 2599,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759572388/product-images/fjwxyaceeg7l0co3f77a.webp",
+        "selectedVariants": [],
+        "_id": "68f71045b886f07749726451"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5198,
+    "guestId": "b7a45b51-ccb1-487c-9807-5d2bb2e63bbb",
+    "createdAt": "2025-10-21T04:47:01.633Z",
+    "updatedAt": "2025-10-21T04:47:01.633Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f76163b886f0774972d826",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68f76163b886f0774972d827"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "30b2a743-1f27-4465-b5b5-77d9de08a6fe",
+    "createdAt": "2025-10-21T10:33:07.203Z",
+    "updatedAt": "2025-10-21T10:33:07.203Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f87748b886f0774973c75b",
+    "products": [
+      {
+        "product": "68ccf82ef8db2e4e99d464b6",
+        "count": 1,
+        "price": 2499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758263341/product-images/aekt9iqpgtdsvedzb0lv.webp",
+        "selectedVariants": [],
+        "_id": "68f87890b886f0774973c7ea"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2499,
+    "guestId": "b1555ba4-3139-405c-b471-2ebaf33df211",
+    "createdAt": "2025-10-22T06:18:48.034Z",
+    "updatedAt": "2025-10-22T06:24:16.283Z",
+    "__v": 2
+  },
+  {
+    "_id": "68f8b1dfb886f077497404bc",
+    "products": [
+      {
+        "product": "68ccf82ef8db2e4e99d464b6",
+        "count": 1,
+        "price": 2499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758263341/product-images/aekt9iqpgtdsvedzb0lv.webp",
+        "selectedVariants": [],
+        "_id": "68f8b1dfb886f077497404bd"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2499,
+    "guestId": "540e14e5-cc33-44a7-b09d-78b807c748cc",
+    "createdAt": "2025-10-22T10:28:47.268Z",
+    "updatedAt": "2025-10-22T10:28:47.268Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f8e96ab886f07749743680",
+    "products": [
+      {
+        "product": "68ccf82ef8db2e4e99d464b6",
+        "count": 1,
+        "price": 2499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758263341/product-images/aekt9iqpgtdsvedzb0lv.webp",
+        "selectedVariants": [],
+        "_id": "68f8e96ab886f07749743681"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2499,
+    "guestId": "ef1329b4-305c-4ac9-9752-e15bafad8de8",
+    "createdAt": "2025-10-22T14:25:46.397Z",
+    "updatedAt": "2025-10-22T14:25:46.397Z",
+    "__v": 0
+  },
+  {
+    "_id": "68faf0edb886f07749752f2f",
+    "products": [
+      {
+        "product": "68aeb915075b4fd51501f6fb",
+        "count": 1,
+        "price": 1699,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759556971/product-images/p0yj57luyu7xqrpznb7y.webp",
+        "selectedVariants": [],
+        "_id": "68faf0edb886f07749752f30"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1699,
+    "guestId": "70656a97-e99b-407f-a1cd-488a73a8d85c",
+    "createdAt": "2025-10-24T03:22:21.920Z",
+    "updatedAt": "2025-10-24T03:22:21.920Z",
+    "__v": 0
+  },
+  {
+    "_id": "68fb0389b886f07749753f5f",
+    "products": [
+      {
+        "product": "68b53d4f07ab6664639cf4d3",
+        "count": 2,
+        "price": 2449,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756708166/product-images/qethgyks7deudxngazlv.webp",
+        "selectedVariants": [],
+        "_id": "68fb0389b886f07749753f60"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 4898,
+    "guestId": "fa401613-4d71-45e9-8f93-4961b4fa3454",
+    "createdAt": "2025-10-24T04:41:45.095Z",
+    "updatedAt": "2025-10-24T04:41:45.095Z",
+    "__v": 0
+  },
+  {
+    "_id": "68fb883f2de7cf4c0c14a8bc",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68fb883f2de7cf4c0c14a8bd"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "71624622-569b-4cf6-9ffa-92096b900500",
+    "createdAt": "2025-10-24T14:07:59.316Z",
+    "updatedAt": "2025-10-24T14:07:59.316Z",
+    "__v": 0
+  },
+  {
+    "_id": "68fc52212de7cf4c0c1503dd",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68fc52212de7cf4c0c1503de"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "84953d1f-080b-4042-a94a-db873f2df3a3",
+    "createdAt": "2025-10-25T04:29:21.967Z",
+    "updatedAt": "2025-10-25T04:29:21.967Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ff3cb3b0bc07d72d9ded34",
+    "products": [
+      {
+        "product": "68ff05ef2de7cf4c0c16d70a",
+        "count": 2,
+        "price": 2744,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761543638/product-images/l0hpnoarlu2wxcgp1bak.webp",
+        "selectedVariants": [],
+        "_id": "68ff3cb3b0bc07d72d9ded35"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5488,
+    "guestId": "32a62dad-c540-435e-9be8-28b11fd10f86",
+    "createdAt": "2025-10-27T09:34:43.893Z",
+    "updatedAt": "2025-10-27T09:34:43.893Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ff3cb3b0bc07d72d9ded37",
+    "products": [
+      {
+        "product": "68ff05ef2de7cf4c0c16d70a",
+        "count": 4,
+        "price": 2744,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761543638/product-images/l0hpnoarlu2wxcgp1bak.webp",
+        "selectedVariants": [],
+        "_id": "68ff3cb3b0bc07d72d9ded38"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 10976,
+    "guestId": "cb1c5519-30b5-440b-9d82-4f5e64dd7d1e",
+    "createdAt": "2025-10-27T09:34:43.895Z",
+    "updatedAt": "2025-10-27T09:34:43.895Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ff3cb3b0bc07d72d9ded3d",
+    "products": [
+      {
+        "product": "68ff05ef2de7cf4c0c16d70a",
+        "count": 1,
+        "price": 2744,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761543638/product-images/l0hpnoarlu2wxcgp1bak.webp",
+        "selectedVariants": [],
+        "_id": "68ff3cb3b0bc07d72d9ded3e"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2744,
+    "guestId": "5733f53d-8c3b-4f6a-a579-c37971c8de7c",
+    "createdAt": "2025-10-27T09:34:43.897Z",
+    "updatedAt": "2025-10-27T09:34:43.897Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ff3cb3b0bc07d72d9ded3a",
+    "products": [
+      {
+        "product": "68ff05ef2de7cf4c0c16d70a",
+        "count": 3,
+        "price": 2744,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761543638/product-images/l0hpnoarlu2wxcgp1bak.webp",
+        "selectedVariants": [],
+        "_id": "68ff3cb3b0bc07d72d9ded3b"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 8232,
+    "guestId": "35a74c2c-38df-4c2e-9b67-d04896d06e56",
+    "createdAt": "2025-10-27T09:34:43.896Z",
+    "updatedAt": "2025-10-27T09:34:43.896Z",
+    "__v": 0
+  },
+  {
+    "_id": "68ffa660b0bc07d72d9e56d6",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "68ffa660b0bc07d72d9e56d7"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "1d90e024-8b02-4232-8792-3b2df27ad9bd",
+    "createdAt": "2025-10-27T17:05:36.739Z",
+    "updatedAt": "2025-10-27T17:05:36.739Z",
+    "__v": 0
+  },
+  {
+    "_id": "690354c4de5d583ff14ff595",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "690354c4de5d583ff14ff596"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "d9ec0cd6-fa4a-484e-a183-c215670dff8c",
+    "createdAt": "2025-10-30T12:06:28.011Z",
+    "updatedAt": "2025-10-30T12:06:28.011Z",
+    "__v": 0
+  },
+  {
+    "_id": "6904ddddde5d583ff1529d05",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "6904ddddde5d583ff1529d06"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "8fce8108-44f9-418d-9451-f713732fbc07",
+    "createdAt": "2025-10-31T16:03:41.245Z",
+    "updatedAt": "2025-10-31T16:03:41.245Z",
+    "__v": 0
+  },
+  {
+    "_id": "690c2dc197a861fb3b038b7f",
+    "products": [
+      {
+        "product": "68513e0b58bf3fb74dd12313",
+        "count": 1,
+        "price": 3999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1752128619/product-images/th2oaqk5momss2votekk.webp",
+        "selectedVariants": [],
+        "_id": "690c2dc197a861fb3b038b80"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3999,
+    "guestId": "bcb418f6-5f87-4a17-bf89-2e53dbda1aa5",
+    "createdAt": "2025-11-06T05:10:25.262Z",
+    "updatedAt": "2025-11-06T05:10:25.262Z",
+    "__v": 0
+  },
+  {
+    "_id": "690f4d3f97a861fb3b087b77",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "690f4d3f97a861fb3b087b78"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "6ddb87e3-d0e9-493b-b9d7-2ded7919a096",
+    "createdAt": "2025-11-08T14:01:35.628Z",
+    "updatedAt": "2025-11-08T14:01:35.628Z",
+    "__v": 0
+  },
+  {
+    "_id": "6911ccc397a861fb3b0d4668",
+    "products": [
+      {
+        "product": "68e3a9ceed3313d73450a042",
+        "count": 1,
+        "price": 3849,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759750604/product-images/z7cnj4o7zfkl2wyunst7.webp",
+        "selectedVariants": [],
+        "_id": "6911ccc397a861fb3b0d4669"
+      },
+      {
+        "product": "69005782b0bc07d72d9edd96",
+        "count": 1,
+        "price": 3499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761994287/product-images/ljfut2vxpamk2wf6xxua.webp",
+        "selectedVariants": [],
+        "_id": "6911ccc397a861fb3b0d466a"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 7348,
+    "guestId": "6725e14c-5905-4439-8dff-6bf1295e39c7",
+    "createdAt": "2025-11-10T11:30:11.266Z",
+    "updatedAt": "2025-11-10T11:30:11.266Z",
+    "__v": 0
+  },
+  {
+    "_id": "6919f7f18b6010b246ca9b87",
+    "products": [
+      {
+        "product": "68a5bd42a5a139d5d05c7acd",
+        "count": 1,
+        "price": 2399,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755693070/product-images/of6ldinqqlmj3ijshj6l.webp",
+        "selectedVariants": [
+          {
+            "name": "Colors",
+            "values": [
+              "Pink"
+            ],
+            "_id": "6919f7f18b6010b246ca9b89"
+          }
+        ],
+        "_id": "6919f7f18b6010b246ca9b88"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2399,
+    "guestId": "c5ed7b8f-8e7a-44f7-a8c3-e6182d2a8d34",
+    "createdAt": "2025-11-16T16:12:33.554Z",
+    "updatedAt": "2025-11-16T16:12:33.554Z",
+    "__v": 0
+  },
+  {
+    "_id": "692fba1b8b6010b246f0e1d1",
+    "products": [
+      {
+        "product": "68cbacac1b9c202063302394",
+        "count": 1,
+        "price": 4449,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758178467/product-images/kehpulsp7feslllbnpzp.webp",
+        "selectedVariants": [],
+        "_id": "692fba1b8b6010b246f0e1d2"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 4449,
+    "guestId": "981668f3-4e8c-42dd-a875-67656bac5689",
+    "createdAt": "2025-12-03T04:18:35.515Z",
+    "updatedAt": "2025-12-03T04:18:35.515Z",
+    "__v": 0
+  },
+  {
+    "_id": "6932dcb58b6010b246f6502a",
+    "products": [
+      {
+        "product": "684eb6ff61fda069b7bb6235",
+        "count": 1,
+        "price": 470,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1749989302/product-images/uqu92wt2pern292mvdhd.webp",
+        "selectedVariants": [
+          {
+            "name": "Beani Cap",
+            "values": [
+              "Blue"
+            ],
+            "_id": "6932dcb58b6010b246f6502c"
+          }
+        ],
+        "_id": "6932dcb58b6010b246f6502b"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 470,
+    "guestId": "0a43a3b9-e8d0-4e45-9a2f-4405b0b36ece",
+    "createdAt": "2025-12-05T13:23:01.122Z",
+    "updatedAt": "2025-12-05T13:23:01.122Z",
+    "__v": 0
+  },
+  {
+    "_id": "693b883738f8822c5dd26772",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765019339/product-images/jcshulwauaxmbr3bwduy.webp",
+        "selectedVariants": [],
+        "_id": "693b883738f8822c5dd26773"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "e8240565-9ead-45d1-b902-dc12e42a289a",
+    "createdAt": "2025-12-12T03:12:55.626Z",
+    "updatedAt": "2025-12-12T03:12:55.626Z",
+    "__v": 0
+  },
+  {
+    "_id": "693c515c38f8822c5dd3de5e",
+    "products": [
+      {
+        "product": "68cce6daf8db2e4e99d34f07",
+        "count": 1,
+        "price": 4799,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758612244/product-images/rzpacptbiltxn6v088hd.webp",
+        "selectedVariants": [],
+        "_id": "693c515c38f8822c5dd3de5f"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 4799,
+    "guestId": "5904b0a6-4e05-468b-8d25-87c75cf97f6d",
+    "createdAt": "2025-12-12T17:31:08.675Z",
+    "updatedAt": "2025-12-12T17:31:08.675Z",
+    "__v": 0
+  },
+  {
+    "_id": "693d061f38f8822c5dd4f728",
+    "products": [
+      {
+        "product": "68ccf72bf8db2e4e99d461f9",
+        "count": 1,
+        "price": 5399,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758263083/product-images/q8gsaqalouqtsvwqiz3e.webp",
+        "selectedVariants": [],
+        "_id": "693d061f38f8822c5dd4f729"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5399,
+    "guestId": "54b466d2-f467-4ea2-87bb-8b4be17cc463",
+    "createdAt": "2025-12-13T06:22:23.908Z",
+    "updatedAt": "2025-12-13T06:22:23.908Z",
+    "__v": 0
+  },
+  {
+    "_id": "693d51a938f8822c5dd5ec74",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765019339/product-images/jcshulwauaxmbr3bwduy.webp",
+        "selectedVariants": [],
+        "_id": "693d51a938f8822c5dd5ec75"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "85cfd6bb-ec47-46a1-8c0b-bd90b7d3c7fc",
+    "createdAt": "2025-12-13T11:44:41.548Z",
+    "updatedAt": "2025-12-13T11:44:41.548Z",
+    "__v": 0
+  },
+  {
+    "_id": "693fdca838f8822c5dda0427",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756798713/product-images/nprkkhbujdyc4pqhtbfb.webp",
+        "selectedVariants": [],
+        "_id": "693fdca838f8822c5dda0428"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "ff55e3e7-af4e-462f-8281-825d61b940f1",
+    "createdAt": "2025-12-15T10:02:16.714Z",
+    "updatedAt": "2025-12-15T10:02:16.714Z",
+    "__v": 0
+  },
+  {
+    "_id": "6940183e38f8822c5dda5846",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765019339/product-images/jcshulwauaxmbr3bwduy.webp",
+        "selectedVariants": [],
+        "_id": "6940183e38f8822c5dda5847"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "65faba5f-ca3c-4581-92b8-c1998eea4158",
+    "createdAt": "2025-12-15T14:16:30.569Z",
+    "updatedAt": "2025-12-15T14:16:30.569Z",
+    "__v": 0
+  },
+  {
+    "_id": "6940db8196a6e760fbc39da1",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765019339/product-images/jcshulwauaxmbr3bwduy.webp",
+        "selectedVariants": [],
+        "_id": "6940db8196a6e760fbc39da2"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "e042355b-71aa-4a9b-827f-2d8d078a62ae",
+    "createdAt": "2025-12-16T04:09:37.216Z",
+    "updatedAt": "2025-12-16T04:09:37.216Z",
+    "__v": 0
+  },
+  {
+    "_id": "69417be296a6e760fbc5583a",
+    "products": [
+      {
+        "product": "680c7a2c9bfe3edfb6df5898",
+        "count": 2,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1762238362/product-images/ipqkpmcpu5p0hvoboha2.webp",
+        "selectedVariants": [],
+        "_id": "69417be496a6e760fbc5583f"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 3998,
+    "guestId": "4a4a4580-2069-4d09-9bf4-fb75d66cd481",
+    "createdAt": "2025-12-16T15:33:54.723Z",
+    "updatedAt": "2025-12-16T15:33:56.330Z",
+    "__v": 1
+  },
+  {
+    "_id": "6947a1b896a6e760fbceb160",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765019339/product-images/jcshulwauaxmbr3bwduy.webp",
+        "selectedVariants": [],
+        "_id": "6947a1b896a6e760fbceb161"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "0b649fb7-353a-4697-8565-894eac2862b2",
+    "createdAt": "2025-12-21T07:28:56.110Z",
+    "updatedAt": "2025-12-21T07:28:56.110Z",
+    "__v": 0
+  },
+  {
+    "_id": "6948481296a6e760fbcfa919",
+    "products": [
+      {
+        "product": "68bffcae7d2996e484e746df",
+        "count": 1,
+        "price": 799,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760168267/product-images/lqmm8fi82ofb3876to5r.webp",
+        "selectedVariants": [],
+        "_id": "6948481296a6e760fbcfa91a"
+      },
+      {
+        "product": "68ccf049f8db2e4e99d3d967",
+        "count": 1,
+        "price": 599,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758710410/product-images/hxkteyiyghqyhgezulcm.webp",
+        "selectedVariants": [],
+        "_id": "6948481296a6e760fbcfa91b"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1398,
+    "guestId": "076e6c25-cc01-43fb-8383-e5585c4db715",
+    "createdAt": "2025-12-21T19:18:42.069Z",
+    "updatedAt": "2025-12-21T19:18:42.069Z",
+    "__v": 0
+  },
+  {
+    "_id": "694d23d7d0615667e639b6e7",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765019339/product-images/jcshulwauaxmbr3bwduy.webp",
+        "selectedVariants": [],
+        "_id": "694d23d7d0615667e639b6e8"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "53b1df47-2a7b-4742-bc43-a76f1a74f713",
+    "createdAt": "2025-12-25T11:45:27.460Z",
+    "updatedAt": "2025-12-25T11:45:27.460Z",
+    "__v": 0
+  },
+  {
+    "_id": "694d38c0d0615667e639ce39",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "694d38c0d0615667e639ce3a"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "83a8b761-10d8-4661-9756-46939c044e31",
+    "createdAt": "2025-12-25T13:14:40.655Z",
+    "updatedAt": "2025-12-25T13:14:40.655Z",
+    "__v": 0
+  },
+  {
+    "_id": "694dae32d0615667e63ab062",
+    "products": [
+      {
+        "product": "6896f14c8f78c0f540353579",
+        "count": 3,
+        "price": 2499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760169881/product-images/avqsscns0xvnpcnjpdox.webp",
+        "selectedVariants": [],
+        "_id": "694daf49d0615667e63ab28a"
+      },
+      {
+        "product": "6932ad028b6010b246f5dbd3",
+        "count": 1,
+        "price": 3949,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1764928765/product-images/ohe1stkxhg5cppjeddtv.webp",
+        "selectedVariants": [],
+        "_id": "694daf49d0615667e63ab28b"
+      },
+      {
+        "product": "693291eb8b6010b246f5a62a",
+        "count": 1,
+        "price": 3499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1764921825/product-images/axav357e99fjbq091qwo.webp",
+        "selectedVariants": [],
+        "_id": "694daf49d0615667e63ab28c"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 14945,
+    "guestId": "d3f4aad3-d26f-4eac-a14f-536c668d7318",
+    "createdAt": "2025-12-25T21:35:46.601Z",
+    "updatedAt": "2025-12-25T21:40:25.977Z",
+    "__v": 3
+  },
+  {
+    "_id": "694e51dbd0615667e63b9e73",
+    "products": [
+      {
+        "product": "6932ad028b6010b246f5dbd3",
+        "count": 1,
+        "price": 3949,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1764928765/product-images/ohe1stkxhg5cppjeddtv.webp",
+        "selectedVariants": [],
+        "_id": "694e51dbd0615667e63b9e74"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3949,
+    "guestId": "e83324cb-a0e6-4f19-b147-53bfd4162c07",
+    "createdAt": "2025-12-26T09:14:03.856Z",
+    "updatedAt": "2025-12-26T09:14:03.856Z",
+    "__v": 0
+  },
+  {
+    "_id": "694f3eebd0615667e63d3927",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "694f3eebd0615667e63d3928"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "e46986ab-4a93-4576-bf97-eea8e95b93d0",
+    "createdAt": "2025-12-27T02:05:31.500Z",
+    "updatedAt": "2025-12-27T02:05:31.500Z",
+    "__v": 0
+  },
+  {
+    "_id": "694fed14d0615667e63e5916",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "694fed14d0615667e63e5917"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "2c785133-fe21-4d95-806c-87cbece8dc91",
+    "createdAt": "2025-12-27T14:28:36.984Z",
+    "updatedAt": "2025-12-27T14:28:36.984Z",
+    "__v": 0
+  },
+  {
+    "_id": "6950c70cd0615667e63f9d2c",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "6950c70cd0615667e63f9d2d"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "818d513a-14e8-41f0-8563-06b6bb62b8fe",
+    "createdAt": "2025-12-28T05:58:36.091Z",
+    "updatedAt": "2025-12-28T05:58:36.091Z",
+    "__v": 0
+  },
+  {
+    "_id": "6950eb9dd0615667e63fd5f4",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "6950eb9dd0615667e63fd5f5"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "9c189881-9f2b-4ef7-88d1-46a81e4d960f",
+    "createdAt": "2025-12-28T08:34:37.545Z",
+    "updatedAt": "2025-12-28T08:34:37.545Z",
+    "__v": 0
+  },
+  {
+    "_id": "69522002d0615667e6418b28",
+    "products": [
+      {
+        "product": "68e75b33ed3313d7345317d3",
+        "count": 2,
+        "price": 2349,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766552712/product-images/qbbomrqjfb69wix6pyjh.webp",
+        "selectedVariants": [],
+        "_id": "69522002d0615667e6418b29"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 4698,
+    "guestId": "6d397edf-6d2e-46f2-82fc-d44c2b72a416",
+    "createdAt": "2025-12-29T06:30:26.461Z",
+    "updatedAt": "2025-12-29T06:30:26.461Z",
+    "__v": 0
+  },
+  {
+    "_id": "69557bded0615667e6473df7",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "69557bded0615667e6473df8"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "745225a7-2dc2-498b-863c-984de9a54b75",
+    "createdAt": "2025-12-31T19:39:10.620Z",
+    "updatedAt": "2025-12-31T19:39:10.620Z",
+    "__v": 0
+  },
+  {
+    "_id": "6956416dd0615667e6482de7",
+    "products": [
+      {
+        "product": "68c3d1805da8514a08f5ed7b",
+        "count": 1,
+        "price": 2999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761982428/product-images/tgfj0ra0zjznjmuq2zpl.webp",
+        "selectedVariants": [],
+        "_id": "6956416dd0615667e6482de8"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2999,
+    "guestId": "57524324-883e-4363-89d3-a6295477583b",
+    "createdAt": "2026-01-01T09:42:05.155Z",
+    "updatedAt": "2026-01-01T09:42:05.155Z",
+    "__v": 0
+  },
+  {
+    "_id": "69564552d0615667e648338a",
+    "products": [
+      {
+        "product": "685131ea58bf3fb74dd11fec",
+        "count": 1,
+        "price": 5099,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1750151656/product-images/qhmxumnqfxyp9qqbf83v.webp",
+        "selectedVariants": [],
+        "_id": "69564552d0615667e648338b"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 5099,
+    "guestId": "adc750de-7ce4-4fc4-baf9-66686fd9c745",
+    "createdAt": "2026-01-01T09:58:42.864Z",
+    "updatedAt": "2026-01-01T09:58:42.864Z",
+    "__v": 0
+  },
+  {
+    "_id": "69564cdad0615667e648477b",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "69564cdad0615667e648477c"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "b56375f5-a47c-4ff1-b002-d53ad36160f6",
+    "createdAt": "2026-01-01T10:30:50.218Z",
+    "updatedAt": "2026-01-01T10:30:50.218Z",
+    "__v": 0
+  },
+  {
+    "_id": "69593a1fd0615667e64d0512",
+    "products": [
+      {
+        "product": "6915b28d97a861fb3b1362b5",
+        "count": 1,
+        "price": 3249,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1763029642/product-images/hedylccuq8xxwy0br4ol.webp",
+        "selectedVariants": [],
+        "_id": "69593a1fd0615667e64d0513"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3249,
+    "guestId": "44010b57-8909-43a8-b4d2-0adeac010c2d",
+    "createdAt": "2026-01-03T15:47:43.637Z",
+    "updatedAt": "2026-01-03T15:47:43.637Z",
+    "__v": 0
+  },
+  {
+    "_id": "69597a87d0615667e64d5fce",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "69597a87d0615667e64d5fcf"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "ab7086c4-7d08-44ed-9ce2-81d73177d74d",
+    "createdAt": "2026-01-03T20:22:31.412Z",
+    "updatedAt": "2026-01-03T20:22:31.412Z",
+    "__v": 0
+  },
+  {
+    "_id": "6959fb74d0615667e64e0f72",
+    "products": [
+      {
+        "product": "6932ad028b6010b246f5dbd3",
+        "count": 1,
+        "price": 3949,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1764928765/product-images/ohe1stkxhg5cppjeddtv.webp",
+        "selectedVariants": [],
+        "_id": "6959fb74d0615667e64e0f73"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3949,
+    "guestId": "b5a9eae3-3521-4bec-918a-5409a5dc2904",
+    "createdAt": "2026-01-04T05:32:36.691Z",
+    "updatedAt": "2026-01-04T05:32:36.691Z",
+    "__v": 0
+  },
+  {
+    "_id": "695a8792d0615667e64f1296",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "695a8792d0615667e64f1297"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "076a9250-618a-4c25-84d2-1489d4206d38",
+    "createdAt": "2026-01-04T15:30:26.292Z",
+    "updatedAt": "2026-01-04T15:30:26.292Z",
+    "__v": 0
+  },
+  {
+    "_id": "695b47a5d0615667e6501e5b",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "695b47a5d0615667e6501e5c"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "b0137b19-7da8-4b30-a36f-8c7f5b43e566",
+    "createdAt": "2026-01-05T05:09:57.757Z",
+    "updatedAt": "2026-01-05T05:09:57.757Z",
+    "__v": 0
+  },
+  {
+    "_id": "695b80edd0615667e650d6f2",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "695b8198d0615667e650d764"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "b7cf24ea-9aa6-4575-bef6-19997735ab8f",
+    "createdAt": "2026-01-05T09:14:21.385Z",
+    "updatedAt": "2026-01-05T09:17:12.669Z",
+    "__v": 2
+  },
+  {
+    "_id": "695b91a6d0615667e651137c",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "695b91a6d0615667e651137d"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "d28b99c2-57b4-4863-8e0a-d11442517b8a",
+    "createdAt": "2026-01-05T10:25:42.956Z",
+    "updatedAt": "2026-01-05T10:25:42.956Z",
+    "__v": 0
+  },
+  {
+    "_id": "695bf09ed0615667e6524adb",
+    "products": [
+      {
+        "product": "68bfcf5a7d2996e484e6a0c4",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757400907/product-images/n4qfb2jsb1y2yrurlibi.webp",
+        "selectedVariants": [],
+        "_id": "695bf09ed0615667e6524adc"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1999,
+    "guestId": "8b8cdf01-5e22-460c-ad9e-453cca3322f3",
+    "createdAt": "2026-01-05T17:10:54.420Z",
+    "updatedAt": "2026-01-05T17:10:54.420Z",
+    "__v": 0
+  },
+  {
+    "_id": "695c79b6d0615667e6532575",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "695c79b6d0615667e6532576"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "47d8de7f-37ac-478a-a5ac-be1d95cef7a2",
+    "createdAt": "2026-01-06T02:55:50.083Z",
+    "updatedAt": "2026-01-06T02:55:50.083Z",
+    "__v": 0
+  },
+  {
+    "_id": "695d386cd0615667e655a960",
+    "products": [
+      {
+        "product": "6915aba497a861fb3b134bf4",
+        "count": 1,
+        "price": 2999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1763027872/product-images/fti5gqngsqzhv5sjmwe5.webp",
+        "selectedVariants": [],
+        "_id": "695d386cd0615667e655a961"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2999,
+    "guestId": "274e1352-6117-4a39-a889-513a8cf804af",
+    "createdAt": "2026-01-06T16:29:33.000Z",
+    "updatedAt": "2026-01-06T16:29:33.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "695fc38ad0615667e6598c4a",
+    "products": [
+      {
+        "product": "68aea856075b4fd51501c031",
+        "count": 1,
+        "price": 1649,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759568852/product-images/xhgc0e7ekgexzk3f0ytz.webp",
+        "selectedVariants": [],
+        "_id": "695fc38ad0615667e6598c4b"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1649,
+    "guestId": "fb74f407-293e-4db4-ab91-9becab41d422",
+    "createdAt": "2026-01-08T14:47:38.061Z",
+    "updatedAt": "2026-01-08T14:47:38.061Z",
+    "__v": 0
+  },
+  {
+    "_id": "695fcb7dd0615667e659a0f4",
+    "products": [
+      {
+        "product": "68b548068a100fe13986b1dd",
+        "count": 1,
+        "price": 1549,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757053083/product-images/gkeuipyu0iz0y43qkx1d.jpg",
+        "selectedVariants": [],
+        "_id": "695fcb7dd0615667e659a0f5"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1549,
+    "guestId": "c9bf0ace-5b73-46f4-b841-4db4d7480ceb",
+    "createdAt": "2026-01-08T15:21:33.906Z",
+    "updatedAt": "2026-01-08T15:21:33.906Z",
+    "__v": 0
+  },
+  {
+    "_id": "696013c1d0615667e65a4014",
+    "products": [
+      {
+        "product": "68ff05ef2de7cf4c0c16d70a",
+        "count": 1,
+        "price": 2744,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761543638/product-images/l0hpnoarlu2wxcgp1bak.webp",
+        "selectedVariants": [],
+        "_id": "6960e021d0615667e65bac84"
+      },
+      {
+        "product": "68ccf553f8db2e4e99d44b5a",
+        "count": 1,
+        "price": 3999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766218590/product-images/u3sgazbkidqlgua7kpmu.webp",
+        "selectedVariants": [],
+        "_id": "6960e021d0615667e65bac85"
+      },
+      {
+        "product": "68ff4ed5b0bc07d72d9e0c6b",
+        "count": 1,
+        "price": 3499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761994461/product-images/bo5cgyxzlrvkbnyz8fk5.webp",
+        "selectedVariants": [],
+        "_id": "6960e021d0615667e65bac86"
+      },
+      {
+        "product": "68fc9f392de7cf4c0c154274",
+        "count": 1,
+        "price": 4899,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761386284/product-images/kgxog3qqkfaezgtaiwsj.webp",
+        "selectedVariants": [],
+        "_id": "6960e021d0615667e65bac87"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 15141,
+    "guestId": "4f25deb9-b715-40ad-9af6-2440d94f8155",
+    "createdAt": "2026-01-08T20:29:53.961Z",
+    "updatedAt": "2026-01-09T11:01:53.427Z",
+    "__v": 4
+  },
+  {
+    "_id": "6963082ed0615667e65fce2e",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "6963082ed0615667e65fce2f"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "0af2e1a5-6f97-428c-9ae8-da4fe986f6cf",
+    "createdAt": "2026-01-11T02:17:18.585Z",
+    "updatedAt": "2026-01-11T02:17:18.585Z",
+    "__v": 0
+  },
+  {
+    "_id": "69632a59d0615667e65ffaa0",
+    "products": [
+      {
+        "product": "6932ad028b6010b246f5dbd3",
+        "count": 1,
+        "price": 3949,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1764928765/product-images/ohe1stkxhg5cppjeddtv.webp",
+        "selectedVariants": [],
+        "_id": "69632a59d0615667e65ffaa1"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3949,
+    "guestId": "5923ac69-943e-4ec8-be85-fb8c130ceaaf",
+    "createdAt": "2026-01-11T04:43:05.229Z",
+    "updatedAt": "2026-01-11T04:43:05.229Z",
+    "__v": 0
+  },
+  {
+    "_id": "6963655dd0615667e6603799",
+    "products": [
+      {
+        "product": "68b5442c8a100fe139868c23",
+        "count": 1,
+        "price": 1549,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1756709927/product-images/tyhynq0qtakbwclttb97.webp",
+        "selectedVariants": [],
+        "_id": "6963657dd0615667e6603822"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1549,
+    "guestId": "cf12add7-0ef4-48cc-8555-ebaf3d228607",
+    "createdAt": "2026-01-11T08:54:53.353Z",
+    "updatedAt": "2026-01-11T08:55:25.927Z",
+    "__v": 1
+  },
+  {
+    "_id": "69641560d0615667e661811b",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "69641560d0615667e661811c"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "44395bec-28eb-4fb2-a0de-2f92ae5e4d17",
+    "createdAt": "2026-01-11T21:25:52.045Z",
+    "updatedAt": "2026-01-11T21:25:52.045Z",
+    "__v": 0
+  },
+  {
+    "_id": "69652b89d0615667e6634d79",
+    "products": [
+      {
+        "product": "68e75b33ed3313d7345317d3",
+        "count": 1,
+        "price": 2349,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766552712/product-images/qbbomrqjfb69wix6pyjh.webp",
+        "selectedVariants": [],
+        "_id": "69652b89d0615667e6634d7a"
+      },
+      {
+        "product": "68bffd4a7d2996e484e74c9e",
+        "count": 1,
+        "price": 3599,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761983070/product-images/hb0mp6mmi2ty6lokrjnc.webp",
+        "selectedVariants": [],
+        "_id": "69652b89d0615667e6634d7b"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5948,
+    "guestId": "a15a129b-7908-4e75-9646-d98fc7231949",
+    "createdAt": "2026-01-12T17:12:41.947Z",
+    "updatedAt": "2026-01-12T17:12:41.947Z",
+    "__v": 0
+  },
+  {
+    "_id": "69661432d0615667e664e5b8",
+    "products": [
+      {
+        "product": "68b00cc166874e9bedd60e3a",
+        "count": 1,
+        "price": 1750,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761979846/product-images/xulzhgm5ezisa0eo3x3i.webp",
+        "selectedVariants": [],
+        "_id": "69661432d0615667e664e5b9"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1750,
+    "guestId": "bf7c178f-833e-4dfc-b7a2-f4470d0648cd",
+    "createdAt": "2026-01-13T09:45:22.506Z",
+    "updatedAt": "2026-01-13T09:45:22.506Z",
+    "__v": 0
+  },
+  {
+    "_id": "69665118d0615667e6654d46",
+    "products": [
+      {
+        "product": "6880b81ec2fddd130614f262",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1759557680/product-images/u7srapopptje47piwhmr.webp",
+        "selectedVariants": [],
+        "_id": "69665118d0615667e6654d47"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 1999,
+    "guestId": "391e9c68-bfe0-4080-8084-7bc5c6be0d7b",
+    "createdAt": "2026-01-13T14:05:12.401Z",
+    "updatedAt": "2026-01-13T14:05:12.401Z",
+    "__v": 0
+  },
+  {
+    "_id": "6966b0f5d0615667e665e5e8",
+    "products": [
+      {
+        "product": "68c548585da8514a08f79c8a",
+        "count": 1,
+        "price": 999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757759559/product-images/rcyomljstcagnkgplp9f.webp",
+        "selectedVariants": [],
+        "_id": "6966b0f5d0615667e665e5e9"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 999,
+    "guestId": "ea751629-1b18-43a3-8032-bf1e74777373",
+    "createdAt": "2026-01-13T20:54:13.669Z",
+    "updatedAt": "2026-01-13T20:54:13.669Z",
+    "__v": 0
+  },
+  {
+    "_id": "6968f0a8fc1732c4bb966301",
+    "products": [
+      {
+        "product": "6964ca56d0615667e6629fb3",
+        "count": 1,
+        "price": 2599,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1768213070/product-images/ghxhpmdktdsdqf4acoek.webp",
+        "selectedVariants": [],
+        "_id": "6968f0a8fc1732c4bb966302"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2599,
+    "guestId": "f7206c47-bb55-468b-b4fb-fe34dbec28a1",
+    "createdAt": "2026-01-15T13:50:32.313Z",
+    "updatedAt": "2026-01-15T13:50:32.313Z",
+    "__v": 0
+  },
+  {
+    "_id": "696a17282edbc011fc3016bb",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "696a17282edbc011fc3016bc"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "b6d1e277-fa82-486e-842c-58ff036296fc",
+    "createdAt": "2026-01-16T10:47:04.589Z",
+    "updatedAt": "2026-01-16T10:47:04.589Z",
+    "__v": 0
+  },
+  {
+    "_id": "696a31e79981f02e74cc6850",
+    "products": [
+      {
+        "product": "68ca9a2c1b9c2020632f2ecf",
+        "count": 1,
+        "price": 2049,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758108196/product-images/uo36flsuybycmijc2mdn.webp",
+        "selectedVariants": [],
+        "_id": "696a31e79981f02e74cc6851"
+      },
+      {
+        "product": "6915aba497a861fb3b134bf4",
+        "count": 1,
+        "price": 2999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1763027872/product-images/fti5gqngsqzhv5sjmwe5.webp",
+        "selectedVariants": [],
+        "_id": "696a31e79981f02e74cc6852"
+      },
+      {
+        "product": "68ccf455f8db2e4e99d43eb2",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758262357/product-images/afpnn65c1zy5vdleq1vq.webp",
+        "selectedVariants": [],
+        "_id": "696a31e79981f02e74cc6853"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 7047,
+    "guestId": "cc475c11-c5c0-4752-84cf-06a44f3f4b37",
+    "createdAt": "2026-01-16T12:41:11.743Z",
+    "updatedAt": "2026-01-16T12:41:11.743Z",
+    "__v": 0
+  },
+  {
+    "_id": "696a64f280a9a12860c864ec",
+    "products": [
+      {
+        "product": "696a1167311ed70b343d73fe",
+        "count": 1,
+        "price": 2899,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1768558944/product-images/obzdd8fhs3bgvir6nmkl.webp",
+        "selectedVariants": [],
+        "_id": "696a64f280a9a12860c864ed"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2899,
+    "guestId": "0797fc08-07e3-4ea6-a5c5-e7194619a75f",
+    "createdAt": "2026-01-16T16:18:58.281Z",
+    "updatedAt": "2026-01-16T16:18:58.281Z",
+    "__v": 0
+  },
+  {
+    "_id": "696ee2e9ce0ca7ac7216aa4a",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "696ee2e9ce0ca7ac7216aa4b"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "c72cb0a2-820d-428d-b4aa-6f34ad0d0350",
+    "createdAt": "2026-01-20T02:05:29.524Z",
+    "updatedAt": "2026-01-20T02:05:29.524Z",
+    "__v": 0
+  },
+  {
+    "_id": "696f93d68a2fb6e43c373850",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "696f93d68a2fb6e43c373851"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "db8d62b2-6a1e-4d13-9c5b-56e130b14596",
+    "createdAt": "2026-01-20T14:40:22.229Z",
+    "updatedAt": "2026-01-20T14:40:22.229Z",
+    "__v": 0
+  },
+  {
+    "_id": "696fd725a42efa9094867289",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "696fd725a42efa909486728a"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "c4a07ed1-bf0b-42d6-a7eb-f7bffefe09ec",
+    "createdAt": "2026-01-20T19:27:33.952Z",
+    "updatedAt": "2026-01-20T19:27:33.952Z",
+    "__v": 0
+  },
+  {
+    "_id": "6971264fe2c25bf3b0ec696c",
+    "products": [
+      {
+        "product": "68848919bc8e707871947ee1",
+        "count": 1,
+        "price": 2399,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761985518/product-images/dags8pneluovh4aa153n.webp",
+        "selectedVariants": [],
+        "_id": "6971264fe2c25bf3b0ec696d"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2399,
+    "guestId": "638491dd-c656-42a1-a28c-6a5a3fcd9b28",
+    "createdAt": "2026-01-21T19:17:35.604Z",
+    "updatedAt": "2026-01-21T19:17:35.604Z",
+    "__v": 0
+  },
+  {
+    "_id": "697346e30aca5cd3dba8dfb9",
+    "products": [
+      {
+        "product": "689c2a6f5f4d61beab2fe577",
+        "count": 1,
+        "price": 499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1755064918/product-images/lri473fd4iovoeiknocn.webp",
+        "selectedVariants": [],
+        "_id": "697346e30aca5cd3dba8dfba"
+      },
+      {
+        "product": "69394f3338f8822c5dcdfb60",
+        "count": 1,
+        "price": 2499,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1765363503/product-images/g2iwaobgrgoqqy3neipy.webp",
+        "selectedVariants": [],
+        "_id": "697346e30aca5cd3dba8dfbb"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 2998,
+    "guestId": "f18b7c93-23d4-4a40-beea-f4c4ae6f4aa5",
+    "createdAt": "2026-01-23T10:01:07.844Z",
+    "updatedAt": "2026-01-23T10:01:07.844Z",
+    "__v": 0
+  },
+  {
+    "_id": "6973ba2f77191aaa6ddf7582",
+    "products": [
+      {
+        "product": "68b53d4f07ab6664639cf4d3",
+        "count": 1,
+        "price": 2699,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1761993375/product-images/xnvtjmz3fmer6iulg8xh.webp",
+        "selectedVariants": [],
+        "_id": "6973ba2f77191aaa6ddf7583"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 2699,
+    "guestId": "bd9df35f-db33-41e3-8b78-a9ecd5fa32d5",
+    "createdAt": "2026-01-23T18:13:03.285Z",
+    "updatedAt": "2026-01-23T18:13:03.285Z",
+    "__v": 0
+  },
+  {
+    "_id": "69759ea4cdf42fc8404f4052",
+    "products": [
+      {
+        "product": "680b05a05acbd0d689228735",
+        "count": 1,
+        "price": 999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1745552798/product-images/oyrqwlrk9lweubn1rhu0.webp",
+        "selectedVariants": [],
+        "_id": "69759ea4cdf42fc8404f4053"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 999,
+    "guestId": "74c68a3a-ec82-47fd-8ab6-3b0db3b84e5c",
+    "createdAt": "2026-01-25T04:40:04.945Z",
+    "updatedAt": "2026-01-25T04:40:04.945Z",
+    "__v": 0
+  },
+  {
+    "_id": "69776f1402cf4bc1d3f13340",
+    "products": [
+      {
+        "product": "68c3c77bc52f65a8a511faec",
+        "count": 2,
+        "price": 2199,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1762238209/product-images/hcydk4ndtkemz5lyufrw.webp",
+        "selectedVariants": [],
+        "_id": "69776f5d3ec13f11da12dbed"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 4398,
+    "guestId": "66ee4397-efef-4b4c-9f09-2d4aaa33ff2b",
+    "createdAt": "2026-01-26T13:41:40.308Z",
+    "updatedAt": "2026-01-26T13:42:53.976Z",
+    "__v": 1
+  },
+  {
+    "_id": "69798f73658620024567b86f",
+    "products": [
+      {
+        "product": "69772152d4261c22e5650b4b",
+        "count": 1,
+        "price": 3099,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1769414991/product-images/vdmcdys12ecuyxdi0eu7.webp",
+        "selectedVariants": [],
+        "_id": "69798f73658620024567b870"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3099,
+    "guestId": "4e45d6a7-5888-4542-a771-dce4de70beee",
+    "createdAt": "2026-01-28T04:24:19.341Z",
+    "updatedAt": "2026-01-28T04:24:19.341Z",
+    "__v": 0
+  },
+  {
+    "_id": "6979cf428188ddf5efff1ef7",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "6979cf428188ddf5efff1ef8"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "bb2a6744-2b6d-4a50-933c-6ff8ea4ba1c5",
+    "createdAt": "2026-01-28T08:56:34.471Z",
+    "updatedAt": "2026-01-28T08:56:34.471Z",
+    "__v": 0
+  },
+  {
+    "_id": "697b705933cd008c1b1ce5a6",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "697b705933cd008c1b1ce5a7"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "56386a08-9a89-400f-9345-6c5acff02ad8",
+    "createdAt": "2026-01-29T14:36:09.641Z",
+    "updatedAt": "2026-01-29T14:36:09.641Z",
+    "__v": 0
+  },
+  {
+    "_id": "697b9908e9879f3fea511b1e",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "697b9908e9879f3fea511b1f"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "016cb4ed-cd58-4ba1-9359-41ccc9bcfcde",
+    "createdAt": "2026-01-29T17:29:44.036Z",
+    "updatedAt": "2026-01-29T17:29:44.036Z",
+    "__v": 0
+  },
+  {
+    "_id": "697dc89ba00cde7556807937",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "697dc89da00cde7556807940"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "4a3eeaa2-7aa8-4bd9-9e3e-fa3d9515458a",
+    "createdAt": "2026-01-31T09:17:15.104Z",
+    "updatedAt": "2026-01-31T09:17:17.962Z",
+    "__v": 1
+  },
+  {
+    "_id": "697f93c6d3cd2442ec4dd19f",
+    "products": [
+      {
+        "product": "68bfcf5a7d2996e484e6a0c4",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1757400907/product-images/n4qfb2jsb1y2yrurlibi.webp",
+        "selectedVariants": [],
+        "_id": "697f93c6d3cd2442ec4dd1a0"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1999,
+    "guestId": "b5ecfebe-7d6c-4bfe-a186-b6cbd4b5bbc9",
+    "createdAt": "2026-02-01T17:56:22.396Z",
+    "updatedAt": "2026-02-01T17:56:22.396Z",
+    "__v": 0
+  },
+  {
+    "_id": "69807bcedb518b4177d9aa45",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "69807bcedb518b4177d9aa46"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "425f1797-355c-413a-ac16-3292a19c3850",
+    "createdAt": "2026-02-02T10:26:22.418Z",
+    "updatedAt": "2026-02-02T10:26:22.418Z",
+    "__v": 0
+  },
+  {
+    "_id": "6991043ed383dd1772450dda",
+    "products": [
+      {
+        "product": "684e7e0761fda069b7bb4f5c",
+        "count": 1,
+        "price": 3999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1760169212/product-images/ikofh7kt8qkogaqnq2ef.webp",
+        "selectedVariants": [],
+        "_id": "6991043ed383dd1772450ddb"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3999,
+    "guestId": "fa27515c-5b80-457f-bc10-7aae480cfbdb",
+    "createdAt": "2026-02-14T23:24:46.509Z",
+    "updatedAt": "2026-02-14T23:24:46.509Z",
+    "__v": 0
+  },
+  {
+    "_id": "6994223d5f563a6ece6fd963",
+    "products": [
+      {
+        "product": "68ccf455f8db2e4e99d43eb2",
+        "count": 1,
+        "price": 1999,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1758262357/product-images/afpnn65c1zy5vdleq1vq.webp",
+        "selectedVariants": [],
+        "_id": "6994223d5f563a6ece6fd964"
+      },
+      {
+        "product": "690f309297a861fb3b08536e",
+        "count": 1,
+        "price": 3849,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1762603150/product-images/o1qdsp2l3nicmyf5kol5.webp",
+        "selectedVariants": [],
+        "_id": "6994223d5f563a6ece6fd965"
+      }
+    ],
+    "deliveryCharges": 0,
+    "cartTotal": 5848,
+    "guestId": "cfbea12c-aa11-4000-ab28-104b2a261a3a",
+    "createdAt": "2026-02-17T08:09:33.286Z",
+    "updatedAt": "2026-02-17T08:09:33.286Z",
+    "__v": 0
+  },
+  {
+    "_id": "6994e9bc806655df0c04e25b",
+    "products": [
+      {
+        "product": "6932c4578b6010b246f61e2c",
+        "count": 1,
+        "price": 1997,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1766642159/product-images/taf9nnnrwa7sfulq6cvg.webp",
+        "selectedVariants": [],
+        "_id": "6994e9bc806655df0c04e25c"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 1997,
+    "guestId": "343939e1-dbfc-4949-a97e-7ce7fdb99b13",
+    "createdAt": "2026-02-17T22:20:44.211Z",
+    "updatedAt": "2026-02-17T22:20:44.211Z",
+    "__v": 0
+  },
+  {
+    "_id": "699d6fc171a183daebe2049c",
+    "products": [
+      {
+        "product": "68848919bc8e707871947ee1",
+        "count": 1,
+        "price": 2299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1753516823/product-images/u6kzvzwhikv8u2aq0mat.webp",
+        "selectedVariants": [],
+        "_id": "699d6fc171a183daebe2049d"
+      },
+      {
+        "product": "6969db687881b673dafa3e4e",
+        "count": 1,
+        "price": 2849,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1768545127/product-images/ookakdnxhobh2lkidjna.webp",
+        "selectedVariants": [],
+        "_id": "699d6fc171a183daebe2049e"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 5148,
+    "guestId": "b517d938-c67c-473d-92ec-15a97d5a7090",
+    "createdAt": "2026-02-24T09:30:41.894Z",
+    "updatedAt": "2026-02-24T09:30:41.894Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a8ee2d68c598a59bd7b674a",
+    "products": [
+      {
+        "product": "697710c3b82713ceb5594c2d",
+        "count": 1,
+        "price": 3299,
+        "image": "https://res.cloudinary.com/dmcgfwmuf/image/upload/v1769410751/product-images/dgnlwjzc0g2tndkmnfja.webp",
+        "selectedVariants": [],
+        "_id": "6a8eea535dfbb04bf1b14a6a"
+      }
+    ],
+    "deliveryCharges": 250,
+    "cartTotal": 3299,
+    "guestId": "7ba6f866-7b5c-4f28-af5b-00af8fb7a55f",
+    "createdAt": "2026-08-26T12:57:58.013Z",
+    "updatedAt": "2026-08-26T13:29:55.064Z",
+    "__v": 2
+  }
+]

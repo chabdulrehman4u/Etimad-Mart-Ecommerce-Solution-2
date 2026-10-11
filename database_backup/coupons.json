@@ -1,0 +1,21 @@
+[
+  {
+    "_id": "68d0f7c0f8db2e4e99daa41e",
+    "code": "FN10",
+    "type": "percent",
+    "value": 10,
+    "maxDiscount": 200,
+    "minOrder": 500,
+    "startsAt": "2025-09-22T02:15:00.000Z",
+    "expiresAt": "2025-09-26T02:15:00.000Z",
+    "usageLimit": 1,
+    "perUserLimit": 1,
+    "active": false,
+    "notes": "Save 10%.",
+    "usedCount": 0,
+    "allowedCategoryIds": [],
+    "createdAt": "2025-09-22T07:16:16.857Z",
+    "updatedAt": "2025-11-04T06:57:53.753Z",
+    "__v": 0
+  }
+]
