@@ -1,3 +1,5 @@
+import Landing from "./Landing";
+import {offerFor, shipping} from "../../landing";
 import { AnimatePresence, motion } from "framer-motion";
 import React, {
   lazy,
@@ -239,6 +241,7 @@ const SingleProduct = () => {
   }, [afterImageSentinelRef.current]);
   const currentPrice = useMemo(() => {
     if (!product) return 0;
+    if (offerFor(product)?.price != null) return offerFor(product).price;
     // Resolve base price with regional override if present
     const regionalObj = regionId
       ? (
@@ -586,6 +589,17 @@ const SingleProduct = () => {
       setLoading(true);
       setError(null);
       const response = await getProductBySlug(slug, { regionId });
+      const promo = offerFor(response?.product);
+      if (promo) {
+        setSelectedQuantity(1);
+        setSelectedVariants({});
+        setSelectedTierIndex(null);
+      }
+      if (promo?.price != null) {
+        response.product = { ...response.product, salePrice: promo.price,
+          freeShipping: promo.shipping === 0, deliveryCharges: promo.shipping,
+          specialOfferEnabled: false, isDod: false };
+      }
       setProduct(response?.product);
       setOriginalPrice(
         response?.product?.salePrice || response?.product?.price
@@ -604,7 +618,7 @@ const SingleProduct = () => {
       );
 
       // Preload all images
-      allImages.forEach((img) => {
+      if (!promo) allImages.forEach((img) => {
         const image = new Image();
         image.src = img;
         image.onload = () => handleImageLoad(img);
@@ -932,7 +946,7 @@ const SingleProduct = () => {
           count: selectedQuantity,
           selectedVariants: [{ name: variantName, values: [value] }],
           freeShipping: product?.freeShipping,
-          deliveryCharges: product?.freeShipping ? 0 : 250,
+          deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
           // annotate selected tier for reference
           ...(product?.volumeTierEnabled && selectedTierIndex !== null
             ? { selectedTier: product.volumeTiers[selectedTierIndex] }
@@ -969,7 +983,7 @@ const SingleProduct = () => {
         count: selectedQuantity,
         selectedVariants: [],
         freeShipping: product?.freeShipping,
-        deliveryCharges: product?.freeShipping ? 0 : 250,
+        deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
         ...(product?.volumeTierEnabled && selectedTierIndex !== null
           ? { selectedTier: product.volumeTiers[selectedTierIndex] }
           : {}),
@@ -1092,7 +1106,7 @@ const SingleProduct = () => {
           count: selectedQuantity,
           selectedVariants: [{ name: variantName, values: [value] }],
           freeShipping: product?.freeShipping,
-          deliveryCharges: product?.freeShipping ? 0 : 250,
+          deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
           ...(product?.volumeTierEnabled && selectedTierIndex !== null
             ? { selectedTier: product.volumeTiers[selectedTierIndex] }
             : {}),
@@ -1122,7 +1136,7 @@ const SingleProduct = () => {
         count: selectedQuantity,
         selectedVariants: [],
         freeShipping: product?.freeShipping,
-        deliveryCharges: product?.freeShipping ? 0 : 250,
+        deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
         ...(product?.volumeTierEnabled && selectedTierIndex !== null
           ? { selectedTier: product.volumeTiers[selectedTierIndex] }
           : {}),
@@ -1133,9 +1147,7 @@ const SingleProduct = () => {
         // For logged-in users, send all items in one API call
         const cartPayload = {
           products: cartItemsToAdd,
-          deliveryCharges: cartItemsToAdd.every((i) => i.freeShipping)
-            ? 0
-            : 250,
+          deliveryCharges: shipping(cartItemsToAdd),
         };
         // Debug: Inspect Buy Now payload
         try {
@@ -1169,6 +1181,9 @@ const SingleProduct = () => {
           currency: "PKR",
         });
         toast.success("Proceeding to checkout...");
+        if (offerFor(product)) track("InitiateCheckout", {
+          content_ids: [product._id], currency: "PKR", value: currentPrice
+        });
         navigateTo("/cart/checkout");
       } else {
         // For guest users, just add all to Redux
@@ -1186,6 +1201,9 @@ const SingleProduct = () => {
           currency: "PKR",
         });
         toast.success("Proceeding to checkout...");
+        if (offerFor(product)) track("InitiateCheckout", {
+          content_ids: [product._id], currency: "PKR", value: currentPrice
+        });
         navigateTo("/cart/checkout");
       }
     } catch (error) {
@@ -1272,7 +1290,7 @@ const SingleProduct = () => {
     const message = `*🛒 New Order Request*\n\n*Product:* ${product?.title}\n*Price:* Rs ${currentPrice}\n*Image:* ${imageLink}\n*View Product:* ${productLink}${variantsText}\n\nThank you!`;
 
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
-      message
+      offerFor(product) ? message + "\nDelivery: Rs. " + (offerFor(product).shipping ?? (product.freeShipping ? 0 : 250)) : message
     )}`;
     window.open(url, "_blank");
 
@@ -1318,7 +1336,7 @@ const SingleProduct = () => {
     return getProductFaqSchema(product);
   }, [product]);
 
-  // Now do early returns
+  const offer = offerFor(product);
   if (loading) return <SingleProductSkeleton />;
   if (!product)
     return <div className="py-20 text-center">Product not found!</div>;
@@ -1376,6 +1394,9 @@ const SingleProduct = () => {
         )}
       </Helmet>
 
+      {offer ? <Landing key={slug} product={product} offer={offer} price={currentPrice}
+        getImageUrl={getImageUrl} cart={handleAddToCart} buy={handleByNow}
+        whatsapp={handleWhatsAppOrder} reviews={() => setReviewsOpen(true)} /> : <>
       <div className="flex flex-col gap-0 lg:flex-row">
         {/* Product Images */}
         <div className="flex flex-col w-full lg:w-1/2 lg:flex-row">
@@ -2242,6 +2263,7 @@ const SingleProduct = () => {
         />
       </div>
 
+      </>}
       {/* Cart Drawer */}
       <Suspense fallback={<SingleProductSkeleton />}>
         <LazyCartDrawer
@@ -2319,7 +2341,7 @@ const SingleProduct = () => {
         )}
       </AnimatePresence>
 
-      {/* Mobile Sticky Actions */}
+      {!offer && (
       <div className="fixed bottom-0 left-0 right-0 z-50 p-4 bg-white border-t border-gray-200 shadow-lg lg:hidden">
         <div className="flex flex-col gap-3">
           <div className="flex gap-2">
@@ -2354,7 +2376,7 @@ const SingleProduct = () => {
         </div>
       </div>
 
-      {/* Add bottom padding to prevent content from being hidden behind sticky buttons on mobile */}
+      )}
       <div className="h-32 lg:hidden"></div>
 
       {/* Drawer/Modal for variant selection */}

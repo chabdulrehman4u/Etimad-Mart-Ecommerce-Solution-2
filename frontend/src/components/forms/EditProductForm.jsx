@@ -49,6 +49,7 @@ const EditProductForm = ({
   const [existingImageAltMap, setExistingImageAltMap] = useState({});
   const [expandedAltIndex, setExpandedAltIndex] = useState(null);
   const [expandedVariantAlt, setExpandedVariantAlt] = useState(null); // {vi, vxi}
+  const [landingEnabled, setLandingEnabled] = useState(false);
   const [freeShipping, setFreeShipping] = useState(false);
   const [tempSpecialOfferStart, setTempSpecialOfferStart] = useState(null);
   const [tempSpecialOfferEnd, setTempSpecialOfferEnd] = useState(null);
@@ -87,6 +88,7 @@ const EditProductForm = ({
         })),
       }));
 
+      setLandingEnabled(Boolean(defaultValues.landingEnabled));
       setFreeShipping(defaultValues.freeShipping || false);
 
       setFormData({
@@ -521,7 +523,7 @@ const EditProductForm = ({
       .filter(Boolean);
     submissionData.append("existingImages", JSON.stringify(existingImageRefs));
 
-    // Add freeShipping value
+    submissionData.append("landingEnabled", landingEnabled);
     submissionData.append("freeShipping", freeShipping);
 
     submissionData.append("specialOfferEnabled", formData.specialOfferEnabled);
@@ -1545,6 +1547,13 @@ const EditProductForm = ({
         </div>
       )}
 
+      {defaultValues?.slug !== "kemei-6331-3in1-trimmer" && (
+        <label className="block mb-4 font-medium">
+          <input type="checkbox" className="mr-2" checked={landingEnabled}
+            onChange={e => setLandingEnabled(e.target.checked)} />
+          Use campaign landing page (single products without variants or volume tiers)
+        </label>
+      )}
       {/* Free shipping */}
       <div className="mb-4">
         <label className="block font-medium mb-2">

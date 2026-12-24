@@ -1,3 +1,4 @@
+import {shipping} from "../../landing";
 import React, { useEffect, useState } from "react";
 import Drawer from "react-modern-drawer";
 import { useSelector, useDispatch } from "react-redux";
@@ -48,7 +49,7 @@ const CartDrawer = ({ isDrawerOpen, setIsDrawerOpen }) => {
       const id = computeKey(item);
       // Prepare new cart state before dispatch to reuse for backend sync
       const newCartItems = cartItems.filter(ci => computeKey(ci) !== id);
-      const deliveryCharges = newCartItems.every(i => i.freeShipping) ? 0 : 250;
+      const deliveryCharges = shipping(newCartItems);
 
       dispatch(removeFromCart({ id }));
 

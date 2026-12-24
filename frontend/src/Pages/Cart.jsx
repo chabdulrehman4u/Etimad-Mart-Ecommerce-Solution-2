@@ -1,3 +1,4 @@
+import {cartOffer, shipping} from "../landing";
 import React, { useEffect, useState } from "react";
 import { toast } from "react-hot-toast";
 import { MdDeleteOutline } from "react-icons/md";
@@ -130,6 +131,7 @@ const Cart = () => {
   const FREE_THRESHOLD = 4000;
   const deliveryCharges = (() => {
     if (cartData.length === 0) return 0;
+    if (cartData.length === 1 && cartOffer(cartData[0])) return shipping(cartData);
     // Threshold-based free delivery
     if (totalPrice >= FREE_THRESHOLD) return 0;
     // Fallback: all items have freeShipping

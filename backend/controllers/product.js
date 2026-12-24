@@ -602,6 +602,9 @@ const updateProduct = async (req, res) => {
             );
         }
 
+        if (req.body.landingEnabled !== undefined) {
+            product.landingEnabled = String(req.body.landingEnabled) === "true";
+        }
         // Handle Free Shipping & Delivery Charges
         if (req.body.freeShipping !== undefined) {
             const isFreeShipping = req.body.freeShipping === 'true' || req.body.freeShipping === true;
