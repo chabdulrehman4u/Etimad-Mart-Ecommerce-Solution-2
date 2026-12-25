@@ -1,4 +1,3 @@
-import {shipping} from "../landing";
 import { createSlice } from '@reduxjs/toolkit';
 
 const cartSlice = createSlice({
@@ -45,7 +44,7 @@ const cartSlice = createSlice({
 
             // Update cart level freeShipping and deliveryCharges based on products
             state.freeShipping = state.products.every(item => item.freeShipping);
-            state.deliveryCharges = shipping(state.products);
+            state.deliveryCharges = state.products.every(item => item.freeShipping) ? 0 : 250;
 
             // Update the cart total
             state.cartTotal = state.products.reduce((total, item) => total + item.price * item.count, 0);
@@ -74,7 +73,7 @@ const cartSlice = createSlice({
                 
                 // Update cart level freeShipping and deliveryCharges
                 state.freeShipping = state.products.every(item => item.freeShipping);
-                state.deliveryCharges = shipping(state.products);
+                state.deliveryCharges = state.products.every(item => item.freeShipping) ? 0 : 250;
                 
                 localStorage.setItem('cartproducts', JSON.stringify(state.products));
                 localStorage.setItem('cartTotal', state.cartTotal.toString());
@@ -98,7 +97,7 @@ const cartSlice = createSlice({
                 
                 // Update cart level freeShipping and deliveryCharges
                 state.freeShipping = state.products.every(item => item.freeShipping);
-                state.deliveryCharges = shipping(state.products);
+                state.deliveryCharges = state.products.every(item => item.freeShipping) ? 0 : 250;
                 
                 localStorage.setItem('cartproducts', JSON.stringify(state.products));
                 localStorage.setItem('cartTotal', state.cartTotal.toString());

@@ -1,5 +1,3 @@
-import { modelOf, campaignPath } from "../kemei";
-import { cartOffer } from "../landing";
 import React, { useEffect, useState } from "react";
 import toast from "react-hot-toast";
 import { useNavigate } from "react-router-dom";
@@ -20,8 +18,6 @@ const Checkout = () => {
   const cartState = useSelector((state) => state.cart);
   const userId = user?._id;
   const [cartItems, setCartItems] = useState(null);
-  const featured = cartItems?.products?.length > 0 && cartItems.products.every(item=>cartOffer(item));
-  const [showCoupon, setShowCoupon] = useState(false);
   // console.log("Cart items in checkout", cartItems);
   const [loading, setLoading] = useState(false);
   const [formData, setFormData] = useState({
@@ -104,14 +100,6 @@ const Checkout = () => {
           cartData = normalizeCartData(cartState, false);
         }
 
-        if (cartData?.products?.length && cartData.products.every(item=>cartOffer(item))) {
-          const item = cartData.products[0];
-          const promo = cartOffer(item);
-          if (promo?.price != null) {
-            cartData = { ...cartData, products: cartData.products.map(row=>({...row, price:promo.price})),
-              freeShipping: promo.shipping === 0, deliveryCharges: promo.shipping };
-          }
-        }
         // Debug: Inspect normalized cart data
         try {
           console.log("[Checkout] Normalized cart data:", {
@@ -326,8 +314,8 @@ const Checkout = () => {
       // CRITICAL: Wait for Purchase event to be sent before navigating
       // This prevents the tracking request from being cancelled
       setTimeout(() => {
-        navigateTo(dest + campaignPath("",window.location.search).replace("?", "&"), {
-          state: { orderId: response?.data?.order?._id, fromCheckout: true, featured: Boolean(featured) },
+        navigateTo(dest, {
+          state: { orderId: response?.data?.order?._id, fromCheckout: true },
         });
       }, 500); // 500ms delay ensures tracking completes
     } catch (error) {
@@ -419,7 +407,7 @@ const Checkout = () => {
                     title={item.title}
                     className="text-sm font-medium line-clamp-2 sm:text-base"
                   >
-                    {modelOf(item) && <strong>{modelOf(item)} ? </strong>}{truncateTitle(item.title, 60)}
+                    {truncateTitle(item.title, 60)}
                   </span>
                   <span className="mt-1 text-sm font-semibold text-right text-gray-800 sm:text-base">
                     Rs.{(item.price * item.count).toLocaleString()}
@@ -428,8 +416,7 @@ const Checkout = () => {
               </motion.div>
             ))}
           </div>
-          {featured && <button type="button" aria-expanded={showCoupon} onClick={()=>setShowCoupon(!showCoupon)} className="underline py-3">Have a coupon?</button>}
-          {(!featured || showCoupon) && (
+          {/* Coupon */}
           <motion.div
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -474,7 +461,6 @@ const Checkout = () => {
               <p className="mt-2 text-sm text-green-700">Applied coupon: <strong>{couponAppliedCode}</strong></p>
             )}
           </motion.div>
-          )}
           <div className="flex flex-col mt-4">
             <div className="flex justify-between p-2 border-b border-gray-200">
               <span className="font-semibold text-gray-700">
@@ -559,7 +545,7 @@ const Checkout = () => {
               <div>
               <input
                 type="text"
-                name="city" list={featured ? "cities" : undefined}
+                name="city"
                 autoComplete="address-level2"
                 value={formData.city}
                 onChange={handleInputChange}
@@ -608,10 +594,7 @@ const Checkout = () => {
           ></textarea>
         </motion.div>
 
-        {featured && <a href="https://wa.me/923071111832" target="_blank" rel="noreferrer" className="underline block py-3">Ask for a delivery estimate on WhatsApp</a>}
-        {featured && <datalist id="cities">
-          {["Karachi","Lahore","Islamabad","Rawalpindi","Faisalabad","Multan","Peshawar","Quetta","Sialkot","Gujranwala","Hyderabad","Bahawalpur","Sukkur","Abbottabad"].map(city => <option key={city} value={city}/>)}
-        </datalist>}
+        {/* Place Order Button */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -650,7 +633,7 @@ const Checkout = () => {
                 Processing...
               </span>
             ) : (
-              featured ? "Place Order - Rs. " + Math.max(0, calculateTotalPrice() + cartItems.deliveryCharges - couponDiscount).toLocaleString("en-US") : "Place Order"
+              "Place Order"
             )}
           </motion.button>
         </motion.div>

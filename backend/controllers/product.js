@@ -392,7 +392,7 @@ const updateProduct = async (req, res) => {
         }
 
         // Handle optional slug update
-        if (slug !== undefined && product.slug !== "kemei-6331-3in1-trimmer") {
+        if (slug !== undefined) {
             const oldSlug = product.slug;
             const newSlug = generateSlug(title, slug); // Pass title for fallback in case of empty slug
             if (oldSlug && oldSlug !== newSlug) {
@@ -602,9 +602,6 @@ const updateProduct = async (req, res) => {
             );
         }
 
-        if (req.body.landingEnabled !== undefined) {
-            product.landingEnabled = String(req.body.landingEnabled) === "true";
-        }
         // Handle Free Shipping & Delivery Charges
         if (req.body.freeShipping !== undefined) {
             const isFreeShipping = req.body.freeShipping === 'true' || req.body.freeShipping === true;
@@ -665,8 +662,7 @@ const updateProduct = async (req, res) => {
         product.brand = brandId;
         product.tags = tagIds.length > 0 ? tagIds : product.tags;
         product.images = updatedImages;
-        // Stock belongs to inventory, never replace it with a stale edit form.
-        if (product.slug !== "kemei-6331-3in1-trimmer") product.variants = updatedVariants;
+        product.variants = updatedVariants;
         product.volumeTiers = updatedVolumeTiers;
         product.metaDescription = metaDescription || product.metaDescription;
         if (parsedFaqs !== null) {

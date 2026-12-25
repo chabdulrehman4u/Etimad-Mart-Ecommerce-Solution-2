@@ -1,5 +1,3 @@
-import {campaignPath} from "../../kemei";
-import {shipping} from "../../landing";
 import React, { useEffect, useState } from "react";
 import Drawer from "react-modern-drawer";
 import { useSelector, useDispatch } from "react-redux";
@@ -50,7 +48,7 @@ const CartDrawer = ({ isDrawerOpen, setIsDrawerOpen }) => {
       const id = computeKey(item);
       // Prepare new cart state before dispatch to reuse for backend sync
       const newCartItems = cartItems.filter(ci => computeKey(ci) !== id);
-      const deliveryCharges = shipping(newCartItems);
+      const deliveryCharges = newCartItems.every(i => i.freeShipping) ? 0 : 250;
 
       dispatch(removeFromCart({ id }));
 
@@ -137,7 +135,7 @@ const CartDrawer = ({ isDrawerOpen, setIsDrawerOpen }) => {
           <p>Rs. {cartTotal}</p>
         </div>
         <Link
-          to={campaignPath("/cart",window.location.search)}
+          to="/cart"
           className="bg-primary/80 absolutet bottom-0 no-underline text-secondary font-bold py-2 my-1 px-4 text-center hover:bg-primary"
           onClick={() => setIsDrawerOpen(false)}
         >

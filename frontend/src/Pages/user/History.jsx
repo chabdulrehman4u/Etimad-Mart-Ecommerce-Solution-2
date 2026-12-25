@@ -149,7 +149,6 @@ const History = () => {
                   </svg>
                 )}
               </div>
-              {location.state?.featured && <a className="underline text-green-700" href="https://wa.me/923071111832">WhatsApp order support</a>}
               <h3 className="text-2xl font-extrabold text-gray-900 mb-1">Order placed 🎉</h3>
               <p className="text-gray-600 mb-1">We’ll contact you shortly to confirm. You can review details below anytime.</p>
               <p className="text-gray-700 font-bold mb-2 text-sm md:text-base" dir="rtl">آپ کا آرڈر موصول ہو گیا ہے۔ تصدیق کے لیے ہم جلد آپ سے رابطہ کریں گے۔ تفصیلات نیچے دیکھیں۔</p>

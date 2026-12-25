@@ -1,7 +1,3 @@
-import * as kit from "../../kemei";
-import Kemei from "./Kemei";
-import Landing from "./Landing";
-import {offerFor, shipping} from "../../landing";
 import { AnimatePresence, motion } from "framer-motion";
 import React, {
   lazy,
@@ -198,10 +194,8 @@ const SingleProduct = () => {
     return 'Variant Image';
   }, [product, getImageUrl]);
 
-  const viewed = useRef(null);
   useEffect(() => {
-    if (product && viewed.current !== product._id) {
-      viewed.current = product._id;
+    if (product) {
       track("ViewContent", {
         content_ids: [product._id],
         content_name: product.title,
@@ -226,7 +220,7 @@ const SingleProduct = () => {
         setSelectedImage(firstImage);
       }
     }
-  }, [product, selectedImage, getImageUrl, track, trackTikTok]);
+  }, [product, selectedImage, getImageUrl]);
 
   // Show edge tabs on mobile after main image area is scrolled past
   useEffect(() => {
@@ -243,11 +237,8 @@ const SingleProduct = () => {
     observer.observe(sentinel);
     return () => observer.disconnect();
   }, [afterImageSentinelRef.current]);
-  const isKit = product?.slug === kit.slug;
-  const sku = selectedVariants.Model?.[0] || kit.usb;
   const currentPrice = useMemo(() => {
     if (!product) return 0;
-    if (offerFor(product)?.price != null) return offerFor(product).price;
     // Resolve base price with regional override if present
     const regionalObj = regionId
       ? (
@@ -595,18 +586,6 @@ const SingleProduct = () => {
       setLoading(true);
       setError(null);
       const response = await getProductBySlug(slug, { regionId });
-      const promo = offerFor(response?.product);
-      if (promo) {
-        setSelectedQuantity(1);
-        setSelectedVariants({});
-        setSelectedTierIndex(null);
-      }
-      if (promo?.price != null) {
-        response.product = { ...response.product, salePrice: promo.price,
-          freeShipping: promo.shipping === 0, deliveryCharges: promo.shipping,
-          specialOfferEnabled: false, isDod: false };
-      }
-      if (slug === kit.slug) response.product.title = kit.title;
       setProduct(response?.product);
       setOriginalPrice(
         response?.product?.salePrice || response?.product?.price
@@ -625,7 +604,7 @@ const SingleProduct = () => {
       );
 
       // Preload all images
-      if (!promo) allImages.forEach((img) => {
+      allImages.forEach((img) => {
         const image = new Image();
         image.src = img;
         image.onload = () => handleImageLoad(img);
@@ -652,7 +631,7 @@ const SingleProduct = () => {
         setSelectedImage(getImageUrl(response.product.images[0]));
       }
       // Clear any potential initial variant selections on product load
-      setSelectedVariants(slug === kit.slug ? {Model:[kit.available(response.product,kit.usb) === 0 && kit.available(response.product,kit.ac)>0 ? kit.ac : kit.usb]} : {});
+      setSelectedVariants({});
 
       // setLoading(false); // Removed from here
     } catch (error) {
@@ -953,13 +932,13 @@ const SingleProduct = () => {
           count: selectedQuantity,
           selectedVariants: [{ name: variantName, values: [value] }],
           freeShipping: product?.freeShipping,
-          deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
+          deliveryCharges: product?.freeShipping ? 0 : 250,
           // annotate selected tier for reference
           ...(product?.volumeTierEnabled && selectedTierIndex !== null
             ? { selectedTier: product.volumeTiers[selectedTierIndex] }
             : {}),
         };
-        cartItemsToAdd.push(product.slug === kit.slug ? kit.line(product,value,currentPrice,offerFor(product).shipping) : cartItem);
+        cartItemsToAdd.push(cartItem);
       });
     });
 
@@ -990,7 +969,7 @@ const SingleProduct = () => {
         count: selectedQuantity,
         selectedVariants: [],
         freeShipping: product?.freeShipping,
-        deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
+        deliveryCharges: product?.freeShipping ? 0 : 250,
         ...(product?.volumeTierEnabled && selectedTierIndex !== null
           ? { selectedTier: product.volumeTiers[selectedTierIndex] }
           : {}),
@@ -1113,12 +1092,12 @@ const SingleProduct = () => {
           count: selectedQuantity,
           selectedVariants: [{ name: variantName, values: [value] }],
           freeShipping: product?.freeShipping,
-          deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
+          deliveryCharges: product?.freeShipping ? 0 : 250,
           ...(product?.volumeTierEnabled && selectedTierIndex !== null
             ? { selectedTier: product.volumeTiers[selectedTierIndex] }
             : {}),
         };
-        cartItemsToAdd.push(product.slug === kit.slug ? kit.line(product,value,currentPrice,offerFor(product).shipping) : cartItem);
+        cartItemsToAdd.push(cartItem);
       });
     });
     if (cartItemsToAdd.length === 0) {
@@ -1143,7 +1122,7 @@ const SingleProduct = () => {
         count: selectedQuantity,
         selectedVariants: [],
         freeShipping: product?.freeShipping,
-        deliveryCharges: offerFor(product)?.shipping ?? (product?.freeShipping ? 0 : 250),
+        deliveryCharges: product?.freeShipping ? 0 : 250,
         ...(product?.volumeTierEnabled && selectedTierIndex !== null
           ? { selectedTier: product.volumeTiers[selectedTierIndex] }
           : {}),
@@ -1152,16 +1131,11 @@ const SingleProduct = () => {
     try {
       if (userId) {
         // For logged-in users, send all items in one API call
-        let products = cartItemsToAdd;
-        if (product.slug === kit.slug) {
-          const next = cartItemsToAdd[0];
-          const prior = currentCartItems.find(i=>i.cartItemId===next.cartItemId);
-          products = [...currentCartItems.filter(i=>i.cartItemId!==next.cartItemId),
-            {...next,count:next.count+(prior?.count || 0)}];
-        }
         const cartPayload = {
-          products,
-          deliveryCharges: shipping(products),
+          products: cartItemsToAdd,
+          deliveryCharges: cartItemsToAdd.every((i) => i.freeShipping)
+            ? 0
+            : 250,
         };
         // Debug: Inspect Buy Now payload
         try {
@@ -1195,10 +1169,7 @@ const SingleProduct = () => {
           currency: "PKR",
         });
         toast.success("Proceeding to checkout...");
-        if (offerFor(product)) track("InitiateCheckout", {
-          content_ids: [product._id], currency: "PKR", value: currentPrice
-        });
-        navigateTo(kit.campaignPath("/cart/checkout", window.location.search));
+        navigateTo("/cart/checkout");
       } else {
         // For guest users, just add all to Redux
         cartItemsToAdd.forEach((cartItem) => dispatch(addToCart(cartItem)));
@@ -1215,10 +1186,7 @@ const SingleProduct = () => {
           currency: "PKR",
         });
         toast.success("Proceeding to checkout...");
-        if (offerFor(product)) track("InitiateCheckout", {
-          content_ids: [product._id], currency: "PKR", value: currentPrice
-        });
-        navigateTo(kit.campaignPath("/cart/checkout", window.location.search));
+        navigateTo("/cart/checkout");
       }
     } catch (error) {
       toast.error("Failed to proceed to checkout. Please try again.");
@@ -1233,7 +1201,6 @@ const SingleProduct = () => {
     currentPrice,
     dispatch,
     userId,
-    currentCartItems,
     navigateTo,
     track,
   ]);
@@ -1283,11 +1250,6 @@ const SingleProduct = () => {
     const phoneNumber = "923071111832";
     const productLink = window.location.href;
     let imageLink = getImageUrl(product?.images?.[0]);
-    if (product.slug === kit.slug) {
-      const id = selectedVariants.Model?.[0];
-      const first = kit.models[id]?.gallery[0];
-      imageLink = first ? window.location.origin + kit.photo(id,first[0]) : productLink;
-    }
     if (
       product?.volumeTierEnabled &&
       selectedTierIndex !== null &&
@@ -1310,7 +1272,7 @@ const SingleProduct = () => {
     const message = `*🛒 New Order Request*\n\n*Product:* ${product?.title}\n*Price:* Rs ${currentPrice}\n*Image:* ${imageLink}\n*View Product:* ${productLink}${variantsText}\n\nThank you!`;
 
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
-      offerFor(product) ? message + "\nDelivery: Rs. " + (offerFor(product).shipping ?? (product.freeShipping ? 0 : 250)) : message
+      message
     )}`;
     window.open(url, "_blank");
 
@@ -1349,7 +1311,6 @@ const SingleProduct = () => {
 
   // Memoize schema data to prevent duplicate generation
   const schemaData = useMemo(() => {
-    if (product?.slug === kit.slug) return kit.structured(product,currentPrice);
     return getProductSchemaData(product, currentPrice);
   }, [product, currentPrice]);
 
@@ -1357,43 +1318,34 @@ const SingleProduct = () => {
     return getProductFaqSchema(product);
   }, [product]);
 
-  const offer = offerFor(product);
+  // Now do early returns
   if (loading) return <SingleProductSkeleton />;
   if (!product)
     return <div className="py-20 text-center">Product not found!</div>;
   if (!schemaData) return null;
-  function purchaseKit(action) {
-    const inCart = currentCartItems.find(i=>i.productId===product._id && kit.modelOf(i)===sku);
-    if (!(kit.available(product,sku) > (inCart?.count || 0))) {
-      toast.error("No more units available for this model.");
-      return;
-    }
-    return action();
-  }
 
   return (
     <div className="px-4 pt-1 max-w-screen md:px-8 lg:px-8 md:pt-3">
       <Helmet>
         <title>
-          {isKit ? kit.seo : product.title
+          {product.title
             ? `${product.title} | Etimad Mart`
             : "Product | Etimad Mart"}
         </title>
         <meta
           name="description"
-          content={isKit ? kit.description : product.metaDescription || product.description || ""}
+          content={product.metaDescription || product.description || ""}
         />
         <meta property="og:type" content="product" />
-        {isKit && <meta property="og:url" content={kit.canonical} />}
-        <meta property="og:title" content={isKit ? kit.seo : product?.title || "Product"} />
+        <meta property="og:title" content={product?.title || "Product"} />
         <meta
           property="og:description"
-          content={isKit ? kit.description : product?.description?.substring(0, 160) || ""}
+          content={product?.description?.substring(0, 160) || ""}
         />
         <meta
           property="og:image"
           content={
-            isKit ? "https://etimadmart.com"+kit.photo(kit.usb,"flat-lay") : getImageUrl(product?.images?.[0]) ||
+            getImageUrl(product?.images?.[0]) ||
             selectedImage ||
             "default-image.jpg"
           }
@@ -1411,25 +1363,19 @@ const SingleProduct = () => {
         <meta
           name="twitter:image"
           content={
-            isKit ? "https://etimadmart.com"+kit.photo(kit.usb,"flat-lay") : getImageUrl(product?.images?.[0]) ||
+            getImageUrl(product?.images?.[0]) ||
             selectedImage ||
             "default-image.jpg"
           }
         />
-        <link rel="canonical" href={isKit ? kit.canonical : window.location.href} />
+        <link rel="canonical" href={window.location.href} />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(schemaData)}</script>
-        {!isKit && faqSchema && (
+        {faqSchema && (
           <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         )}
       </Helmet>
 
-      {isKit ? <Kemei product={product} offer={offer} sku={sku}
-        drawer={isDrawerOpen || reviewsOpen} choose={id=>setSelectedVariants({Model:[id]})}
-        cart={()=>purchaseKit(handleAddToCart)} buy={()=>purchaseKit(handleByNow)}
-        whatsapp={handleWhatsAppOrder} reviews={()=>setReviewsOpen(true)}/> : offer ? <Landing key={slug} product={product} offer={offer} price={currentPrice}
-        getImageUrl={getImageUrl} cart={handleAddToCart} buy={handleByNow}
-        whatsapp={handleWhatsAppOrder} reviews={() => setReviewsOpen(true)} /> : <>
       <div className="flex flex-col gap-0 lg:flex-row">
         {/* Product Images */}
         <div className="flex flex-col w-full lg:w-1/2 lg:flex-row">
@@ -2296,7 +2242,6 @@ const SingleProduct = () => {
         />
       </div>
 
-      </>}
       {/* Cart Drawer */}
       <Suspense fallback={<SingleProductSkeleton />}>
         <LazyCartDrawer
@@ -2374,7 +2319,7 @@ const SingleProduct = () => {
         )}
       </AnimatePresence>
 
-      {!offer && (
+      {/* Mobile Sticky Actions */}
       <div className="fixed bottom-0 left-0 right-0 z-50 p-4 bg-white border-t border-gray-200 shadow-lg lg:hidden">
         <div className="flex flex-col gap-3">
           <div className="flex gap-2">
@@ -2409,7 +2354,7 @@ const SingleProduct = () => {
         </div>
       </div>
 
-      )}
+      {/* Add bottom padding to prevent content from being hidden behind sticky buttons on mobile */}
       <div className="h-32 lg:hidden"></div>
 
       {/* Drawer/Modal for variant selection */}

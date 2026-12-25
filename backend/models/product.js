@@ -15,7 +15,6 @@ const variantValueSchema = new mongoose.Schema({
         default: "",
         trim: true,
     },
-    stock: { type: Number, min: 0, validate: Number.isSafeInteger },
     price: Number
 });
 
@@ -104,7 +103,6 @@ const productSchema = new mongoose.Schema({
         type: Number,
         default: 0,
     },
-    landingEnabled: Boolean,
     freeShipping: {
         type: Boolean,
         default: false,
@@ -199,7 +197,7 @@ productSchema.pre('save', function (next) {
     if (!this.slug) {
         this.slug = slugify(this.title, { lower: true, strict: true });
     }
-    this.deliveryCharges = this.freeShipping ? 0 : (this.slug === "kemei-6331-3in1-trimmer" ? 249 : 250);
+    this.deliveryCharges = this.freeShipping ? 0 : 250;
     next();
 });
 
