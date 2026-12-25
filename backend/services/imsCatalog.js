@@ -24,7 +24,7 @@ function catalog(items,categories,origin,sourceBrands=[]){
   const brands=new Map();
   const byId=new Map(sourceBrands.map(b=>[String(b._id),slug(b.name)]));
   const names=new Map(sourceBrands.map(b=>[slug(b.name),b.name]));
-  for(const name of ['Kemei','Jawa','VGR','Daling','Dingling','RAF','Sokany','Keune','Remington','Geemy','Boli','Philips','Bosch','Sinbo','Panasonic','Waer','Shinon','Yandou','Osaka','Fanyi','Qirui','Redden','Sildne','Star-X','Plutoo','Mdsectop','Sportsman','Hair Tec','Pro Wax','Flawless']){
+  for(const name of ['Kemei','Jawa','VGR','Daling','Dingling','RAF','Sokany','Keune','Remington','Geemy','Boli','Philips','Bosch','Sinbo','Panasonic','Waer','Shinon','Yandou','Osaka','Fanyi','Qirui','Redden','Sildne','Star-X','Plutoo','Mdsectop','Sportsman','Hair Tec','Turk','NQ G Star','NQ Star','One Step','RB','Vintage','Pro Wax','Flawless']){
     names.set(slug(name),name);
   }
   names.delete('no-brand');
@@ -135,7 +135,7 @@ function mount(app){
   });
   app.use(async(req,res,next)=>{
     if(/^\/api\/v1\/product\/ims-listings(?:\/|$)/i.test(req.path))return next();
-    if(!/^\/(api\/v1\/(product|category|sub|homepage-data|search|brand|cart|order|review|coupon|pageLayout)(\/|$)|sitemap\.xml|product-feed\.csv)/i.test(req.path))return next();
+    if(!/^\/(api\/v1\/(product|category|sub|homepage-data|search|brand|cart|order|review|coupon|pageLayout)(\/|$)|sitemap\.xml|product-feed\.csv|meta-catalog\.csv)/i.test(req.path))return next();
     if(!['GET','HEAD','OPTIONS'].includes(req.method)&&/^\/api\/v1\/(product|category|sub|brand)(\/|$)/i.test(req.path))
       return res.status(409).json({message:'Manage products in IMS or Website listings.'});
     try{

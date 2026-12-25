@@ -3,6 +3,8 @@ const router = express.Router();
 const Product = require('../models/product');
 const { format } = require('@fast-csv/format');
 
+router.get('/meta-catalog.csv',require('../services/metaCatalog').feed);
+
 // Helper to get brand name if populated
 function getBrandName(brand) {
   if (!brand) return '';

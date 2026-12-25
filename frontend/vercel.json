@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/meta-catalog.csv",
+      "destination": "https://etimad-mart-api.onrender.com/meta-catalog.csv"
+    },
+    {
       "source": "/sitemap.xml",
       "destination": "https://etimad-mart-api.onrender.com/sitemap.xml"
     },
