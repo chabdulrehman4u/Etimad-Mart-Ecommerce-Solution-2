@@ -1,3 +1,4 @@
+const imsEnabled=require('../services/imsCatalog').enabled;
 const mongoose = require("mongoose");
 const Order = require("../models/order");
 const Product = require("../models/product");
@@ -72,6 +73,7 @@ const creatOrder = async (req, res) => {
       }
     }
 
+    if(imsEnabled) await require('../services/imsCheckout').quote(req.body,Product,require('./coupon').validateCoupon);
     // Validate stock and product existence before proceeding
     for (const item of cartSummary) {
       const pId = item.productId || item.product || item._id;
@@ -117,7 +119,7 @@ const creatOrder = async (req, res) => {
       };
     });
 
-    if (bulkOperations.length > 0) {
+    if (!imsEnabled && bulkOperations.length > 0) {
       await Product.bulkWrite(bulkOperations);
     }
 
@@ -187,10 +189,11 @@ const creatOrder = async (req, res) => {
       orderShortId,
     });
 
-    const savedOrder = await newOrder.save();
+    const savedOrder = imsEnabled ? await require('../services/imsCheckout').saveOrder(newOrder) : await newOrder.save();
 
     // Real-Time Bridge: Automatically sync order to Etimad Suite IMS Single Dashboard
     try {
+      if(!imsEnabled){
       const imsApiUrl = process.env.ETIMAD_SUITE_API_URL || 'https://etimad-mart-api.onrender.com/api/storefront/etimadmart/orders';
       const axiosLib = require('axios');
       axiosLib.post(imsApiUrl, {
@@ -212,6 +215,7 @@ const creatOrder = async (req, res) => {
         paymentMethod: 'cod',
         customerNotes: `Synced from etimadmart.com (ShortID #${orderShortId})`,
       }).catch((err) => console.warn('Non-blocking Etimad Suite IMS bridge notice:', err.message));
+      }
     } catch (imsErr) {
       console.warn('Etimad Suite IMS bridge sync notice:', imsErr.message);
     }
@@ -359,6 +363,7 @@ const creatOrder = async (req, res) => {
       // Don't fail the order creation if admin notifications fail
     }
   } catch (error) {
+    if(error.checkoutStatus)return res.status(error.checkoutStatus).json({message:error.message});
     console.error("Error creating order:", error);
     res.status(500).json({
       error: "Failed to create order",

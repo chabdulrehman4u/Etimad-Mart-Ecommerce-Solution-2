@@ -8,6 +8,10 @@ import { truncateTitle } from "../../helpers/truncateTitle";
 import { searchProduct } from '../../functions/search';
 import CategoriesModal from '../../components/modals/CategoriesModal';
 
+import Listings from '../../components/Listings';
+import axios from 'axios';
+import { BASE_URL } from '../../config/baseURL';
+
 const PAGE_SIZE = 16; // Set your page size here
 
 const AllProducts = () => {
@@ -175,6 +179,7 @@ const AllProducts = () => {
 
   return (
     <div className="max-w-screen-lg mx-auto bg-gray-100 px-1 md:px-4 py-6">
+      <Listings api={axios} path={BASE_URL + '/product/ims-listings'} />
       {/* Page header and search input */}
       <div className="flex flex-col sm:flex-row justify-between items-center mb-6 gap-4">
         <h1 className="text-2xl font-semibold text-primary">

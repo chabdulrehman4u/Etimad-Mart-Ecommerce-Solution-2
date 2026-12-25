@@ -187,7 +187,7 @@ export const logPerformanceMetrics = (startTime, endTime, dataSize) => {
 let homepageDataCache = null;
 let cacheTimestamp = null;
 let pendingHomepageRequest = null;
-const CACHE_DURATION = 5 * 60 * 1000; // 5 minutes
+const CACHE_DURATION = 0; // Only deduplicate requests while in flight.
 
 export const getCachedHomepageData = async () => {
   const now = Date.now();

@@ -1328,9 +1328,9 @@ const SingleProduct = () => {
     <div className="px-4 pt-1 max-w-screen md:px-8 lg:px-8 md:pt-3">
       <Helmet>
         <title>
-          {product.title
+          {product.metaTitle || (product.title
             ? `${product.title} | Etimad Mart`
-            : "Product | Etimad Mart"}
+            : "Product | Etimad Mart")}
         </title>
         <meta
           name="description"
@@ -1350,7 +1350,7 @@ const SingleProduct = () => {
             "default-image.jpg"
           }
         />
-        <meta property="og:url" content={window.location.href} />
+        <meta property="og:url" content={'https://etimadmart.com/product/' + encodeURIComponent(product.slug)} />
 
         {/* Product-specific meta tags for currency */}
         <meta property="product:price:amount" content={currentPrice || product.price} />
@@ -1368,7 +1368,7 @@ const SingleProduct = () => {
             "default-image.jpg"
           }
         />
-        <link rel="canonical" href={window.location.href} />
+        <link rel="canonical" href={'https://etimadmart.com/product/' + encodeURIComponent(product.slug)} />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(schemaData)}</script>
         {faqSchema && (
@@ -1680,7 +1680,7 @@ const SingleProduct = () => {
           )}
 
           {/* Mobile Quantity Selector (after variants, before description) */}
-          {product?.stock && (
+          {product?.stock > 0 && (
             <motion.div
               className="flex items-center gap-4 mb-3 lg:hidden"
               variants={itemVariants}
@@ -1821,7 +1821,7 @@ const SingleProduct = () => {
           </motion.div>
 
           {/* Quantity Selector */}
-          {product?.stock && (
+          {product?.stock > 0 && (
             <motion.div
               className="flex items-center gap-4 mb-3 hidden lg:flex"
               variants={itemVariants}
@@ -2118,26 +2118,26 @@ const SingleProduct = () => {
             <div className="hidden lg:flex flex-col w-full gap-4 lg:flex-row lg:justify-start">
               <motion.button
                 type="button"
-                onClick={handleByNow}
+                disabled={product?.stock <= 0} onClick={handleByNow}
                 className="w-full px-6 py-2 text-sm font-bold text-center text-white no-underline bg-primary/80 lg:text-base lg:w-auto lg:flex-2 hover:bg-primary"
                 whileHover={{ scale: 1.03, opacity: 0.95 }}
                 whileTap={{ scale: 0.98 }}
               >
-                Cash on Delivery
+                {product?.stock <= 0 ? 'Sold Out' : 'Cash on Delivery'}
               </motion.button>
               <motion.button
                 type="button"
-                onClick={handleAddToCart}
+                disabled={product?.stock <= 0} onClick={handleAddToCart}
                 className="flex items-center justify-center w-full gap-1 px-6 py-2 text-sm font-bold text-primary no-underline bg-secondary/80 lg:w-auto lg:text-base hover:bg-secondary"
                 whileHover={{ scale: 1.03, opacity: 0.95 }}
                 whileTap={{ scale: 0.98 }}
               >
                 <TiShoppingCart className="text-xl animate-spin-pause" />
-                Add to Cart
+                {product?.stock <= 0 ? 'Sold Out' : 'Add to Cart'}
               </motion.button>
             </div>
             <motion.button
-              onClick={handleWhatsAppOrder}
+              disabled={product?.stock <= 0} onClick={handleWhatsAppOrder}
               className="hidden lg:flex items-center justify-center w-full gap-2 px-8 py-2 my-3 text-base font-bold text-white bg-[#25CC64] sm:w-auto lg:w-[23rem] hover:bg-green-800 lg:text-xl"
               whileHover={{ scale: 1.03, backgroundColor: "#218B00" }}
               whileTap={{ scale: 0.98 }}
@@ -2226,6 +2226,11 @@ const SingleProduct = () => {
         mobileVisible={mobileTabsVisible}
       />
 
+      {product?.video?.startsWith('https://') && (
+        <div className="mx-auto max-w-6xl px-4 py-3">
+          <a href={product.video} target="_blank" rel="noopener noreferrer" className="font-semibold underline">Watch product video</a>
+        </div>
+      )}
       {/* Product Long Description - placed after product details and before related products */}
       <div className="px-2 md:px-6 max-w-6xl mx-auto mt-6">
         <h2 className="text-lg md:text-xl text-secondary underline underline-offset-8 font-bold font-space decoration-primary decoration-2  mb-3">
@@ -2325,26 +2330,26 @@ const SingleProduct = () => {
           <div className="flex gap-2">
             <motion.button
               type="button"
-              onClick={handleByNow}
+              disabled={product?.stock <= 0} onClick={handleByNow}
               className="flex-1 px-4 py-3 text-sm font-bold text-center text-white no-underline bg-primary md:bg-primary/90 hover:bg-primary "
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              Cash On Delivery
+              {product?.stock <= 0 ? 'Sold Out' : 'Cash On Delivery'}
             </motion.button>
             <motion.button
               type="button"
-              onClick={handleAddToCart}
+              disabled={product?.stock <= 0} onClick={handleAddToCart}
               className="flex items-center justify-center flex-1 gap-1 px-4 py-3 text-sm font-bold text-primary no-underline bg-secondary md:bg-secondary/90 hover:bg-secondary "
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
               <TiShoppingCart className="text-lg" />
-              Add to Cart
+              {product?.stock <= 0 ? 'Sold Out' : 'Add to Cart'}
             </motion.button>
           </div>
           <motion.button
-            onClick={handleWhatsAppOrder}
+            disabled={product?.stock <= 0} onClick={handleWhatsAppOrder}
             className="flex items-center justify-center w-full gap-2 px-4 py-3 text-sm font-bold text-white bg-green-600 md:bg-[#25CC64] hover:bg-green-800 "
             whileHover={{ scale: 1.02, backgroundColor: "#218B00" }}
             whileTap={{ scale: 0.98 }}

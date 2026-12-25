@@ -30,7 +30,9 @@ const createReview = async (req, res) => {
         }
 
         product.reviews.push(newReview._id);
-        await product.save();
+        if(require('../services/imsCatalog').enabled){
+            await Product.updateOne({_id:product._id},{$addToSet:{reviews:newReview._id}});
+        }else await product.save();
 
         res.status(200).json({
             success: true,

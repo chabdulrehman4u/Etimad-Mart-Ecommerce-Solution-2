@@ -2,6 +2,7 @@ const mongoose = require('mongoose');
 const slugify = require('slugify')
 
 const subCategorySchema = new mongoose.Schema({
+    parentCategorySlug: String,
     name: {
         type: String,
         required: true,
@@ -38,5 +39,5 @@ subCategorySchema.pre('save', function (next) {
     next();
 });
 
-const SubCategory = mongoose.model('SubCategory', subCategorySchema);
+const SubCategory = mongoose.model('SubCategory', subCategorySchema, require('../services/imsCatalog').enabled ? require('../services/imsCatalog').collections.subs : undefined);
 module.exports = SubCategory;

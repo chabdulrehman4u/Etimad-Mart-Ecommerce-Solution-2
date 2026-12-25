@@ -27,6 +27,8 @@ const variantSchema = new mongoose.Schema({
 });
 
 const productSchema = new mongoose.Schema({
+    category: {type:mongoose.Schema.Types.ObjectId,ref:"Categories"},
+    featured: Boolean, metaTitle: String, video: String,
     title: {
         type: String,
         required: true,
@@ -203,6 +205,6 @@ productSchema.pre('save', function (next) {
 
 productSchema.index({ title: 'text', description: 'text' });
 
-const Product = mongoose.models.Product || mongoose.model('Product', productSchema);
+const Product = mongoose.models.Product || mongoose.model('Product', productSchema, require('../services/imsCatalog').enabled ? require('../services/imsCatalog').collections.products : undefined);
 
 module.exports = Product;

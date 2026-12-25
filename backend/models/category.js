@@ -43,5 +43,5 @@ categorySchema.pre("save", function (next) {
   next();
 });
 
-const Category = mongoose.model("Categories", categorySchema);
+const Category = mongoose.model("Categories", categorySchema, require('../services/imsCatalog').enabled ? require('../services/imsCatalog').collections.categories : undefined);
 module.exports = Category;

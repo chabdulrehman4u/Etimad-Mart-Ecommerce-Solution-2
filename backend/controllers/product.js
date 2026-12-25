@@ -758,7 +758,7 @@ const getProductBySlug = async (req, res) => {
             const totalRating = product.reviews.reduce((acc, review) => acc + review.rating, 0);
             const averageRating = product.reviews.length > 0 ? totalRating / product.reviews.length : 0;
             product.averageRating = averageRating;
-            await product.save();
+            if(!require('../services/imsCatalog').enabled) await product.save();
 
             // Compute regional resolution (non-persistent)
             const source = product?.regionalPricing || product?.regionPricing || product?.regions || {};
@@ -1012,11 +1012,11 @@ const getFeaturedProducts = async (req, res) => {
         const skip = (page - 1) * safeLimit;
 
         const featuredTag = await Tag.findOne({ name: /^featured$/i });
-        const filter = featuredTag ? { tags: { $in: [featuredTag._id] } } : {};
+        const filter = require('../services/imsCatalog').enabled ? {featured:true} : featuredTag ? { tags: { $in: [featuredTag._id] } } : {};
 
         let totalProducts = await Product.countDocuments(filter);
         let queryFilter = filter;
-        if (totalProducts === 0) {
+        if (totalProducts === 0 && !require('../services/imsCatalog').enabled) {
             totalProducts = await Product.countDocuments({});
             queryFilter = {};
         }

@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/sitemap.xml",
+      "destination": "https://etimad-mart-api.onrender.com/sitemap.xml"
+    },
+    {
+      "source": "/product-feed.csv",
+      "destination": "https://etimad-mart-api.onrender.com/product-feed.csv"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

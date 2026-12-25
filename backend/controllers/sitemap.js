@@ -38,7 +38,7 @@ const generateSitemap = async (req, res) => {
                 changefreq: 'weekly',
                 priority: 0.7,
                 lastmod: product.updatedAt,
-                img: product.images?.map(imgUrl => ({ url: imgUrl })) // adjust as per your schema
+                img: product.images?.filter(image => image.url).map(image => ({ url: image.url })) // adjust as per your schema
             }); 
         });
 
@@ -53,10 +53,12 @@ const generateSitemap = async (req, res) => {
         });
 
         // Fetch subcategories
-        const subcategories = await SubCategory.find({}, 'slug parentCategorySlug');
+        const subcategories = await SubCategory.find({}, 'slug parentCategorySlug category').populate('category', 'slug');
         subcategories.forEach(sub => {
+            const parent = sub.category?.slug || sub.parentCategorySlug;
+            if (!parent || !sub.slug) return;
             links.push({
-                url: `/category/${sub.parentCategorySlug}/${sub.slug}`,
+                url: `/category/${parent}/subcategory/${sub.slug}`,
                 changefreq: 'weekly',
                 priority: 0.6,
             });

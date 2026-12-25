@@ -377,7 +377,7 @@ const ProductCard = ({ product, backendCartItems = [] }) => {
                                 transition={{ duration: 0.2, ease: "easeOut" }}
                                 className="absolute bottom-0 left-0 right-0 hidden lg:flex justify-between gap-0 z-20"
                             >
-                                <button
+                                <button disabled={product?.stock <= 0}
                                     onClick={(e) => {
                                         e.preventDefault();
                                         e.stopPropagation();
@@ -385,9 +385,9 @@ const ProductCard = ({ product, backendCartItems = [] }) => {
                                     }}
                                     className="flex-1 bg-primary/95 backdrop-blur-sm text-white font-semibold py-1 text-xs hover:bg-primary transition-colors duration-200  shadow-lg"
                                 >
-                                    Add To Cart
+                                    {product?.stock <= 0 ? 'Sold Out' : 'Add To Cart'}
                                 </button>
-                                <button
+                                <button disabled={product?.stock <= 0}
                                     onClick={(e) => {
                                         e.preventDefault();
                                         e.stopPropagation();
@@ -395,7 +395,7 @@ const ProductCard = ({ product, backendCartItems = [] }) => {
                                     }}
                                     className="flex-1 bg-secondary/95 backdrop-blur-sm text-white font-semibold py-1 text-xs hover:bg-secondary transition-colors duration-200  shadow-lg"
                                 >
-                                    Buy Now
+                                    {product?.stock <= 0 ? 'Sold Out' : 'Buy Now'}
                                 </button>
                             </motion.div>
                         )}
@@ -405,11 +405,11 @@ const ProductCard = ({ product, backendCartItems = [] }) => {
 
             {/* Mobile action buttons - shown on all screen sizes below the content */}
             <div className="flex lg:hidden justify-between gap-0 mx-0 mb-1">
-                <button onClick={handleAddToCart} className="flex-1 bg-primary/95 text-white font-semibold py-1 text-[10px] hover:bg-primary transition-colors duration-200 shadow-lg">
-                    Add To Cart
+                <button disabled={product?.stock <= 0} onClick={handleAddToCart} className="flex-1 bg-primary/95 text-white font-semibold py-1 text-[10px] hover:bg-primary transition-colors duration-200 shadow-lg">
+                    {product?.stock <= 0 ? 'Sold Out' : 'Add To Cart'}
                 </button>
-                <button onClick={handleByNow} className="flex-1 bg-secondary/95 text-white font-semibold py-1 text-[10px] hover:bg-secondary transition-colors duration-200 shadow-lg">
-                    Buy Now
+                <button disabled={product?.stock <= 0} onClick={handleByNow} className="flex-1 bg-secondary/95 text-white font-semibold py-1 text-[10px] hover:bg-secondary transition-colors duration-200 shadow-lg">
+                    {product?.stock <= 0 ? 'Sold Out' : 'Buy Now'}
                 </button>
             </div>
 

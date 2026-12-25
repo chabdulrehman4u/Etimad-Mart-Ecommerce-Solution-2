@@ -35,7 +35,7 @@ const setCachedData = (key, data) => {
 router.get('/homepage-data', async (req, res) => {
   try {
     // Set HTTP cache headers for better client/proxy caching
-    res.setHeader('Cache-Control', `public, max-age=${CACHE_DURATION / 1000}, s-maxage=${CACHE_DURATION / 1000}, stale-while-revalidate=${CACHE_DURATION / 1000}, stale-if-error=86400`);
+    res.setHeader('Cache-Control', require('../services/imsCatalog').enabled ? 'no-store' : `public, max-age=${CACHE_DURATION / 1000}, s-maxage=${CACHE_DURATION / 1000}, stale-while-revalidate=${CACHE_DURATION / 1000}, stale-if-error=86400`);
     // Parse pagination parameters from query
     const featuredPage = parseInt(req.query.featuredPage, 10) || 1;
     const featuredLimit = parseInt(req.query.featuredLimit, 10) || 8;
@@ -48,10 +48,10 @@ router.get('/homepage-data', async (req, res) => {
     const cacheKey = `${featuredPage}-${featuredLimit}-${newPage}-${newLimit}-${bestPage}-${bestLimit}`;
 
     // Check cache first (with pagination-specific cache)
-    const cachedData = getCachedData(cacheKey);
+    const cachedData = !require('../services/imsCatalog').enabled && getCachedData(cacheKey);
     if (cachedData) {
       // Strong client/proxy caching for cached response
-      res.setHeader('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400');
+      res.setHeader('Cache-Control', require('../services/imsCatalog').enabled ? 'no-store' : 'public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400');
       return res.json({
         success: true,
         cached: true,
@@ -112,7 +112,7 @@ router.get('/homepage-data', async (req, res) => {
             { $limit: 30 },
             {
               $lookup: {
-                from: 'subcategories',
+                from: require('../services/imsCatalog').enabled ? 'imsPublicSubs' : 'subcategories',
                 localField: '_id',
                 foreignField: 'category',
                 pipeline: [
@@ -131,7 +131,7 @@ router.get('/homepage-data', async (req, res) => {
               { $limit: 30 },
               {
                 $lookup: {
-                  from: 'subcategories',
+                  from: require('../services/imsCatalog').enabled ? 'imsPublicSubs' : 'subcategories',
                   localField: '_id',
                   foreignField: 'category',
                   pipeline: [
@@ -203,7 +203,7 @@ router.get('/homepage-data', async (req, res) => {
     console.log(`Homepage data fetched in ${endTime - startTime}ms`);
 
     // Fresh response: still allow short caching with SWR
-    res.setHeader('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400');
+    res.setHeader('Cache-Control', require('../services/imsCatalog').enabled ? 'no-store' : 'public, max-age=60, s-maxage=300, stale-while-revalidate=600, stale-if-error=86400');
     res.json({
       success: true,
       cached: false,
@@ -229,12 +229,13 @@ async function getProductsByTag(tagName, limit = 8, sort = {}, page = 1) {
       tag = await Tag.findOne({ name: new RegExp(tagName, 'i') }).lean();
     } catch {}
 
-    const filter = tag ? { tags: { $in: [tag._id] } } : {};
+    const onlyFeatured = require('../services/imsCatalog').enabled && tagName==='featured';
+    const filter = onlyFeatured ? {featured:true} : tag ? { tags: { $in: [tag._id] } } : {};
     let totalProducts = await Product.countDocuments(filter);
     let queryFilter = filter;
 
     // Fallback: If tag doesn't exist or has 0 products, fetch general products
-    if (totalProducts === 0) {
+    if (totalProducts === 0 && !onlyFeatured) {
       totalProducts = await Product.countDocuments({});
       queryFilter = {};
     }

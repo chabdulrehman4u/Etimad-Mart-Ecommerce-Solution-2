@@ -20,6 +20,9 @@ const {
     uploadDescriptionImage
 } = require('../controllers/product')
 
+const {inventoryDatabase}=require('../services/imsCatalog');
+router.use('/ims-listings', isAuthorized, isAdmin, require('./listings.cjs').router(inventoryDatabase));
+
 // 🟢 Place specific routes BEFORE dynamic ones
 router.get('/getAll', getAllProducts)
 router.get('/my-products', isAuthorized, isAdmin, getMyProducts)

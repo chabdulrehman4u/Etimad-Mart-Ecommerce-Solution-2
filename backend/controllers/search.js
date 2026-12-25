@@ -86,7 +86,7 @@ const liveSearch = async (req, res) => {
             Object.keys(filterConditions).length ? { $match: filterConditions } : undefined,
             {
                 $lookup: {
-                    from: 'categories',
+                    from: require('../services/imsCatalog').enabled ? 'imsPublicCategories' : 'categories',
                     localField: 'category',
                     foreignField: '_id',
                     as: 'categoryData'
@@ -94,7 +94,7 @@ const liveSearch = async (req, res) => {
             },
             {
                 $lookup: {
-                    from: 'subcategories',
+                    from: require('../services/imsCatalog').enabled ? 'imsPublicSubs' : 'subcategories',
                     localField: 'subCategory',
                     foreignField: '_id',
                     as: 'subCategoryData'

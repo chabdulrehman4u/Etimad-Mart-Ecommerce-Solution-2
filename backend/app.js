@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require("express");
 const cors = require("cors");
 const dotenv = require("dotenv");
@@ -204,6 +205,7 @@ app.use((err, req, res, next) => {
 });
 
 // API Routes
+require('./services/imsCatalog').mount(app);
 app.use("/api/v1/user", userRouter);
 app.use("/api/v1/product", productRouter);
 app.use("/api/v1/category", categoryRouter);
