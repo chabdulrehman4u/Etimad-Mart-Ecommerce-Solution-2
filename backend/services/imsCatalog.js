@@ -124,12 +124,20 @@ async function image(ims,id,key){
   const data=primary?row.photo:row.website.gallery?.[Number(key)];
   if(/^data:image\/(webp|jpeg);base64,/.test(data))return Buffer.from(data.split(',')[1],'base64');
 }
+async function publicPhoto(bytes){
+  const photo=require('sharp')(bytes);
+  const {width,height}=await photo.metadata();
+  const x=Math.max(500-width,0),y=Math.max(500-height,0);
+  if(!x&&!y)return bytes;
+  return photo.extend({left:Math.floor(x/2),right:Math.ceil(x/2),top:Math.floor(y/2),bottom:Math.ceil(y/2),background:'white'}).jpeg({quality:94}).toBuffer();
+}
 function mount(app){
   if(!enabled)return;
   app.get('/api/v1/ims-images/:id/:key',async(req,res)=>{
     try{
-      const b=await image(await inventoryDatabase(),req.params.id,req.params.key);
-      if(!b)return res.sendStatus(404);
+      const original=await image(await inventoryDatabase(),req.params.id,req.params.key);
+      if(!original)return res.sendStatus(404);
+      const b=await publicPhoto(original);
       res.set('Cross-Origin-Resource-Policy','cross-origin').set('Cache-Control','no-store').type(b[0]===255?'image/jpeg':'image/webp').send(b);
     }catch{return res.sendStatus(503)}
   });

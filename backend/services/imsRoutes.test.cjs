@@ -22,7 +22,7 @@ test('IMS storefront HTTP routes',async t=>{
   app.use('/api/v1',require('../routes/homepage'));
   const api=request(app);
   await db.collection('categories').insertOne({name:'Clippers',parentCategory:'Grooming'});
-  const {insertedId}=await db.collection('products').insertOne({category:'Clippers',websitePrice:20,stock:2,photoKey:'p',photoData:[Buffer.from('abc')],website:{title:'Clipper',slug:'clipper',description:'Body',featured:true,status:'published'}});
+  const {insertedId}=await db.collection('products').insertOne({category:'Clippers',websitePrice:20,stock:2,photoKey:'p',photoData:[await require('sharp')({create:{width:800,height:465,channels:3,background:'white'}}).jpeg().toBuffer()],website:{title:'Clipper',slug:'clipper',description:'Body',featured:true,status:'published'}});
   const base='/api/v1/product/';
   const list=(await api.get(base+'getAll').expect(200)).body;
   assert.equal(list.totalProducts,1);
@@ -30,7 +30,10 @@ test('IMS storefront HTTP routes',async t=>{
   assert.equal((await api.get(base+'clipper').expect(200)).body.product.stock,2);
   assert.equal((await api.get(base+'featured').expect(200)).body.products.length,1);
   await api.get('/api/v1/homepage-data').expect(200);
-  await api.get('/api/v1/ims-images/'+insertedId+'/primary').expect(200);
+  const pic=await api.get('/api/v1/ims-images/'+insertedId+'/primary').expect(200);
+  const info=await require('sharp')(pic.body).metadata();
+  assert.equal(info.width,800);
+  assert.equal(info.height,500);
   const csv=()=>api.get('/meta-catalog.csv').expect(200).expect('Content-Type',/text\/csv; charset=utf-8/i);
   const initial=(await csv()).text;
   assert.equal(initial.split('\r\n')[0],'id,title,description,availability,condition,price,sale_price,link,image_link,additional_image_link,brand,product_type');
