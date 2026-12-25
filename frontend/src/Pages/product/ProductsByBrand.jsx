@@ -66,7 +66,8 @@ const ProductsByBrand = () => {
         <>
         <Helmet>
             <title>{brandSlug.replace(/-/g, ' ')} | Etimad Mart</title>
-            <link rel="canonical" href={window.location.href} />
+            <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
+        <meta name="description" content={'Shop '+brandSlug.replaceAll('-',' ')+' products in Pakistan. Check prices and availability at Etimad Mart.'}/>
         <meta name="robots" content="index, follow" />
         </Helmet>
         <div className="w-full min-h-screen px-4 md:px-8">

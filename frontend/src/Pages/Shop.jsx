@@ -219,8 +219,8 @@ const Shop = () => {
 
     const shopSchema = getShopSchema({
         name: 'Shop',
-        description: 'Browse and shop the best products at Etimad Mart. Discover top brands, categories, and amazing deals on grooming tools, fashion, kitchen, and household items in Pakistan.',
-        url: 'https://www.etimadmart.com/shop',
+        description: 'Browse and shop the best products at Etimad Mart. Discover top brands, categories, and amazing deals on grooming tools, beauty, kitchen, and household items in Pakistan.',
+        url: 'https://etimadmart.com/shop',
         products // pass the products array
     });
 
@@ -228,11 +228,12 @@ const Shop = () => {
         <>
             <Helmet>
                 <title>Shop | Etimad Mart</title>
-                <meta name="description" content="Browse and shop the best products at Etimad Mart. Discover top brands, categories, and amazing deals on grooming tools, fashion, kitchen, and household items in Pakistan." />
-                <link rel="canonical" href={window.location.href} />
+                <meta name="description" content="Browse and shop the best products at Etimad Mart. Discover top brands, categories, and amazing deals on grooming tools, beauty, kitchen, and household items in Pakistan." />
+                <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
                 <meta name="robots" content="index, follow" />
                 <script type="application/ld+json">{JSON.stringify(shopSchema)}</script>
             </Helmet>
+            <h1 className="text-center font-bold text-2xl py-3">Shop</h1>
             <div className="container mx-auto px-2 py-2 md:px-4 md:py-4">
                 {/* Mobile Filter Button */}
                 <div className="lg:hidden flex justify-between items-center mb-4">

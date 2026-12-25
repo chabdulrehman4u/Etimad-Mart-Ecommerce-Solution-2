@@ -1,3 +1,4 @@
+import Contact from './components/Contact';
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Toaster } from "react-hot-toast";
 import { useDispatch, useSelector } from "react-redux";
@@ -136,6 +137,7 @@ const App = () => {
               <Route path="/order-history" element={<History />} />
             </Route>
 
+            <Route path="/contact" element={<Contact />} />
             <Route path="/shop" element={<Shop />} />
             <Route path="/search" element={<Search />} />
             <Route path="/category/:categorySlug/subcategory/:subcategorySlug" element={<ProductsBySub />} />

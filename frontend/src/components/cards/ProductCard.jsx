@@ -338,7 +338,7 @@ const ProductCard = ({ product, backendCartItems = [] }) => {
                             src={getOptimizedImageUrl(isHovered && images[1] ? getImageUrl(images[1]) : getImageUrl(images[0]))}
                             srcSet={getOptimizedSrcSet(isHovered && images[1] ? getImageUrl(images[1]) : getImageUrl(images[0]))}
                             sizes={`(max-width: 768px) 50vw, ${imageWidth}px`}
-                            alt={images[0].alt}
+                            alt={product.title}
                             loading="lazy"
                             decoding="async"
                             variants={imageVariants}
@@ -434,7 +434,7 @@ const ProductCard = ({ product, backendCartItems = [] }) => {
                 </Link>
                 <div className="flex items-center gap-1 mb-1">
                     {/* <div className="flex items-center gap-1">
-                        {memoizedStars}
+                        {averageRating>0 && memoizedStars}
                         {totalReviews > 0 && <span className="ml-2 text-sm font-bold text-primary">({totalReviews})</span>}
                     </div> */}
                 </div>

@@ -1,3 +1,5 @@
+import {Breadcrumbs} from '../../components/Seo';
+import {productTitle,summary,price as publicPrice} from '../../../seo';
 import { AnimatePresence, motion } from "framer-motion";
 import React, {
   lazy,
@@ -1344,20 +1346,16 @@ const SingleProduct = () => {
   return (
     <div className="px-4 pt-1 max-w-screen md:px-8 lg:px-8 md:pt-3">
       <Helmet>
-        <title>
-          {product.metaTitle || (product.title
-            ? `${product.title} | Etimad Mart`
-            : "Product | Etimad Mart")}
-        </title>
+        <title>{productTitle(product)}</title>
         <meta
           name="description"
-          content={product.metaDescription || product.description || ""}
+          content={summary(product)}
         />
         <meta property="og:type" content="product" />
         <meta property="og:title" content={product?.title || "Product"} />
         <meta
           property="og:description"
-          content={product?.description?.substring(0, 160) || ""}
+          content={summary(product)}
         />
         <meta
           property="og:image"
@@ -1370,12 +1368,12 @@ const SingleProduct = () => {
         <meta property="og:url" content={'https://etimadmart.com/product/' + encodeURIComponent(product.slug)} />
 
         {/* Product-specific meta tags for currency */}
-        <meta property="product:price:amount" content={currentPrice || product.price} />
+        <meta property="product:price:amount" content={publicPrice(product)} />
         <meta property="product:price:currency" content="PKR" />
-        <meta property="og:price:amount" content={currentPrice || product.price} />
+        <meta property="og:price:amount" content={publicPrice(product)} />
         <meta property="og:price:currency" content="PKR" />
         <meta property="og:locale" content="en_PK" />
-        <meta property="og:availability" content={product.stock > 0 ? "instock" : "out of stock"} />
+        <meta property="og:availability" content={product.stock > 0 ? "in stock" : "out of stock"} />
 
         <meta
           name="twitter:image"
@@ -1392,6 +1390,7 @@ const SingleProduct = () => {
           <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         )}
       </Helmet>
+      <Breadcrumbs items={[[product.categories?.[0]?.name,'/category/'+product.categories?.[0]?.slug],[product.subCategory?.name,'/category/'+product.categories?.[0]?.slug+'/subcategory/'+product.subCategory?.slug],[product.title,'/product/'+product.slug]]}/>
 
       <div className="flex flex-col gap-0 lg:flex-row">
         {/* Product Images */}
@@ -1520,7 +1519,7 @@ const SingleProduct = () => {
                     src={getImageUrl(image)}
                     className="object-cover w-full h-full rounded"
                     loading="lazy"
-                    alt={`Thumbnail ${index}`}
+                    alt={product.title+' view '+(index+1)}
                     width="64"
                     height="64"
                   />
@@ -1556,7 +1555,7 @@ const SingleProduct = () => {
               {product.warrantyMonths}-Month Warranty
             </div>
           )}
-          {/* Reviews section after title: stars + average + count */}
+          {product.reviews?.length>0 && product.averageRating>0 && (
           <motion.div
             className="flex items-center gap-2 bg-none px-3 py-1 rounded-full w-fit mt-2"
             variants={itemVariants}
@@ -1626,7 +1625,7 @@ const SingleProduct = () => {
             <span className="text-base font-bold text-gray-700">
               ({product?.reviews?.length || 0})
             </span>
-          </motion.div>
+          </motion.div>)}
 
           {/* Mobile Price Block */}
           <motion.div

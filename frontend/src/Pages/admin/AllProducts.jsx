@@ -1,3 +1,4 @@
+import {CategoryEditor} from '../../components/Seo';
 import React, { useEffect, useState, useRef, useCallback } from "react";
 import { Link } from "react-router-dom";
 import { CiEdit, CiTrash } from 'react-icons/ci';
@@ -179,6 +180,7 @@ const AllProducts = () => {
 
   return (
     <div className="max-w-screen-lg mx-auto bg-gray-100 px-1 md:px-4 py-6">
+      <CategoryEditor/>
       <Listings api={axios} path={BASE_URL + '/product/ims-listings'} />
       {/* Page header and search input */}
       <div className="flex flex-col sm:flex-row justify-between items-center mb-6 gap-4">

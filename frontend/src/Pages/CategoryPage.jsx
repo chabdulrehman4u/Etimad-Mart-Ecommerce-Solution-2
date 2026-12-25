@@ -1,3 +1,4 @@
+import {Breadcrumbs,useCopy,Copy} from '../components/Seo';
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
@@ -16,6 +17,7 @@ import { Helmet } from "react-helmet-async";
 import getCategorySchema from "../helpers/getCategorySchema";
 
 const CategoryPage = () => {
+  const copy=useCopy();
   const { categorySlug, subcategorySlug } = useParams();
   const [priceFilter, setPriceFilter] = useState("");
   const [categoryFilter, setCategoryFilter] = useState(
@@ -215,10 +217,7 @@ const CategoryPage = () => {
     setIsFilterOpen(false);
   };
 
-  const categoryName =
-    categoryFilter.length > 0
-      ? categories.find((cat) => cat.slug === categoryFilter[0])?.name
-      : "Products";
+  const categoryName = categories.find(c=>c.slug===categorySlug)?.name || categorySlug.replaceAll('-', ' ');
   const categoryDescription =
     categoryFilter.length > 0
       ? categories.find((cat) => cat.slug === categoryFilter[0])?.description
@@ -242,18 +241,21 @@ const CategoryPage = () => {
   return (
     <>
       <Helmet>
-        <title>{`${categoryName ? categoryName : "Category"} | Etimad Mart`}</title>
+        <title>{copy.title||categoryName+' Price in Pakistan | Etimad Mart'}</title>
         <meta
           name="description"
-          content={categoryMetaDescription || "Browse our collection of products at Etimad Mart."}
+          content={copy.description||categoryMetaDescription||'Explore '+categoryName+' at Etimad Mart. Compare prices and availability in Pakistan.'}
         />
-        <link rel="canonical" href={window.location.href} />
+        <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
       </Helmet>
+      <Breadcrumbs items={[[categoryName,'/category/'+categorySlug]]}/>
+      <h1 className="text-center font-semibold text-2xl py-2">{categoryName}</h1>
+      <Copy body={copy.body} products={products}/>
       <div className="max-w-screen mx-2 md:mx-5 flex flex-col xl:flex-row">
         {/* Mobile Filter Button */}
-        <h1 className="hidden text-xl font-semibold">{categoryName}</h1>
+        
         <div className="xl:hidden flex justify-between items-center mb-4">
           {/* Sort Filter Dropdown */}
           <div className="relative flex-1 mt-2 justify-center">

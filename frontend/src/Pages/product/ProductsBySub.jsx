@@ -1,3 +1,4 @@
+import {Breadcrumbs,useCopy,Copy} from '../../components/Seo';
 import React, { useEffect, useState } from 'react';
 import { getProductsBySub } from '../../functions/product';
 import { getSubCategoryBySlug } from '../../functions/subs';
@@ -12,7 +13,8 @@ const ProductsBySub = () => {
     const [products, setProducts] = useState([]);
     const [subCategory, setSubCategory] = useState(null);
     const [loading, setLoading] = useState(false);
-    const { subcategorySlug } = useParams();
+    const copy=useCopy();
+    const { categorySlug,subcategorySlug } = useParams();
     const [currentPage, setCurrentPage] = useState(1);
     const [totalPages, setTotalPages] = useState(0);
     const [totalProducts, setTotalProducts] = useState(0);
@@ -90,17 +92,17 @@ const ProductsBySub = () => {
     return (
         <>
         <Helmet>
-            <title>{subCategory?.name || subcategorySlug.replace(/-/g, ' ')} | Etimad Mart</title>
-            <meta name="description" content={subCategory?.metaDescription || `Browse ${subcategorySlug.replace(/-/g, ' ')} products at Etimad Mart`} />
-            <link rel="canonical" href={window.location.href} />
+            <title>{copy.title||(subCategory?.name||subcategorySlug.replaceAll('-',' '))+' Price in Pakistan | Etimad Mart'}</title>
+            <meta name="description" content={copy.description||subCategory?.metaDescription || `Browse ${subcategorySlug.replace(/-/g, ' ')} products at Etimad Mart`} />
+            <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
             <meta name="robots" content="index, follow" />
             {schemaData && <script type="application/ld+json">{JSON.stringify(schemaData)}</script>}
         </Helmet>
         <div className="w-full min-h-screen px-4 md:px-8">
-            {/* Title */}
+            <Breadcrumbs items={[[subCategory?.category?.name||categorySlug.replaceAll('-',' '),'/category/'+categorySlug],[subCategory?.name,location.pathname]]}/>
             <h1 className="text-2xl md:text-3xl font-extrabold text-center text-secondary mt-6 mb-3 capitalize">
                 {subCategory?.name || subcategorySlug.replace(/-/g, ' ')}
-            </h1>
+            </h1><Copy body={copy.body} products={products}/>
             
             {/* Subcategory Description */}
             {/* {subCategory?.metaDescription && (

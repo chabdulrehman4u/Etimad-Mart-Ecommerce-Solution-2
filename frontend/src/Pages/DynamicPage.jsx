@@ -91,7 +91,7 @@ const DynamicPage = () => {
       <Helmet>
         <title>{page.title} | Etimad Mart</title>
         <meta name="description" content={page.metaDescription || ''} />
-        <link rel="canonical" href={window.location.href} />
+        <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
         <style>{`

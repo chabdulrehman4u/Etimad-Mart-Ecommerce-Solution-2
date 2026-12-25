@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Banner from '../components/Banner';
 import { FaWhatsapp } from 'react-icons/fa';
 import websiteSchema from '../helpers/getWebsiteSchema';
-import organizationSchema from '../helpers/getOrgSchema';
+import {business as organizationSchema,homeTitle} from '../../seo';
 import useFacebookPixel from '../hooks/useFacebookPixel';
 import useTikTokPixel from '../hooks/useTikTokPixel';
 import { getCachedHomepageData } from '../functions/homepage';
@@ -162,17 +162,15 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <meta name="description" content="Etimad Mart – trusted online store in Pakistan. Shop top-quality grooming tools, trimmers & shavers, fashion wear, kitchen & household items with great deals." />
-        <link rel="canonical" href={window.location.href} />
+        <title>{homeTitle}</title>
+        <meta name="description" content="Compare trimmers, hair styling tools, grooming kits and beauty products at Etimad Mart. Check current prices and availability across Pakistan." />
+        <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(websiteSchema)}</script>
 
         {/* Performance optimizations */}
         <link rel="dns-prefetch" href="https://res.cloudinary.com" />
-        <link rel="preload" as="image" href="/trimmer.webp" />
-        <link rel="preload" as="image" href="/mehndi.webp" />
-        <link rel="preload" as="image" href="/beauty.webp" />
         <link rel="preconnect" href="https://res.cloudinary.com" crossOrigin="anonymous" />
         <link rel="preload" as="image" href="/customBanner1.webp" fetchpriority="high" />
 
@@ -205,9 +203,7 @@ const Home = () => {
         {/* Preload critical backend API */}
         <link rel="preconnect" href="https://etimad-mart-api.onrender.com" />
       </Helmet>
-      <h1 className="hidden">
-        Etimad Mart - Best Online Shopping store in Pakistan
-      </h1>
+      <h1 className="text-center text-xl font-semibold py-3">Trimmers, Grooming &amp; Beauty Products Online in Pakistan</h1>
 
       {/* Critical above-the-fold content */}
       <Banner />

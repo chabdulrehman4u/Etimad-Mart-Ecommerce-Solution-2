@@ -77,6 +77,7 @@ export default function Listings({api,path,onSaved}){
         </div>:<form onSubmit={save}><fieldset disabled={busy} className="mt-4 space-y-3">
           <p className="text-sm">IMS stock {item.stock} · Retail Rs. {item.retailPrice}</p>
           {field('Website title','title')}
+          {data.products.some(p=>p._id!==item._id&&((item.model&&p.model?.trim().toLowerCase()===item.model.trim().toLowerCase())||(form.title&&p.website?.title?.trim().toLowerCase()===form.title.trim().toLowerCase())))&&<p role="alert" className="text-amber-800">Another listing has the same model or title. Check the variant before publishing.</p>}
           <div className="grid gap-3 sm:grid-cols-2">
             <label>Main category<select className={input} value={group} onChange={e=>{select(e.target.value);patch({category:''})}}>{groups.map(g=><option key={g}>{g}</option>)}</select></label>
             <label>IMS subcategory<select required className={input} value={form.category} onChange={e=>patch({category:e.target.value})}><option value="">Choose…</option>{data.categories.filter(c=>(c.parentCategory||'Other')===group).map(c=><option key={c.name}>{c.name}</option>)}</select></label>

@@ -362,7 +362,7 @@ const ShopCard = ({ product }) => {
               }
               srcSet={imgLoaded ? getOptimizedSrcSet(isHovered && images[1] ? getImageUrl(images[1]) : getImageUrl(images[0])) : undefined}
               sizes="(max-width: 768px) 50vw, 200px"
-              alt={images[0].alt}
+              alt={product.title}
               loading="lazy"
               width={200}
               height={200}
@@ -498,7 +498,7 @@ const ShopCard = ({ product }) => {
         </Link>
         <div className="flex items-center gap-1 mb-1">
           <div className="flex items-center gap-1">
-            {renderStars(averageRating || 0)}
+            {averageRating>0 && renderStars(averageRating)}
             {product?.reviews?.length > 0 && (
               <span className="ml-2 text-sm font-bold text-primary">
                 ({product?.reviews?.length})

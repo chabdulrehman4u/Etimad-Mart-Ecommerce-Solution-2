@@ -63,7 +63,7 @@ const BlogPost = () => {
           name="description"
           content={blog.metaDescription || blog.excerpt || ''}
         />
-        <link rel="canonical" href={window.location.href} />
+        <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
         <meta name="robots" content="index, follow" />
         
         {/* Open Graph / Facebook */}
@@ -257,7 +257,7 @@ const BlogPost = () => {
             </div>
           </div>
         )}
-      </article>
+      <p><a href="/category/mens-grooming">Men&apos;s grooming</a> &middot; <a href="/category/hair-styling-tools">Hair styling tools</a> &middot; <a href="/shop">All products</a></p></article>
     </div>
   );
 };

@@ -1,20 +1,73 @@
 {
-  "rewrites": [
+  "routes": [
     {
-      "source": "/meta-catalog.csv",
-      "destination": "https://etimad-mart-api.onrender.com/meta-catalog.csv"
+      "src": "/category/(?:trimmers-and-shavers|grooming)/?",
+      "status": 301,
+      "headers": {
+        "Location": "/category/mens-grooming"
+      }
     },
     {
-      "source": "/sitemap.xml",
-      "destination": "https://etimad-mart-api.onrender.com/sitemap.xml"
+      "src": "/category/(?:ladies-bags|accessories)/?",
+      "status": 301,
+      "headers": {
+        "Location": "/shop"
+      }
     },
     {
-      "source": "/product-feed.csv",
-      "destination": "https://etimad-mart-api.onrender.com/product-feed.csv"
+      "src": "/category/mehndi-stickers/?",
+      "status": 301,
+      "headers": {
+        "Location": "/category/beauty-and-personal-care/subcategory/mehndi-stickers-and-tattoos"
+      }
     },
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "src": "/collections/.*",
+      "status": 301,
+      "headers": {
+        "Location": "/shop"
+      }
+    },
+    {
+      "src": "/products/(?:fresh-tomatoes-1kg|onion-piyaz-1kg|potato-aalo-1kg)/?",
+      "status": 301,
+      "headers": {
+        "Location": "/shop"
+      }
+    },
+    {
+      "src": "/meta-catalog\\.csv",
+      "dest": "https://etimad-mart-api.onrender.com/meta-catalog.csv"
+    },
+    {
+      "src": "/sitemap\\.xml",
+      "dest": "https://etimad-mart-api.onrender.com/sitemap.xml"
+    },
+    {
+      "src": "/product-feed\\.csv",
+      "dest": "https://etimad-mart-api.onrender.com/product-feed.csv"
+    },
+    {
+      "src": "/",
+      "dest": "/api/seo?route="
+    },
+    {
+      "src": "/((?:shop|blogs|contact|about|privacy-policy|terms-and-conditions|refund-policy|shipping-policy|return-policy|(?:product|products|category|brand|blogs)/[a-zA-Z0-9/-]+))/?",
+      "dest": "/api/seo?route=$1"
+    },
+    {
+      "src": "/app-shell\\.html",
+      "headers": {
+        "X-Robots-Tag": "noindex"
+      },
+      "continue": true
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/.*",
+      "dest": "/index.html"
     }
   ]
 }

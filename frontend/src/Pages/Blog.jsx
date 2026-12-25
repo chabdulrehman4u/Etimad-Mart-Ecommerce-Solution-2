@@ -66,7 +66,7 @@ const Blog = () => {
       <Helmet>
         <title>Blog | Etimad Mart</title>
         <meta name="description" content="Read our latest blog posts and articles" />
-        <link rel="canonical" href={window.location.href} />
+        <link rel="canonical" href={'https://etimadmart.com'+(location.pathname.replace(/\/+$/,'')||'/')} />
       </Helmet>
 
       {/* Header */}

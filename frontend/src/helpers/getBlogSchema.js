@@ -9,7 +9,7 @@ export function getBlogSchema(blog) {
   if (!blog) return null;
 
   try {
-    const url = typeof window !== "undefined" ? window.location.href : `https://etimadmart.com/blogs/${blog.slug || ""}`;
+    const url = typeof window !== "undefined" ? "https://etimadmart.com"+window.location.pathname : `https://etimadmart.com/blogs/${blog.slug || ""}`;
 
     const image = blog.featuredImage && typeof blog.featuredImage === "string"
       ? blog.featuredImage
