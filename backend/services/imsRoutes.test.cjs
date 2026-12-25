@@ -38,14 +38,14 @@ test('IMS storefront HTTP routes',async t=>{
   assert.equal(info.height,500);
   const csv=()=>api.get('/meta-catalog.csv').expect(200).expect('Content-Type',/text\/csv; charset=utf-8/i);
   const initial=(await csv()).text;
-  assert.equal(initial.split('\r\n')[0],'id,title,description,availability,condition,price,sale_price,link,image_link,additional_image_link,brand,product_type');
+  assert.equal(initial.split('\r\n')[0],'id,title,description,availability,condition,price,sale_price,link,image_link,additional_image_link,brand,product_type,custom_label_0,custom_label_1');
   assert.ok(initial.includes(insertedId+',Clipper,Body,in stock,new,20 PKR,,https://etimadmart.com/product/clipper,https://test.example/api/v1/ims-images/'));
   await db.collection('products').updateOne({_id:insertedId},{$set:{websitePrice:25,stock:0,brand:'Jawa'}});
   assert.ok((await csv()).text.includes('out of stock,new,25 PKR'));
   await db.collection('products').updateOne({_id:insertedId},{$set:{'website.status':'hidden'}});
   assert.equal((await csv()).text.split('\n').length,1);
   await db.collection('products').updateOne({_id:insertedId},{$set:{'website.status':'published',websitePrice:20,stock:2}});
-  assert.ok((await csv()).text.includes('Jawa,Grooming > Clippers'));
+  assert.ok((await csv()).text.includes('Jawa,Grooming > Clippers,Grooming,Clippers'));
   const view=await api.get('/api/v1/seo/view?path=/product/clipper').expect(200);
   assert.equal(view.body.product.price,20);
   assert.equal(view.body.crumbs.length,4);
@@ -64,4 +64,12 @@ test('IMS storefront HTTP routes',async t=>{
   assert.equal((await csv()).text.split('\n').length,1);
   await api.get(base+'clipper').expect(404);
   assert.equal((await api.get(base+'getAll').expect(200)).body.totalProducts,0);
+});
+
+test('Meta labels follow new category assignments and allow a missing subcategory',()=>{
+  const {row}=require('./metaCatalog');
+  const p={title:'Example',category:{name:'New department'},price:100,slug:'example',images:[{url:'https://example.org/item.jpg'}]};
+  assert.deepEqual(row(p).slice(-3),['New department','New department','']);
+  p.subCategory={name:'New range'};
+  assert.deepEqual(row(p).slice(-3),['New department > New range','New department','New range']);
 });

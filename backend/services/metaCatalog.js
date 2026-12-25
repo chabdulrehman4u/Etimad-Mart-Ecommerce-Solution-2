@@ -1,6 +1,6 @@
 const {decode}=require('he');
 const {writeToString}=require('fast-csv');
-const headers='id,title,description,availability,condition,price,sale_price,link,image_link,additional_image_link,brand,product_type'.split(',');
+const headers='id,title,description,availability,condition,price,sale_price,link,image_link,additional_image_link,brand,product_type,custom_label_0,custom_label_1'.split(',');
 function plain(value,max){
   const clean=decode(decode(String(value||'')).replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,' ')
     .replace(/<!--[\s\S]*?-->|<\/?[a-z][^>]*>/gi,' ')).replace(/\s+/g,' ').trim();
@@ -8,7 +8,8 @@ function plain(value,max){
 }
 function row(p){
   const title=plain(p.title,200);
-  const type=[p.category?.name,p.subCategory?.name].filter(Boolean).join(' > ');
+  const main=p.category?.name||'',sub=p.subCategory?.name||'';
+  const type=[main,sub].filter(Boolean).join(' > ');
   const images=[...new Set(p.images.map(i=>i.url).filter(url=>/^https:\/\/[^\s]+$/i.test(url)))];
   if(!title||!type||!p.slug||!images.length||!Number.isFinite(p.price)||p.price<=0)
     throw Error('Incomplete public product '+p._id);
@@ -16,7 +17,7 @@ function row(p){
     p.stock>0?'in stock':'out of stock','new',p.price+' PKR',
     p.salePrice>0&&p.salePrice<p.price?p.salePrice+' PKR':'',
     'https://etimadmart.com/product/'+encodeURIComponent(p.slug),images[0],images.slice(1).join(','),
-    p.brand?.name||'Etimad Mart',type];
+    p.brand?.name||'Etimad Mart',type,main,sub];
 }
 async function feed(req,res){
   res.set('Cache-Control','no-store');
