@@ -24,5 +24,6 @@ const brandSchema = new mongoose.Schema({
     },
 }, { timestamps: true })
 
-const Brand = mongoose.model('Brand', brandSchema)
+const ims = require('../services/imsCatalog');
+const Brand = mongoose.model('Brand', brandSchema, ims.enabled ? ims.collections.brands : undefined)
 module.exports = Brand;

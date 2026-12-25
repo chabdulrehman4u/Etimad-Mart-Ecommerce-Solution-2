@@ -73,3 +73,13 @@ test('brand warranties and gallery limits respect IMS exceptions',()=>{
  assert.equal(view({}).images.length,5);
  assert.match(view({}).images[0].url,/\/1\?/);
 });
+
+test('IMS brand text and legacy product identities share a public brand',()=>{
+ const item={category:'Kits',photoKey:'first',websitePrice:1,website:{status:'published',title:'Jawa JW-1025',description:'Kit',slug:'jw'}};
+ const data=require('./imsCatalog').catalog([{...item,brand:'Jawa'},{...item,brand:new mongoose.Types.ObjectId()},{...item,brand:'VGR'},{...item,website:{...item.website,title:'Comb'}}],[{name:'Kits',parentCategory:'Care'}],'https://shop.test');
+ assert.deepEqual(data.brands.map(x=>x.slug),['jawa','vgr']);
+ assert.equal(data.products[0].brand,data.brands[0]._id);
+ assert.equal(data.products[1].brand,data.products[0].brand);
+ assert.equal(data.products[2].brand,data.brands[1]._id);
+ assert.equal(data.products[3].brand,null);
+});

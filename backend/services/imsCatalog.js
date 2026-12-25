@@ -1,7 +1,7 @@
 ﻿const mongoose = require('mongoose');
 const {createHash} = require('node:crypto');
 const enabled = process.env.IMS_STOREFRONT === 'true';
-const collections = {products:'imsPublicProducts',categories:'imsPublicCategories',subs:'imsPublicSubs'};
+const collections = {products:'imsPublicProducts',categories:'imsPublicCategories',subs:'imsPublicSubs',brands:'imsPublicBrands'};
 let connection;
 async function inventoryDatabase(){
   if(!process.env.IMS_MONGODB_URI) throw Error('Missing IMS_MONGODB_URI');
@@ -20,7 +20,26 @@ function warrantyMonths(item){
   if(/\bkemei\b/i.test(identity)||(item.model==='8001'&&item.name==='5 in 1 tool kit'))return 6;
   return 0;
 }
-function catalog(items,categories,origin){
+function catalog(items,categories,origin,sourceBrands=[]){
+  const brands=new Map();
+  const byId=new Map(sourceBrands.map(b=>[String(b._id),slug(b.name)]));
+  const names=new Map(sourceBrands.map(b=>[slug(b.name),b.name]));
+  for(const name of ['Kemei','Jawa','VGR','Daling','Dingling','RAF','Sokany','Keune','Remington','Geemy','Boli','Philips','Bosch','Sinbo','Panasonic','Waer','Shinon','Yandou','Osaka','Fanyi','Qirui','Redden','Sildne','Star-X','Plutoo','Mdsectop','Sportsman','Hair Tec','Pro Wax','Flawless']){
+    names.set(slug(name),name);
+  }
+  names.delete('no-brand');
+  function resolveBrand(item){
+    const raw=String(item.brand||'').trim();
+    const explicit=raw&&!/^[a-f\d]{24}$/i.test(raw)&&slug(raw)!=='no-brand';
+    // Old imported ObjectIds can point at an unrelated brand. Prefer the IMS product identity.
+    const candidates=[item.name,item.website.title].map(x=>slug(x||''));
+    const linked=byId.get(raw);
+    const fallback=names.has(linked)&&!['vintage','massaggun'].includes(candidates[0])?linked:null;
+    const key=explicit?slug(raw):candidates.map(x=>[...names.keys()].find(k=>x===k||x.startsWith(k+'-'))).find(Boolean)||fallback;
+    if(!key)return null;
+    if(!brands.has(key))brands.set(key,{_id:new mongoose.Types.ObjectId(digest('brand/'+key).slice(0,24)),slug:key,name:names.get(key)||raw});
+    return brands.get(key)._id;
+  }
   const byName=new Map(categories.map(c=>[c.name,c]));
   const parents=new Map(),subs=new Map(),products=[];
   for(const item of items){
@@ -47,13 +66,13 @@ function catalog(items,categories,origin){
     if(!parents.has(name))parents.set(name,{_id:new mongoose.Types.ObjectId(digest(name).slice(0,24)),name,slug:slug(name),Image:images[0].url,menu:true});
     const parent=parents.get(name);
     if(!subs.has(cat.name))subs.set(cat.name,{_id:cat._id,name:cat.name,slug:slug(cat.name),category:parent._id,parentCategorySlug:parent.slug,image:images[0].url});
-    products.push({_id:item._id,warrantyMonths:warrantyMonths(item),reviews:item.legacyListing?.reviews||[],title:w.title,slug:w.slug,price:item.websitePrice,stock:Math.max(0,item.stock||0),
+    products.push({brand:resolveBrand(item),_id:item._id,warrantyMonths:warrantyMonths(item),reviews:item.legacyListing?.reviews||[],title:w.title,slug:w.slug,price:item.websitePrice,stock:Math.max(0,item.stock||0),
       description:escape(w.description),longDescription:[w.description,w.specifications].filter(Boolean).map(escape).join('<br><br>'),
       metaDescription:w.metaDescription||'',metaTitle:w.metaTitle||'',video:w.video||'',featured:!!w.featured,
       category:parent._id,categories:[parent._id],subCategory:cat._id,deliveryCharges:250,freeShipping:false,images,
       createdAt:item.createdAt,updatedAt:item.updatedAt});
   }
-  return {products,categories:[...parents.values()],subs:[...subs.values()]};
+  return {products,brands:[...brands.values()],categories:[...parents.values()],subs:[...subs.values()]};
 }
 async function snapshot(ims,origin){
   const items=await ims.collection('products').aggregate([
@@ -62,7 +81,7 @@ async function snapshot(ims,origin){
       website:{$mergeObjects:['$website',{gallery:{$range:[0,{$size:{$ifNull:['$website.gallery',[]]}}]}}]}}}
   ]).toArray();
   const categories=await ims.collection('categories').find({},{projection:{name:1,parentCategory:1}}).toArray();
-  return catalog(items,categories,origin);
+  return catalog(items,categories,origin,await ims.collection('brands').find({name:{$type:'string'}},{projection:{name:1}}).toArray());
 }
 // Refresh only the isolated public projection. Never delete legacy Products.
 async function refresh(ims,store,origin){
@@ -75,6 +94,9 @@ async function refresh(ims,store,origin){
     const opts={session};
     await state.updateOne({_id:'catalog'},{$inc:{generation:1}},{...opts,upsert:true});
     const fresh=await snapshot(ims,origin);
+    const freshHash=digest(fresh);
+    const logos=await store.collection('brands').find({logo:{$type:'string'}},{session,projection:{slug:1,logo:1}}).toArray();
+    for(const b of fresh.brands)b.logo=logos.find(x=>x.slug===b.slug)?.logo||'';
     for(const [key,name] of Object.entries(collections)){
       const col=store.collection(name),rows=fresh[key];
       await col.deleteMany({_id:{$nin:rows.map(x=>x._id)}},opts);
@@ -88,7 +110,7 @@ async function refresh(ims,store,origin){
         return {updateOne:{filter:{_id},update,upsert:true}};
       }),opts);
     }
-    await state.updateOne({_id:'catalog'},{$set:{hash:digest(fresh)}},opts);
+    await state.updateOne({_id:'catalog'},{$set:{hash:freshHash}},opts);
   });}finally{await session.endSession()}
 }
 async function image(ims,id,key){
@@ -114,7 +136,7 @@ function mount(app){
   app.use(async(req,res,next)=>{
     if(/^\/api\/v1\/product\/ims-listings(?:\/|$)/i.test(req.path))return next();
     if(!/^\/(api\/v1\/(product|category|sub|homepage-data|search|brand|cart|order|review|coupon|pageLayout)(\/|$)|sitemap\.xml|product-feed\.csv)/i.test(req.path))return next();
-    if(!['GET','HEAD','OPTIONS'].includes(req.method)&&/^\/api\/v1\/(product|category|sub)(\/|$)/i.test(req.path))
+    if(!['GET','HEAD','OPTIONS'].includes(req.method)&&/^\/api\/v1\/(product|category|sub|brand)(\/|$)/i.test(req.path))
       return res.status(409).json({message:'Manage products in IMS or Website listings.'});
     try{
       const origin=new URL(process.env.STOREFRONT_API_ORIGIN || "https://etimad-mart-api.onrender.com").origin;

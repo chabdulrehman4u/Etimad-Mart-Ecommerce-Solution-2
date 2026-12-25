@@ -2187,7 +2187,7 @@ const SingleProduct = () => {
                   </div>
                 </div>
 
-                {/* Brand */}
+                {product.brand?.slug && product.brand?.name && (
                 <div className="flex items-center">
                   <span className="text-gray-600 font-poppins mr-4">
                     Brand:
@@ -2196,9 +2196,9 @@ const SingleProduct = () => {
                     to={`/brand/${product?.brand?.slug}`}
                     className="text-[20px] text-blue-600 md:text-xl font-space font-semibold no-underline hover:underline"
                   >
-                    {product.brand?.name}
+                    {product.brand.name}
                   </Link>
-                </div>
+                </div>)}
               </motion.div>
             )}
 

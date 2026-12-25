@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState, useCallback, useRef } from "react";
+import React, { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { getHomepageMenuCategories } from "../functions/homepage";
 import CategoryBar from "./CategoryBar";
@@ -6,75 +6,7 @@ import CategoryBar from "./CategoryBar";
 const CategoryBarSection = React.memo(() => {
   const location = useLocation();
 
-  const hideCategoryBarOn = useMemo(
-    () => [
-      "/admin-dashboard",
-      "/shop",
-      "/cart",
-      "/order-history",
-      "/cart/checkout",
-      "/add-product",
-      "/404",
-      "*",
-      "/pages/",
-      "/blogs",
-      "/category/",
-      "/admin/orders",
-      "/admin/coupons",
-      "/admin/sections",
-    ],
-    []
-  );
-
-  const [pageFlags, setPageFlags] = useState({ notFound: false, dynamic: false });
-  useEffect(() => {
-    const updateFlags = () => {
-      setPageFlags({
-        notFound: document.documentElement.getAttribute("data-not-found") === "true",
-        dynamic: document.documentElement.getAttribute("data-dynamic-page") === "true",
-      });
-    };
-    updateFlags();
-    const observer = new MutationObserver(() => updateFlags());
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["data-not-found", "data-dynamic-page"],
-    });
-    return () => observer.disconnect();
-  }, []);
-
-  const hideCategoryBar = useMemo(
-    () =>
-      hideCategoryBarOn.includes(location.pathname) ||
-      pageFlags.notFound ||
-      pageFlags.dynamic ||
-      (function isUnknownPath(path) {
-        const knownPrefixes = [
-          "/",
-          "/product/",
-          "/category/",
-          "/brand/",
-          "/shop",
-          "/search",
-          "/cart",
-          "/order-history",
-          "/admin",
-          "/signup",
-          "/login",
-          "/color-settings",
-        ];
-        if (path === "/") return false;
-        return !knownPrefixes.some((p) => path === p || path.startsWith(p));
-      })(location.pathname) ||
-      location.pathname.startsWith("/pages/") ||
-      /^\/edit-product\/[^/]+$/.test(location.pathname) ||
-      /^\/product\/[^/]+$/.test(location.pathname) ||
-      location.pathname.startsWith("/blogs") ||
-      location.pathname.startsWith("/admin/orders/") ||
-      location.pathname.startsWith("/admin/new-orders") ||
-      location.pathname.startsWith("/category/"),
-    [hideCategoryBarOn, location.pathname, pageFlags]
-  );
+  const hideCategoryBar = /^\/(?:admin(?:-dashboard)?|add-product|edit-product|404)(?:\/|$)/i.test(location.pathname);
 
   const [categories, setCategories] = useState([]);
   const [modalState, setModalState] = useState({ isOpen: false, selectedCategory: null });

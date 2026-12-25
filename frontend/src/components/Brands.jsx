@@ -67,8 +67,8 @@ const Brands = React.memo(() => {
             >
               {/* Inner white circle holds the logo; clipped cleanly with small insets */}
               <div className="w-full h-full rounded-full bg-white flex items-center justify-center shadow-sm overflow-hidden">
-                <img
-                  src={brand?.logo}
+                {brand.logo ? <img
+                  src={brand.logo}
                   alt={brand.alt}
                   loading="lazy"
                   decoding="async"
@@ -77,7 +77,7 @@ const Brands = React.memo(() => {
                   height={88}
                   onError={handleImageError}
                   className="block w-[48px] h-[48px] sm:w-[54px] sm:h-[54px] md:w-[70px] md:h-[70px] lg:w-[80px] lg:h-[80px] object-contain rounded-full"
-                />
+                /> : <span className="font-semibold text-orange-600">{brand.name.slice(0,2).toUpperCase()}</span>}
               </div>
             </div>
           </div>

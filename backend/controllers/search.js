@@ -102,7 +102,7 @@ const liveSearch = async (req, res) => {
             },
             {
                 $lookup: {
-                    from: 'brands',
+                    from: Brand.collection.name,
                     localField: 'brand',
                     foreignField: '_id',
                     as: 'brandData'
