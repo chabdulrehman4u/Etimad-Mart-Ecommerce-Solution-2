@@ -1525,6 +1525,15 @@ const SingleProduct = () => {
             {product?.title || "Product Title"}
           </motion.h1>
 
+          {product.warrantyMonths > 0 && (
+            <div className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-sm font-semibold text-emerald-800">
+              <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6Z" />
+                <path d="m8 12 3 3 5-6" />
+              </svg>
+              {product.warrantyMonths}-Month Warranty
+            </div>
+          )}
           {/* Reviews section after title: stars + average + count */}
           <motion.div
             className="flex items-center gap-2 bg-none px-3 py-1 rounded-full w-fit mt-2"

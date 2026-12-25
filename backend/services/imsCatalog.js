@@ -13,6 +13,13 @@ async function inventoryDatabase(){
 const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const slug=name=>name.toLowerCase().replace(/'/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const escape=value=>String(value||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('\n','<br>');
+function warrantyMonths(item){
+  const identity=[item.brand,item.name,item.model].join(' ');
+  if(item.hideWarrantyBadge||/\b(?:copy|copies)\b|\(C\)/i.test(identity))return 0;
+  if(/\bjawa\b/i.test(identity))return 12;
+  if(/\bkemei\b/i.test(identity)||(item.model==='8001'&&item.name==='5 in 1 tool kit'))return 6;
+  return 0;
+}
 function catalog(items,categories,origin){
   const byName=new Map(categories.map(c=>[c.name,c]));
   const parents=new Map(),subs=new Map(),products=[];
@@ -35,11 +42,12 @@ function catalog(items,categories,origin){
       if(photo.url?.startsWith('https://res.cloudinary.com/') && !images.some(x=>x.url===photo.url))
         images.push({url:photo.url,public_id:photo.public_id,alt:photo.alt||w.title});
     }
+    if(/\b(kemei|kemie|jawa|vgr|dingling|daling)\b/i.test([item.name,item.brand,w.title].join(' ')))images.splice(5);
     const name=cat.parentCategory;
     if(!parents.has(name))parents.set(name,{_id:new mongoose.Types.ObjectId(digest(name).slice(0,24)),name,slug:slug(name),Image:images[0].url,menu:true});
     const parent=parents.get(name);
     if(!subs.has(cat.name))subs.set(cat.name,{_id:cat._id,name:cat.name,slug:slug(cat.name),category:parent._id,parentCategorySlug:parent.slug,image:images[0].url});
-    products.push({_id:item._id,reviews:item.legacyListing?.reviews||[],title:w.title,slug:w.slug,price:item.websitePrice,stock:Math.max(0,item.stock||0),
+    products.push({_id:item._id,warrantyMonths:warrantyMonths(item),reviews:item.legacyListing?.reviews||[],title:w.title,slug:w.slug,price:item.websitePrice,stock:Math.max(0,item.stock||0),
       description:escape(w.description),longDescription:[w.description,w.specifications].filter(Boolean).map(escape).join('<br><br>'),
       metaDescription:w.metaDescription||'',metaTitle:w.metaTitle||'',video:w.video||'',featured:!!w.featured,
       category:parent._id,categories:[parent._id],subCategory:cat._id,deliveryCharges:250,freeShipping:false,images,
@@ -50,7 +58,7 @@ function catalog(items,categories,origin){
 async function snapshot(ims,origin){
   const items=await ims.collection('products').aggregate([
     {$match:{'website.status':'published'}},{$sort:{_id:1}},
-    {$project:{legacyListing:1,category:1,stock:1,websitePrice:1,createdAt:1,updatedAt:1,photoKey:1,photoKeys:1,
+    {$project:{name:1,brand:1,model:1,hideWarrantyBadge:1,legacyListing:1,category:1,stock:1,websitePrice:1,createdAt:1,updatedAt:1,photoKey:1,photoKeys:1,
       website:{$mergeObjects:['$website',{gallery:{$range:[0,{$size:{$ifNull:['$website.gallery',[]]}}]}}]}}}
   ]).toArray();
   const categories=await ims.collection('categories').find({},{projection:{name:1,parentCategory:1}}).toArray();

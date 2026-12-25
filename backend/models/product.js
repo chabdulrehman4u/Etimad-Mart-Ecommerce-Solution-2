@@ -28,7 +28,7 @@ const variantSchema = new mongoose.Schema({
 
 const productSchema = new mongoose.Schema({
     category: {type:mongoose.Schema.Types.ObjectId,ref:"Categories"},
-    featured: Boolean, metaTitle: String, video: String,
+    warrantyMonths: Number, featured: Boolean, metaTitle: String, video: String,
     title: {
         type: String,
         required: true,

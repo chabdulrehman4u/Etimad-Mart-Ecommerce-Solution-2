@@ -59,3 +59,17 @@ test('published catalog lifecycle and concurrent checkout',async t=>{
   assert.equal(await db.collection('products').countDocuments(),1);
 });
 
+test('brand warranties and gallery limits respect IMS exceptions',()=>{
+ const {catalog}=require('./imsCatalog');
+ const item={name:'Kemei',model:'KM 6330',category:'Kits',photoKey:'first',websitePrice:2280,
+   website:{status:'published',title:'Kemei',description:'Test',slug:'example',cover:1,gallery:['a','b']},
+   legacyListing:{images:Array.from({length:5},(_,i)=>({url:'https://res.cloudinary.com/test/'+i}))}};
+ const view=patch=>catalog([{...item,...patch}],[{name:'Kits',parentCategory:'Grooming'}],'https://shop.test').products[0];
+ assert.equal(view({}).warrantyMonths,6);
+ assert.equal(view({name:'Jawa Flawless'}).warrantyMonths,12);
+ assert.equal(view({name:'Kemei Copy'}).warrantyMonths,0);
+ assert.equal(view({hideWarrantyBadge:true}).warrantyMonths,0);
+ assert.equal(view({name:'VGR'}).warrantyMonths,0);
+ assert.equal(view({}).images.length,5);
+ assert.match(view({}).images[0].url,/\/1\?/);
+});
