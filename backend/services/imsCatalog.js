@@ -87,25 +87,32 @@ async function snapshot(ims,origin){
 async function refresh(ims,store,origin){
   const state=store.collection('imsPublicState');
   const data=await snapshot(ims,origin);
-  const hash=digest(data);
+  const hash=digest([2,data]);
   if((await state.findOne({_id:'catalog'}))?.hash===hash)return;
   const session=store.client.startSession();
   try{await session.withTransaction(async()=>{
     const opts={session};
     await state.updateOne({_id:'catalog'},{$inc:{generation:1}},{...opts,upsert:true});
     const fresh=await snapshot(ims,origin);
-    const freshHash=digest(fresh);
+    const freshHash=digest([2,fresh]);
     const logos=await store.collection('brands').find({logo:{$type:'string'}},{session,projection:{slug:1,logo:1}}).toArray();
     for(const b of fresh.brands)b.logo=logos.find(x=>x.slug===b.slug)?.logo||'';
     for(const [key,name] of Object.entries(collections)){
       const col=store.collection(name),rows=fresh[key];
       await col.deleteMany({_id:{$nin:rows.map(x=>x._id)}},opts);
-      const existing=await col.find({},{session,projection:{_id:1,imsHash:1}}).toArray();
+      const existing=await col.find({},{session,projection:{_id:1,imsHash:1,contentHash:1}}).toArray();
+      const previous=new Map(existing.map(r=>[String(r._id),r.contentHash]));
       const hashes=new Map(existing.map(r=>[String(r._id),r.imsHash]));
       const changed=rows.filter(r=>hashes.get(String(r._id))!==digest(r));
       if(changed.length)await col.bulkWrite(changed.map(row=>{
         const {_id,reviews,...fields}=row;
         const update={$set:{...fields,imsHash:digest(row)}};
+        if(key==='products'){
+          const contentHash=digest([row.title,row.slug,row.price,row.stock>0,row.description,row.longDescription,row.metaTitle,row.metaDescription,row.brand,row.category,row.subCategory,row.images.map(i=>i.url.replace(/\?v=\d+-/,'?v='))]);
+          update.$set.contentHash=contentHash;
+          const old=previous.get(String(_id));
+          if(old&&old!==contentHash)update.$currentDate={contentModified:true};
+        }
         if(reviews?.length)update.$addToSet={reviews:{$each:reviews}};
         return {updateOne:{filter:{_id},update,upsert:true}};
       }),opts);
@@ -143,7 +150,7 @@ function mount(app){
   });
   app.use(async(req,res,next)=>{
     if(/^\/api\/v1\/product\/ims-listings(?:\/|$)/i.test(req.path))return next();
-    if(!/^\/(api\/v1\/(product|category|sub|homepage-data|search|brand|cart|order|review|coupon|pageLayout)(\/|$)|sitemap\.xml|product-feed\.csv|meta-catalog\.csv)/i.test(req.path))return next();
+    if(!/^\/(api\/v1\/(seo|product|category|sub|homepage-data|search|brand|cart|order|review|coupon|pageLayout)(\/|$)|sitemap\.xml|product-feed\.csv|meta-catalog\.csv)/i.test(req.path))return next();
     if(!['GET','HEAD','OPTIONS'].includes(req.method)&&/^\/api\/v1\/(product|category|sub|brand)(\/|$)/i.test(req.path))
       return res.status(409).json({message:'Manage products in IMS or Website listings.'});
     try{

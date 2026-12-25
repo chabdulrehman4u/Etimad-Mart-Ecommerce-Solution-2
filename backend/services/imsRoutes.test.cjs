@@ -17,6 +17,8 @@ test('IMS storefront HTTP routes',async t=>{
   require('../models/review');
   require('../models/user');
   catalog.mount(app);
+  app.use('/api/v1/seo',require('../routes/seo'));
+  app.use(require('../routes/sitemap'));
   app.use(require('../routes/productFeed'));
   app.use('/api/v1/product',require('../routes/product'));
   app.use('/api/v1',require('../routes/homepage'));
@@ -44,6 +46,12 @@ test('IMS storefront HTTP routes',async t=>{
   assert.equal((await csv()).text.split('\n').length,1);
   await db.collection('products').updateOne({_id:insertedId},{$set:{'website.status':'published',websitePrice:20,stock:2}});
   assert.ok((await csv()).text.includes('Jawa,Grooming > Clippers'));
+  const view=await api.get('/api/v1/seo/view?path=/product/clipper').expect(200);
+  assert.equal(view.body.product.price,20);
+  assert.equal(view.body.crumbs.length,4);
+  const xml=await api.get('/sitemap.xml').expect(200);
+  assert.match(xml.text,/product\/clipper/);
+  assert.doesNotMatch(xml.text,/\/(login|cart|signup)</);
   const Order=require('../models/order');
   const order=new Order({shippingAddress:{fullName:'Test',streetAddress:'Test',city:'Test',mobile:'03001234567'},
     cartSummary:[{product:insertedId,count:2,price:20}],totalPrice:290,deliveryCharges:250});

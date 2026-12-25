@@ -206,6 +206,7 @@ app.use((err, req, res, next) => {
 
 // API Routes
 require('./services/imsCatalog').mount(app);
+app.use("/api/v1/seo",require("./routes/seo"));
 app.use("/api/v1/user", userRouter);
 app.use("/api/v1/product", productRouter);
 app.use("/api/v1/category", categoryRouter);

@@ -6,38 +6,20 @@ const SubCategory = require('../models/subCategory');
 
 const generateSitemap = async (req, res) => {
     try { 
-        let hostname = process.env.BASE_URL || 'https://etimadmart.com';
+        const hostname='https://etimadmart.com';
+        const links=[{url:'/'},{url:'/shop'},{url:'/blogs'},{url:'/contact'}];
+        const pages=await require('../models/dynamicPage').find({isPublished:true},'slug').lean();
+        for(const p of pages)if(/^[a-z0-9-]+$/.test(p.slug)&&! /^(admin|login|signup|cart|checkout|account|order-history|search|edit-product|add-product)/.test(p.slug)&&!links.some(l=>l.url==='/'+p.slug))links.push({url:'/'+p.slug});
+        for(const post of await require('../models/blog').find({isPublished:true},'slug publishedAt'))links.push({url:'/blogs/'+post.slug,lastmod:post.publishedAt});
+        for(const b of await require('../models/brand').find({},'slug'))links.push({url:'/brand/'+b.slug});
         
-        // Force production URL if we're on Railway (production environment)
-        if (process.env.PORT === '3600' || process.env.NODE_ENV === 'production') {
-            hostname = 'https://etimadmart.com';
-        }
-        
-        
-        const links = [
-                { url: '/', changefreq: 'daily', priority: 1.0 },
-                { url: '/shop', changefreq: 'weekly', priority: 0.8 },
-                { url: '/cart', changefreq: 'monthly', priority: 0.5 },
-                { url: '/login', changefreq: 'monthly', priority: 0.3 },
-                { url: '/signup', changefreq: 'monthly', priority: 0.3 },
-                { url: '/contact', changefreq: 'monthly', priority: 0.3 },
-                { url: '/about', changefreq: 'monthly', priority: 0.3 },
-                { url: '/privacy-policy', changefreq: 'monthly', priority: 0.3 },
-                { url: '/terms-and-conditions', changefreq: 'monthly', priority: 0.3 },
-                { url: '/refund-policy', changefreq: 'monthly', priority: 0.3 },
-                { url: '/shipping-policy', changefreq: 'monthly', priority: 0.3 },
-                { url: '/return-policy', changefreq: 'monthly', priority: 0.3 },
-                
-            // Add other static pages here
-        ];   
-        // Fetch dynamic product URLs
-        const products = await Product.find({}, 'slug updatedAt images'); // Fetch only slug and updatedAt fields
+        const products = await Product.find({}, 'slug contentModified images'); // Fetch only slug and updatedAt fields
         products.forEach(product => {
             links.push({ 
                 url: `/product/${product.slug}`,
                 changefreq: 'weekly',
                 priority: 0.7,
-                lastmod: product.updatedAt,
+                lastmod: product.contentModified,
                 img: product.images?.filter(image => image.url).map(image => ({ url: image.url })) // adjust as per your schema
             }); 
         });
@@ -69,14 +51,8 @@ const generateSitemap = async (req, res) => {
         // Set the content type header before piping the stream
         res.setHeader('Content-Type', 'application/xml');
 
-        // Pipe the sitemap stream directly to the response
-        sitemapStream.pipe(res);
-
-        // Write links to the sitemap stream
-        for (const link of links) {
-            sitemapStream.write(link);
-        }
-        sitemapStream.end();
+        const xml=await streamToPromise(Readable.from(links).pipe(sitemapStream));
+        res.send(xml);
 
 
 

@@ -741,7 +741,7 @@ const getProductBySlug = async (req, res) => {
         // Try to find the product by current slug
         let product = await Product.findOne({ slug })
             .populate('categories', 'name slug')
-            .populate('subCategory', 'name')
+            .populate('subCategory', 'name slug')
             .populate('tags', 'name')
             .populate('brand', 'name slug' )
             .populate({
