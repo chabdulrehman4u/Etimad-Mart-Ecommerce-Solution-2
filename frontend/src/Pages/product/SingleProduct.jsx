@@ -1,3 +1,5 @@
+import * as kit from "../../kemei";
+import Kemei from "./Kemei";
 import Landing from "./Landing";
 import {offerFor, shipping} from "../../landing";
 import { AnimatePresence, motion } from "framer-motion";
@@ -196,8 +198,10 @@ const SingleProduct = () => {
     return 'Variant Image';
   }, [product, getImageUrl]);
 
+  const viewed = useRef(null);
   useEffect(() => {
-    if (product) {
+    if (product && viewed.current !== product._id) {
+      viewed.current = product._id;
       track("ViewContent", {
         content_ids: [product._id],
         content_name: product.title,
@@ -222,7 +226,7 @@ const SingleProduct = () => {
         setSelectedImage(firstImage);
       }
     }
-  }, [product, selectedImage, getImageUrl]);
+  }, [product, selectedImage, getImageUrl, track, trackTikTok]);
 
   // Show edge tabs on mobile after main image area is scrolled past
   useEffect(() => {
@@ -239,6 +243,8 @@ const SingleProduct = () => {
     observer.observe(sentinel);
     return () => observer.disconnect();
   }, [afterImageSentinelRef.current]);
+  const isKit = product?.slug === kit.slug;
+  const sku = selectedVariants.Model?.[0] || kit.usb;
   const currentPrice = useMemo(() => {
     if (!product) return 0;
     if (offerFor(product)?.price != null) return offerFor(product).price;
@@ -600,6 +606,7 @@ const SingleProduct = () => {
           freeShipping: promo.shipping === 0, deliveryCharges: promo.shipping,
           specialOfferEnabled: false, isDod: false };
       }
+      if (slug === kit.slug) response.product.title = kit.title;
       setProduct(response?.product);
       setOriginalPrice(
         response?.product?.salePrice || response?.product?.price
@@ -645,7 +652,7 @@ const SingleProduct = () => {
         setSelectedImage(getImageUrl(response.product.images[0]));
       }
       // Clear any potential initial variant selections on product load
-      setSelectedVariants({});
+      setSelectedVariants(slug === kit.slug ? {Model:[kit.available(response.product,kit.usb) === 0 && kit.available(response.product,kit.ac)>0 ? kit.ac : kit.usb]} : {});
 
       // setLoading(false); // Removed from here
     } catch (error) {
@@ -952,7 +959,7 @@ const SingleProduct = () => {
             ? { selectedTier: product.volumeTiers[selectedTierIndex] }
             : {}),
         };
-        cartItemsToAdd.push(cartItem);
+        cartItemsToAdd.push(product.slug === kit.slug ? kit.line(product,value,currentPrice,offerFor(product).shipping) : cartItem);
       });
     });
 
@@ -1111,7 +1118,7 @@ const SingleProduct = () => {
             ? { selectedTier: product.volumeTiers[selectedTierIndex] }
             : {}),
         };
-        cartItemsToAdd.push(cartItem);
+        cartItemsToAdd.push(product.slug === kit.slug ? kit.line(product,value,currentPrice,offerFor(product).shipping) : cartItem);
       });
     });
     if (cartItemsToAdd.length === 0) {
@@ -1145,9 +1152,16 @@ const SingleProduct = () => {
     try {
       if (userId) {
         // For logged-in users, send all items in one API call
+        let products = cartItemsToAdd;
+        if (product.slug === kit.slug) {
+          const next = cartItemsToAdd[0];
+          const prior = currentCartItems.find(i=>i.cartItemId===next.cartItemId);
+          products = [...currentCartItems.filter(i=>i.cartItemId!==next.cartItemId),
+            {...next,count:next.count+(prior?.count || 0)}];
+        }
         const cartPayload = {
-          products: cartItemsToAdd,
-          deliveryCharges: shipping(cartItemsToAdd),
+          products,
+          deliveryCharges: shipping(products),
         };
         // Debug: Inspect Buy Now payload
         try {
@@ -1184,7 +1198,7 @@ const SingleProduct = () => {
         if (offerFor(product)) track("InitiateCheckout", {
           content_ids: [product._id], currency: "PKR", value: currentPrice
         });
-        navigateTo("/cart/checkout");
+        navigateTo(kit.campaignPath("/cart/checkout", window.location.search));
       } else {
         // For guest users, just add all to Redux
         cartItemsToAdd.forEach((cartItem) => dispatch(addToCart(cartItem)));
@@ -1204,7 +1218,7 @@ const SingleProduct = () => {
         if (offerFor(product)) track("InitiateCheckout", {
           content_ids: [product._id], currency: "PKR", value: currentPrice
         });
-        navigateTo("/cart/checkout");
+        navigateTo(kit.campaignPath("/cart/checkout", window.location.search));
       }
     } catch (error) {
       toast.error("Failed to proceed to checkout. Please try again.");
@@ -1219,6 +1233,7 @@ const SingleProduct = () => {
     currentPrice,
     dispatch,
     userId,
+    currentCartItems,
     navigateTo,
     track,
   ]);
@@ -1268,6 +1283,11 @@ const SingleProduct = () => {
     const phoneNumber = "923071111832";
     const productLink = window.location.href;
     let imageLink = getImageUrl(product?.images?.[0]);
+    if (product.slug === kit.slug) {
+      const id = selectedVariants.Model?.[0];
+      const first = kit.models[id]?.gallery[0];
+      imageLink = first ? window.location.origin + kit.photo(id,first[0]) : productLink;
+    }
     if (
       product?.volumeTierEnabled &&
       selectedTierIndex !== null &&
@@ -1329,6 +1349,7 @@ const SingleProduct = () => {
 
   // Memoize schema data to prevent duplicate generation
   const schemaData = useMemo(() => {
+    if (product?.slug === kit.slug) return kit.structured(product,currentPrice);
     return getProductSchemaData(product, currentPrice);
   }, [product, currentPrice]);
 
@@ -1341,29 +1362,38 @@ const SingleProduct = () => {
   if (!product)
     return <div className="py-20 text-center">Product not found!</div>;
   if (!schemaData) return null;
+  function purchaseKit(action) {
+    const inCart = currentCartItems.find(i=>i.productId===product._id && kit.modelOf(i)===sku);
+    if (!(kit.available(product,sku) > (inCart?.count || 0))) {
+      toast.error("No more units available for this model.");
+      return;
+    }
+    return action();
+  }
 
   return (
     <div className="px-4 pt-1 max-w-screen md:px-8 lg:px-8 md:pt-3">
       <Helmet>
         <title>
-          {product.title
+          {isKit ? kit.seo : product.title
             ? `${product.title} | Etimad Mart`
             : "Product | Etimad Mart"}
         </title>
         <meta
           name="description"
-          content={product.metaDescription || product.description || ""}
+          content={isKit ? kit.description : product.metaDescription || product.description || ""}
         />
         <meta property="og:type" content="product" />
-        <meta property="og:title" content={product?.title || "Product"} />
+        {isKit && <meta property="og:url" content={kit.canonical} />}
+        <meta property="og:title" content={isKit ? kit.seo : product?.title || "Product"} />
         <meta
           property="og:description"
-          content={product?.description?.substring(0, 160) || ""}
+          content={isKit ? kit.description : product?.description?.substring(0, 160) || ""}
         />
         <meta
           property="og:image"
           content={
-            getImageUrl(product?.images?.[0]) ||
+            isKit ? "https://etimadmart.com"+kit.photo(kit.usb,"flat-lay") : getImageUrl(product?.images?.[0]) ||
             selectedImage ||
             "default-image.jpg"
           }
@@ -1381,20 +1411,23 @@ const SingleProduct = () => {
         <meta
           name="twitter:image"
           content={
-            getImageUrl(product?.images?.[0]) ||
+            isKit ? "https://etimadmart.com"+kit.photo(kit.usb,"flat-lay") : getImageUrl(product?.images?.[0]) ||
             selectedImage ||
             "default-image.jpg"
           }
         />
-        <link rel="canonical" href={window.location.href} />
+        <link rel="canonical" href={isKit ? kit.canonical : window.location.href} />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(schemaData)}</script>
-        {faqSchema && (
+        {!isKit && faqSchema && (
           <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         )}
       </Helmet>
 
-      {offer ? <Landing key={slug} product={product} offer={offer} price={currentPrice}
+      {isKit ? <Kemei product={product} offer={offer} sku={sku}
+        drawer={isDrawerOpen || reviewsOpen} choose={id=>setSelectedVariants({Model:[id]})}
+        cart={()=>purchaseKit(handleAddToCart)} buy={()=>purchaseKit(handleByNow)}
+        whatsapp={handleWhatsAppOrder} reviews={()=>setReviewsOpen(true)}/> : offer ? <Landing key={slug} product={product} offer={offer} price={currentPrice}
         getImageUrl={getImageUrl} cart={handleAddToCart} buy={handleByNow}
         whatsapp={handleWhatsAppOrder} reviews={() => setReviewsOpen(true)} /> : <>
       <div className="flex flex-col gap-0 lg:flex-row">

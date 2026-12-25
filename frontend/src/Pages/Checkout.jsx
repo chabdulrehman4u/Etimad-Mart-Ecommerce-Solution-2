@@ -1,3 +1,4 @@
+import { modelOf, campaignPath } from "../kemei";
 import { cartOffer } from "../landing";
 import React, { useEffect, useState } from "react";
 import toast from "react-hot-toast";
@@ -19,7 +20,7 @@ const Checkout = () => {
   const cartState = useSelector((state) => state.cart);
   const userId = user?._id;
   const [cartItems, setCartItems] = useState(null);
-  const featured = cartItems?.products?.length === 1 && cartOffer(cartItems.products[0]);
+  const featured = cartItems?.products?.length > 0 && cartItems.products.every(item=>cartOffer(item));
   const [showCoupon, setShowCoupon] = useState(false);
   // console.log("Cart items in checkout", cartItems);
   const [loading, setLoading] = useState(false);
@@ -103,11 +104,11 @@ const Checkout = () => {
           cartData = normalizeCartData(cartState, false);
         }
 
-        if (cartData?.products?.length === 1) {
+        if (cartData?.products?.length && cartData.products.every(item=>cartOffer(item))) {
           const item = cartData.products[0];
           const promo = cartOffer(item);
           if (promo?.price != null) {
-            cartData = { ...cartData, products: [{ ...item, price: promo.price }],
+            cartData = { ...cartData, products: cartData.products.map(row=>({...row, price:promo.price})),
               freeShipping: promo.shipping === 0, deliveryCharges: promo.shipping };
           }
         }
@@ -325,7 +326,7 @@ const Checkout = () => {
       // CRITICAL: Wait for Purchase event to be sent before navigating
       // This prevents the tracking request from being cancelled
       setTimeout(() => {
-        navigateTo(dest, {
+        navigateTo(dest + campaignPath("",window.location.search).replace("?", "&"), {
           state: { orderId: response?.data?.order?._id, fromCheckout: true, featured: Boolean(featured) },
         });
       }, 500); // 500ms delay ensures tracking completes
@@ -418,7 +419,7 @@ const Checkout = () => {
                     title={item.title}
                     className="text-sm font-medium line-clamp-2 sm:text-base"
                   >
-                    {truncateTitle(item.title, 60)}
+                    {modelOf(item) && <strong>{modelOf(item)} ? </strong>}{truncateTitle(item.title, 60)}
                   </span>
                   <span className="mt-1 text-sm font-semibold text-right text-gray-800 sm:text-base">
                     Rs.{(item.price * item.count).toLocaleString()}

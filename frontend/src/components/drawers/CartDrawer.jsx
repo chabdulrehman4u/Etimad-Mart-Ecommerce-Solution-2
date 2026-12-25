@@ -1,3 +1,4 @@
+import {campaignPath} from "../../kemei";
 import {shipping} from "../../landing";
 import React, { useEffect, useState } from "react";
 import Drawer from "react-modern-drawer";
@@ -136,7 +137,7 @@ const CartDrawer = ({ isDrawerOpen, setIsDrawerOpen }) => {
           <p>Rs. {cartTotal}</p>
         </div>
         <Link
-          to="/cart"
+          to={campaignPath("/cart",window.location.search)}
           className="bg-primary/80 absolutet bottom-0 no-underline text-secondary font-bold py-2 my-1 px-4 text-center hover:bg-primary"
           onClick={() => setIsDrawerOpen(false)}
         >

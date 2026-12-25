@@ -44,7 +44,7 @@ dotenv.config();
 const app = express();
 
 // Initialize database connection
-connectDB().then(require("./scripts/initializeKemei")).catch((err) => console.error("Database startup error:", err));
+connectDB().catch((err) => console.error("Initial MongoDB connection error:", err));
 
 // Production optimizations
 const isProduction = process.env.NODE_ENV === 'production';

@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    {"source":"/product/kemei-6331-3in1-trimmer","destination":"/kemei.html"},
     {
       "source": "/(.*)",
       "destination": "/index.html"

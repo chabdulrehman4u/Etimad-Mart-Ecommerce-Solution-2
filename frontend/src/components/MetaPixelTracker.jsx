@@ -4,20 +4,21 @@ import { useLocation } from "react-router-dom";
 
 const MetaPixelTracker = () => {
   const location = useLocation();
-  const lastTrackedPath = useRef(null);
+  const lastTrackedPath = useRef(location.pathname);
 
   useEffect(() => {
-    // Avoid duplicate tracking - this component might be redundant if useFacebookPixel is used
+    // index.html owns the initial PageView. Track subsequent SPA navigation only.
     if (lastTrackedPath.current === location.pathname) {
       return;
     }
 
+    lastTrackedPath.current = location.pathname;
     // Defer to idle to avoid blocking rendering
     const trackPageView = () => {
       if (window.fbq && typeof window.fbq === 'function') {
         try {
           window.fbq('track', 'PageView');
-          lastTrackedPath.current = location.pathname;
+
         } catch (error) {
           console.warn('MetaPixelTracker error:', error);
         }

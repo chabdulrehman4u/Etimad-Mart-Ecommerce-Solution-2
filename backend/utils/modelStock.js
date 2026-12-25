@@ -2,7 +2,6 @@
 // share the same counter and are applied inside the order transaction.
 function modelWrite(product, item) {
   if (product.slug !== "kemei-6331-3in1-trimmer") return null;
-  if (!product.variants?.length) return null;
   const [selection] = item.selectedVariants || [];
   const sku = selection?.values?.[0];
   const count = Number(item.count);

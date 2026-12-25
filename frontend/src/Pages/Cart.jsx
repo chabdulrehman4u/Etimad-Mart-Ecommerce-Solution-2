@@ -1,3 +1,4 @@
+import {campaignPath} from "../kemei";
 import {cartOffer, shipping} from "../landing";
 import React, { useEffect, useState } from "react";
 import { toast } from "react-hot-toast";
@@ -131,7 +132,7 @@ const Cart = () => {
   const FREE_THRESHOLD = 4000;
   const deliveryCharges = (() => {
     if (cartData.length === 0) return 0;
-    if (cartData.length === 1 && cartOffer(cartData[0])) return shipping(cartData);
+    if (cartData.every(item=>cartOffer(item))) return shipping(cartData);
     // Threshold-based free delivery
     if (totalPrice >= FREE_THRESHOLD) return 0;
     // Fallback: all items have freeShipping
@@ -187,7 +188,7 @@ const Cart = () => {
       });
       
       toast.success("Cart saved successfully! Proceeding to checkout...");
-      navigateTo("/cart/checkout");
+      navigateTo(campaignPath("/cart/checkout",window.location.search));
     } catch (error) {
       console.log("Error during checkout:", error);
       toast.error("Failed to proceed to checkout.");
@@ -359,7 +360,7 @@ const Cart = () => {
               </h2>
               <div className="w-full max-w-sm mt-0 mb-4 bg-white shadow-md md:sticky md:top-20">
                 <div className="p-4 space-y-3">
-                  {/* Free Delivery Badge */}
+                  {!cartData.every(item=>cartOffer(item)) && (
                   <div className={`rounded-md border ${remainingForFree === 0 ? 'bg-green-50 border-green-200' : 'bg-amber-50 border-amber-200'} p-3`}> 
                     <div className="flex items-center gap-2">
                       {remainingForFree === 0 ? (
@@ -376,7 +377,7 @@ const Cart = () => {
                       <div className={`h-2 rounded ${remainingForFree === 0 ? 'bg-green-500' : 'bg-amber-500'}`} style={{ width: `${progressPct}%` }} />
                     </div>
                     <div className="mt-1 text-xs text-gray-600">Threshold: Rs. {FREE_THRESHOLD}</div>
-                  </div>
+                  </div>)}
                   <div className="flex justify-between text-base md:text-lg text-primary">
                     <p>SubTotal</p>
                     <p>Rs. {totalPrice}</p>
