@@ -70,7 +70,7 @@ export const getProductBySlug = async (slug, { regionId } = {}) => {
         });
         return response?.data;
     } catch (error) {
-        console.log("Error in getting product by slug", error);
+        throw error;
     }
 }
 

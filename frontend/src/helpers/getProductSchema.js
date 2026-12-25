@@ -225,7 +225,7 @@ export const getProductSchemaData = (product, currentPrice) => {
                 "@type": "Offer",
                 "price": currentPrice || product.price || 0,
                 "priceCurrency": "PKR",
-                "availability": "https://schema.org/InStock",
+                "availability": product.stock > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
                 "priceValidUntil": new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toISOString(),
                 "seller": {
                     "@type": "Organization",

@@ -119,7 +119,8 @@ const SingleProduct = () => {
   const [selectedQuantity, setSelectedQuantity] = useState(1);
   const [selectedVariants, setSelectedVariants] = useState({});
   // const [showFullDescription, setShowFullDescription] = useState(false);
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const requestId = useRef(0);
   const [zoomStyle, setZoomStyle] = useState({});
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const [loadedImages, setLoadedImages] = useState(new Set());
@@ -582,11 +583,14 @@ const SingleProduct = () => {
   }, [product]);
 
   const fetchProduct = useCallback(async () => {
+    const id = ++requestId.current;
     try {
       setLoading(true);
       setError(null);
       const response = await getProductBySlug(slug, { regionId });
-      setProduct(response?.product);
+      if (id !== requestId.current) return;
+      if (!response?.product) throw new Error("Missing product response");
+      setProduct(response.product);
       setOriginalPrice(
         response?.product?.salePrice || response?.product?.price
       );
@@ -633,20 +637,19 @@ const SingleProduct = () => {
       // Clear any potential initial variant selections on product load
       setSelectedVariants({});
 
-      // setLoading(false); // Removed from here
-    } catch (error) {
-      console.error("Error in fetching product", error);
-      // setLoading(false); // Removed from here
-      setError("Failed to load product data."); // Add error state setting
+    } catch (err) {
+      if (id !== requestId.current) return;
+      setProduct(null);
+      setError(err.response?.status === 404 ? "missing" : "unavailable");
     } finally {
-      // Ensure loading is false after fetch attempt (success or failure)
-      setLoading(false);
+      if (id === requestId.current) setLoading(false);
     }
   }, [slug, regionId, handleImageLoad]);
 
   // Effects
   useEffect(() => {
     fetchProduct();
+    return () => { requestId.current++; };
   }, [fetchProduct]);
 
   useEffect(() => {
@@ -870,6 +873,7 @@ const SingleProduct = () => {
   }, []);
 
   const handleAddToCart = useCallback(async () => {
+    if (!(product?.stock > 0)) return;
     // Check if product has variants and no variants are selected
     if (productVariants && productVariants.length > 0) {
       const hasSelectedVariants = Object.values(selectedVariants).some(
@@ -1016,6 +1020,7 @@ const SingleProduct = () => {
   ]);
 
   const handleByNow = useCallback(async () => {
+    if (!(product?.stock > 0)) return;
     // Check if product has variants and no variants are selected
     if (productVariants && productVariants.length > 0) {
       const hasSelectedVariants = Object.values(selectedVariants).some(
@@ -1221,6 +1226,7 @@ const SingleProduct = () => {
   // }, [showFullDescription]);
 
   const handleWhatsAppOrder = useCallback(() => {
+    if (!(product?.stock > 0)) return;
     // Check if product has variants and no variants are selected
     if (productVariants && productVariants.length > 0) {
       const hasSelectedVariants = Object.values(selectedVariants).some(
@@ -1320,8 +1326,19 @@ const SingleProduct = () => {
 
   // Now do early returns
   if (loading) return <SingleProductSkeleton />;
-  if (!product)
-    return <div className="py-20 text-center">Product not found!</div>;
+  if (error === "unavailable") return (
+    <div role="alert" className="py-20 text-center">
+      <p>We couldn't load this product. Please try again.</p>
+      <button className="mt-3 underline" onClick={fetchProduct}>Try again</button>
+    </div>
+  );
+  if (!product) return (
+    <div className="py-20 text-center">
+      <p>This product is no longer available at this link.</p>
+      <Link className="text-blue-600 underline" to="/shop">Browse the shop</Link>
+    </div>
+  );
+  const soldOut = !(product.stock > 0);
   if (!schemaData) return null;
 
   return (
@@ -1525,6 +1542,11 @@ const SingleProduct = () => {
             {product?.title || "Product Title"}
           </motion.h1>
 
+          {soldOut && (
+            <div role="status" className="mt-2 w-fit rounded-md bg-red-50 px-3 py-2 font-semibold text-red-800">
+              Out of Stock
+            </div>
+          )}
           {product.warrantyMonths > 0 && (
             <div className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-sm font-semibold text-emerald-800">
               <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -2127,27 +2149,27 @@ const SingleProduct = () => {
             <div className="hidden lg:flex flex-col w-full gap-4 lg:flex-row lg:justify-start">
               <motion.button
                 type="button"
-                disabled={product?.stock <= 0} onClick={handleByNow}
-                className="w-full px-6 py-2 text-sm font-bold text-center text-white no-underline bg-primary/80 lg:text-base lg:w-auto lg:flex-2 hover:bg-primary"
+                disabled={soldOut} onClick={handleByNow}
+                className="disabled:cursor-not-allowed disabled:opacity-50 disabled:grayscale w-full px-6 py-2 text-sm font-bold text-center text-white no-underline bg-primary/80 lg:text-base lg:w-auto lg:flex-2 hover:bg-primary"
                 whileHover={{ scale: 1.03, opacity: 0.95 }}
                 whileTap={{ scale: 0.98 }}
               >
-                {product?.stock <= 0 ? 'Sold Out' : 'Cash on Delivery'}
+                {'Cash on Delivery'}
               </motion.button>
               <motion.button
                 type="button"
-                disabled={product?.stock <= 0} onClick={handleAddToCart}
-                className="flex items-center justify-center w-full gap-1 px-6 py-2 text-sm font-bold text-primary no-underline bg-secondary/80 lg:w-auto lg:text-base hover:bg-secondary"
+                disabled={soldOut} onClick={handleAddToCart}
+                className="disabled:cursor-not-allowed disabled:opacity-50 disabled:grayscale flex items-center justify-center w-full gap-1 px-6 py-2 text-sm font-bold text-primary no-underline bg-secondary/80 lg:w-auto lg:text-base hover:bg-secondary"
                 whileHover={{ scale: 1.03, opacity: 0.95 }}
                 whileTap={{ scale: 0.98 }}
               >
                 <TiShoppingCart className="text-xl animate-spin-pause" />
-                {product?.stock <= 0 ? 'Sold Out' : 'Add to Cart'}
+                {'Add to Cart'}
               </motion.button>
             </div>
             <motion.button
-              disabled={product?.stock <= 0} onClick={handleWhatsAppOrder}
-              className="hidden lg:flex items-center justify-center w-full gap-2 px-8 py-2 my-3 text-base font-bold text-white bg-[#25CC64] sm:w-auto lg:w-[23rem] hover:bg-green-800 lg:text-xl"
+              disabled={soldOut} onClick={handleWhatsAppOrder}
+              className="disabled:cursor-not-allowed disabled:opacity-50 disabled:grayscale hidden lg:flex items-center justify-center w-full gap-2 px-8 py-2 my-3 text-base font-bold text-white bg-[#25CC64] sm:w-auto lg:w-[23rem] hover:bg-green-800 lg:text-xl"
               whileHover={{ scale: 1.03, backgroundColor: "#218B00" }}
               whileTap={{ scale: 0.98 }}
             >
@@ -2339,27 +2361,27 @@ const SingleProduct = () => {
           <div className="flex gap-2">
             <motion.button
               type="button"
-              disabled={product?.stock <= 0} onClick={handleByNow}
-              className="flex-1 px-4 py-3 text-sm font-bold text-center text-white no-underline bg-primary md:bg-primary/90 hover:bg-primary "
+              disabled={soldOut} onClick={handleByNow}
+              className="disabled:cursor-not-allowed disabled:opacity-50 disabled:grayscale flex-1 px-4 py-3 text-sm font-bold text-center text-white no-underline bg-primary md:bg-primary/90 hover:bg-primary "
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              {product?.stock <= 0 ? 'Sold Out' : 'Cash On Delivery'}
+              {'Cash On Delivery'}
             </motion.button>
             <motion.button
               type="button"
-              disabled={product?.stock <= 0} onClick={handleAddToCart}
-              className="flex items-center justify-center flex-1 gap-1 px-4 py-3 text-sm font-bold text-primary no-underline bg-secondary md:bg-secondary/90 hover:bg-secondary "
+              disabled={soldOut} onClick={handleAddToCart}
+              className="disabled:cursor-not-allowed disabled:opacity-50 disabled:grayscale flex items-center justify-center flex-1 gap-1 px-4 py-3 text-sm font-bold text-primary no-underline bg-secondary md:bg-secondary/90 hover:bg-secondary "
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
               <TiShoppingCart className="text-lg" />
-              {product?.stock <= 0 ? 'Sold Out' : 'Add to Cart'}
+              {'Add to Cart'}
             </motion.button>
           </div>
           <motion.button
-            disabled={product?.stock <= 0} onClick={handleWhatsAppOrder}
-            className="flex items-center justify-center w-full gap-2 px-4 py-3 text-sm font-bold text-white bg-green-600 md:bg-[#25CC64] hover:bg-green-800 "
+            disabled={soldOut} onClick={handleWhatsAppOrder}
+            className="disabled:cursor-not-allowed disabled:opacity-50 disabled:grayscale flex items-center justify-center w-full gap-2 px-4 py-3 text-sm font-bold text-white bg-green-600 md:bg-[#25CC64] hover:bg-green-800 "
             whileHover={{ scale: 1.02, backgroundColor: "#218B00" }}
             whileTap={{ scale: 0.98 }}
           >
