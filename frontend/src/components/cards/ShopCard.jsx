@@ -11,7 +11,7 @@ import { AiOutlineLoading } from "react-icons/ai";
 import useFacebookPixel from "../../hooks/useFacebookPixel";
 import useTikTokPixel from "../../hooks/useTikTokPixel";
 
-const ShopCard = ({ product }) => {
+const ShopCard = ({ product, priority=false }) => {
   const dispatch = useDispatch();
   const navigateTo = useNavigate();
   const { user } = useSelector((state) => state.auth);
@@ -30,7 +30,7 @@ const ShopCard = ({ product }) => {
   const id = product._id;
   const [isHovered, setIsHovered] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [imgLoaded, setImgLoaded] = useState(false);
+
   const { track } = useFacebookPixel();
   const { track: trackTikTok } = useTikTokPixel();
 
@@ -355,15 +355,11 @@ const ShopCard = ({ product }) => {
           <div className="relative w-full aspect-square bg-gray-50" style={{ aspectRatio: '1 / 1' }}>
             <motion.img
               className="absolute inset-0 w-full h-full object-contain transition-transform"
-              src={
-                imgLoaded
-                  ? getOptimizedImageUrl(isHovered && images[1] ? getImageUrl(images[1]) : getImageUrl(images[0]))
-                  : "/loadingCard.png"
-              }
-              srcSet={imgLoaded ? getOptimizedSrcSet(isHovered && images[1] ? getImageUrl(images[1]) : getImageUrl(images[0])) : undefined}
+              src={getOptimizedImageUrl(isHovered && images[1] ? getImageUrl(images[1]) : getImageUrl(images[0]))}
+              srcSet={getOptimizedSrcSet(isHovered && images[1] ? getImageUrl(images[1]) : getImageUrl(images[0]))}
               sizes="(max-width: 768px) 50vw, 200px"
               alt={product.title}
-              loading="lazy"
+              loading={priority?'eager':'lazy'} fetchpriority={priority?'high':'auto'}
               width={200}
               height={200}
               decoding="async"
@@ -374,8 +370,8 @@ const ShopCard = ({ product }) => {
                 transformOrigin: 'center center',
                 willChange: 'transform'
               }}
-              onLoad={() => setImgLoaded(true)}
-              onError={() => setImgLoaded(false)}
+
+
             />
           </div>
         </Link>

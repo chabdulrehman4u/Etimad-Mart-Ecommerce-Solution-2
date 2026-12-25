@@ -172,7 +172,6 @@ const Home = () => {
         {/* Performance optimizations */}
         <link rel="dns-prefetch" href="https://res.cloudinary.com" />
         <link rel="preconnect" href="https://res.cloudinary.com" crossOrigin="anonymous" />
-        <link rel="preload" as="image" href="/customBanner1.webp" fetchpriority="high" />
 
         {/* Font optimizations */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />

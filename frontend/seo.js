@@ -15,3 +15,10 @@ export const trailSchema=crumbs=>({'@context':'https://schema.org','@type':'Brea
 export const canonical=()=>origin+(location.pathname.replace(/\/+$/,'')||'/')
 export const json=value=>JSON.stringify(value).replaceAll('<','\\u003c')
 
+
+export function withFaqs(p){
+ const faqs=[...(p.faqs||[])]
+ if(p.warrantyMonths)faqs.push({question:'How long is the warranty on '+p.title+'?',answer:'The warranty period is '+p.warrantyMonths+' months.'})
+ if(p.stock===0)faqs.push({question:'Can I order '+p.title+' now?',answer:'This item is out of stock. Ordering will be available when stock returns.'})
+ return {...p,faqs}
+}

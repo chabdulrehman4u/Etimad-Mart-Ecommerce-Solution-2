@@ -1,5 +1,5 @@
 import {Breadcrumbs} from '../../components/Seo';
-import {productTitle,summary,price as publicPrice} from '../../../seo';
+import {productTitle,summary,price as publicPrice,withFaqs} from '../../../seo';
 import { AnimatePresence, motion } from "framer-motion";
 import React, {
   lazy,
@@ -592,7 +592,7 @@ const SingleProduct = () => {
       const response = await getProductBySlug(slug, { regionId });
       if (id !== requestId.current) return;
       if (!response?.product) throw new Error("Missing product response");
-      setProduct(response.product);
+      setProduct(withFaqs(response.product));
       setOriginalPrice(
         response?.product?.salePrice || response?.product?.price
       );
@@ -1428,7 +1428,7 @@ const SingleProduct = () => {
                 }}
               >
                 <img
-                  ref={imageRef}
+                  ref={imageRef} fetchpriority="high"
                   src={selectedImage || "https://via.placeholder.com/500"}
                   alt={getImageAlt(selectedImage)}
                   width="1000"

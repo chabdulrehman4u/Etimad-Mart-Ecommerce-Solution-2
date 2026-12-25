@@ -1,7 +1,7 @@
-﻿import {origin,address,homeTitle,price,summary,productTitle,productSchema,listSchema,trailSchema,business,json} from '../seo.js'
+﻿import {withFaqs,origin,address,homeTitle,price,summary,productTitle,productSchema,listSchema,trailSchema,business,json} from '../seo.js'
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const link=(name,path)=>'<a href="'+esc(path)+'">'+esc(name)+'</a>'
-const image=p=>'<img width="240" height="240" style="object-fit:contain" src="'+esc(p.images[0]?.url)+'" alt="'+esc(p.title)+'">'
+const image=(p,primary=false)=>'<img width="240" height="240" style="object-fit:contain" '+(primary?'fetchpriority="high"':'loading="lazy"')+' src="'+esc(primary?p.images[0]?.url:p.images[0]?.url?.replace(/(\/ims-images\/[^?]+\?.*)$/,'$1&f_auto&q_auto&dpr=auto&w=400&h=400&c_fill'))+'" alt="'+esc(p.title)+'">'
 const cost=p=>'<p>Rs. '+esc(price(p))+' · '+(p.stock>0?'In Stock':'Out of Stock')+'</p>'
 export function render(shell,d){
  const {path,name,product:p,crumbs,items,post,page,copy}=d
@@ -20,7 +20,9 @@ export function render(shell,d){
  if(path==='/contact')html+='<address>'+esc(address)+' · 0307-1111832</address>'
  if(p){
    schema.push(productSchema(p))
-   html+=image(p)+cost(p)+'<p>'+esc(p.description)+'</p>'
+   const {faqs}=withFaqs(p)
+   if(faqs.length) schema.push({'@context':'https://schema.org','@type':'FAQPage',mainEntity:faqs.map(f=>({'@type':'Question',name:f.question,acceptedAnswer:{'@type':'Answer',text:f.answer}}))})
+   html+=image(p,true)+cost(p)+'<p>'+esc(p.description)+'</p>'+faqs.map(f=>'<details><summary>'+esc(f.question)+'</summary>'+esc(f.answer)+'</details>').join('')
  }else if(post){
    schema.push({'@context':'https://schema.org','@type':'Article',headline:name,datePublished:post.publishedAt,image:post.featuredImage||img,author:{'@type':'Person',name:post.author},mainEntityOfPage:url})
    html+='<article>'+esc(post.content)+'</article>'+link('Shop products','/shop')
@@ -40,6 +42,7 @@ export function render(shell,d){
  }
  let head='<title>'+esc(title)+'</title><link rel="canonical" href="'+esc(url)+'"><meta name="description" content="'+esc(desc)+'">'
  for(const [k,v] of Object.entries(tags))head+='<meta property="'+k+'" content="'+esc(v)+'">'
+ if(d.hero?.startsWith('https://res.cloudinary.com/'))head+='<link rel="preload" as="image" media="(max-width: 640px)" fetchpriority="high" href="'+esc(d.hero+(d.hero.includes('?')?'&':'?')+'f_auto&q_auto:eco&dpr=auto&w=480&h=170&c=fit&fl=force_strip')+'">'
  head+=schema.map(s=>'<script type="application/ld+json">'+json(s)+'</script>').join('')
  return shell.replace(/<title>[^<]*<\/title>|<meta (?:name="(?:description|twitter:[^"]+)"|property="og:[^"]+")[^>]*>/gi,'')
    .replace('</head>',()=>head.replace(/<(meta|link|script) /g,'<$1 data-rh="true" ')+'</head>')

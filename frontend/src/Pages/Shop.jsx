@@ -412,8 +412,8 @@ const Shop = () => {
                             </div>
                         ) : products.length > 0 ? (
                             <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-4 gap-2 md:gap-4">
-                                {products.map((product) => (
-                                    <ShopCard key={product._id} product={product} />
+                                {products.map((product,index) => (
+                                    <ShopCard priority={index<2} key={product._id} product={product} />
                                 ))}
                             </div>
                         ) : (

@@ -120,7 +120,7 @@ const Categories = React.memo(() => {
                                 `${getOptimizedImageUrl(category?.Image || category?.image || category?.img, 144, 144)} 144w`,
                             ].join(', ')}
                             sizes="(min-width: 1024px) 144px, (min-width: 768px) 96px, 80px"
-                            alt={category?.alt}
+                            alt={category?.alt || category.name}
                             className="object-cover w-full h-full transform transition-transform duration-300 ease-in-out motion-safe:md:group-hover:scale-105"
                             loading={index < eagerCount ? 'eager' : 'lazy'}
                             decoding="async"

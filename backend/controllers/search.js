@@ -143,6 +143,7 @@ const liveSearch = async (req, res) => {
                     slug: 1,
                     price: 1,
                     salePrice: 1,
+                    stock: 1,
                     averageRating: 1,
                     images: 1,
                     variants: 1,

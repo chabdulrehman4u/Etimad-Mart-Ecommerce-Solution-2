@@ -52,6 +52,8 @@ test('IMS storefront HTTP routes',async t=>{
   const xml=await api.get('/sitemap.xml').expect(200);
   assert.match(xml.text,/product\/clipper/);
   assert.doesNotMatch(xml.text,/\/(login|cart|signup)</);
+  const scaled=await api.get('/api/v1/ims-images/'+insertedId+'/primary?w=200&v=1').expect(200);
+  assert.equal((await require('sharp')(scaled.body).metadata()).width,200);
   const Order=require('../models/order');
   const order=new Order({shippingAddress:{fullName:'Test',streetAddress:'Test',city:'Test',mobile:'03001234567'},
     cartSummary:[{product:insertedId,count:2,price:20}],totalPrice:290,deliveryCharges:250});

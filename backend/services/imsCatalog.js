@@ -144,8 +144,10 @@ function mount(app){
     try{
       const original=await image(await inventoryDatabase(),req.params.id,req.params.key);
       if(!original)return res.sendStatus(404);
-      const b=await publicPhoto(original);
-      res.set('Cross-Origin-Resource-Policy','cross-origin').set('Cache-Control','no-store').type(b[0]===255?'image/jpeg':'image/webp').send(b);
+      const width=Number(req.query.w);
+      const small=[80,96,144,200,240,320,400,480].includes(width);
+      const b=small?await require('sharp')(original).rotate().resize(width,width,{fit:'inside',withoutEnlargement:true}).webp({quality:80}).toBuffer():await publicPhoto(original);
+      res.set('Cross-Origin-Resource-Policy','cross-origin').set('Cache-Control',req.query.v?'public, max-age=300':'no-store').type(b[0]===255?'image/jpeg':'image/webp').send(b);
     }catch{return res.sendStatus(503)}
   });
   app.use(async(req,res,next)=>{

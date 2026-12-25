@@ -37,6 +37,7 @@ router.get('/view',async(req,res,next)=>{
  const data={path,crumbs,items:[]};
  const filter={};
  let limit=24;
+ if(path==='/')data.hero=(await require('../models/banner').findOne({isActive:true},'image alt').lean())?.image;
  if(kind==='category'){
  const cat=await Category.findOne({slug:key}).lean();
  if(!cat)return res.json({redirect:'/shop'});
@@ -78,9 +79,9 @@ router.get('/view',async(req,res,next)=>{
  return res.json({...data,name:page?.title||'Contact Etimad Mart',page:{body:plain(page?.content),description:page?.metaDescription}});
  }else{
  data.name=kind?'Shop':'Trimmers, Grooming & Beauty Products Online in Pakistan';
- if(!kind)limit=12;
+ if(!kind)limit=12;else limit=16;
  }
- data.items=await Product.find(filter,'title slug price salePrice stock images').sort({featured:-1,_id:1}).limit(limit).lean();
+ data.items=await Product.find(filter,'title slug price salePrice stock images').sort(kind==='shop'?{createdAt:-1}:{featured:-1,_id:1}).limit(limit).lean();
  for(const p of data.items)p.images=p.images.slice(0,1);
  res.json(data);
  }catch(e){next(e)}

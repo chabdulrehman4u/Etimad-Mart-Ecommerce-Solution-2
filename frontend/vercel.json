@@ -1,6 +1,13 @@
 {
   "routes": [
     {
+      "src": "/contact-us/?",
+      "status": 301,
+      "headers": {
+        "Location": "/contact"
+      }
+    },
+    {
       "src": "/category/(?:trimmers-and-shavers|grooming)/?",
       "status": 301,
       "headers": {
@@ -52,7 +59,7 @@
       "dest": "/api/seo?route="
     },
     {
-      "src": "/((?:shop|blogs|contact|about|privacy-policy|terms-and-conditions|refund-policy|shipping-policy|return-policy|(?:product|products|category|brand|blogs)/[a-zA-Z0-9/-]+))/?",
+      "src": "/((?:shop|blogs|contact|about|privacy-policy|terms-and-conditions|glupatone-whitening-cream-emulsion|refund-policy|shipping-policy|return-policy|(?:product|products|category|brand|blogs)/[a-zA-Z0-9/-]+))/?",
       "dest": "/api/seo?route=$1"
     },
     {

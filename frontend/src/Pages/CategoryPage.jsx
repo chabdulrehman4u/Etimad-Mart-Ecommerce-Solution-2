@@ -464,8 +464,8 @@ const CategoryPage = () => {
             <>
               <div className="max-w-full grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2">
                 {products.length > 0 ? (
-                  products.map((product) => (
-                    <ShopCard key={product._id} product={product} />
+                  products.map((product,index) => (
+                    <ShopCard priority={index<2} key={product._id} product={product} />
                   ))
                 ) : (
                   <p className="text-gray-500">No products found.</p>

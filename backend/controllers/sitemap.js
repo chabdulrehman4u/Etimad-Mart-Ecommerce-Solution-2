@@ -9,7 +9,7 @@ const generateSitemap = async (req, res) => {
         const hostname='https://etimadmart.com';
         const links=[{url:'/'},{url:'/shop'},{url:'/blogs'},{url:'/contact'}];
         const pages=await require('../models/dynamicPage').find({isPublished:true},'slug').lean();
-        for(const p of pages)if(/^[a-z0-9-]+$/.test(p.slug)&&! /^(admin|login|signup|cart|checkout|account|order-history|search|edit-product|add-product)/.test(p.slug)&&!links.some(l=>l.url==='/'+p.slug))links.push({url:'/'+p.slug});
+        for(const p of pages)if(/^[a-z0-9-]+$/.test(p.slug)&&p.slug!=='contact-us'&&! /^(admin|login|signup|cart|checkout|account|order-history|search|edit-product|add-product)/.test(p.slug)&&!links.some(l=>l.url==='/'+p.slug))links.push({url:'/'+p.slug});
         for(const post of await require('../models/blog').find({isPublished:true},'slug publishedAt'))links.push({url:'/blogs/'+post.slug,lastmod:post.publishedAt});
         for(const b of await require('../models/brand').find({},'slug'))links.push({url:'/brand/'+b.slug});
         
