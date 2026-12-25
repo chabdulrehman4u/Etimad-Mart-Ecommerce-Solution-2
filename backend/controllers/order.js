@@ -1,3 +1,4 @@
+const modelWrite = require("../utils/modelStock");
 const mongoose = require("mongoose");
 const Order = require("../models/order");
 const Product = require("../models/product");
@@ -72,6 +73,7 @@ const creatOrder = async (req, res) => {
       }
     }
 
+    const modelWrites = new Map();
     // Validate stock and product existence before proceeding
     for (const item of cartSummary) {
       const pId = item.productId || item.product || item._id;
@@ -92,6 +94,12 @@ const creatOrder = async (req, res) => {
           error: `Product not found: ${pId}`
         });
       }
+      const write = modelWrite(product,item);
+      if (write) {
+        modelWrites.set(item,write);
+        const sku = item.selectedVariants[0].values[0];
+        item.title = sku + " Kemei 3-in-1 Grooming Kit";
+      }
       if (product.stock < Number(item.count || 1)) {
         return res.status(400).json({
           success: false,
@@ -103,6 +111,7 @@ const creatOrder = async (req, res) => {
 
     // Update product stock and sold count using bulkWrite
     const bulkOperations = cartSummary.map((item) => {
+      if (modelWrites.has(item)) return modelWrites.get(item);
       const pId = item.productId || item.product || item._id;
       return {
         updateOne: {
@@ -117,7 +126,7 @@ const creatOrder = async (req, res) => {
       };
     });
 
-    if (bulkOperations.length > 0) {
+    if (!modelWrites.size && bulkOperations.length > 0) {
       await Product.bulkWrite(bulkOperations);
     }
 
@@ -187,7 +196,18 @@ const creatOrder = async (req, res) => {
       orderShortId,
     });
 
-    const savedOrder = await newOrder.save();
+    let savedOrder;
+    if (modelWrites.size) {
+      await mongoose.connection.transaction(async session => {
+        const result = await Product.bulkWrite(bulkOperations, {session});
+        if (result.matchedCount !== bulkOperations.length) {
+          throw Object.assign(new Error("Stock changed. Please review your cart."), {status:409});
+        }
+        savedOrder = await newOrder.save({session});
+      });
+    } else {
+      savedOrder = await newOrder.save();
+    }
 
     // Real-Time Bridge: Automatically sync order to Etimad Suite IMS Single Dashboard
     try {
@@ -359,6 +379,7 @@ const creatOrder = async (req, res) => {
       // Don't fail the order creation if admin notifications fail
     }
   } catch (error) {
+    if (error.status === 409) return res.status(409).json({success:false,message:error.message});
     console.error("Error creating order:", error);
     res.status(500).json({
       error: "Failed to create order",

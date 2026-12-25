@@ -15,6 +15,7 @@ const variantValueSchema = new mongoose.Schema({
         default: "",
         trim: true,
     },
+    stock: { type: Number, min: 0, validate: Number.isSafeInteger },
     price: Number
 });
 

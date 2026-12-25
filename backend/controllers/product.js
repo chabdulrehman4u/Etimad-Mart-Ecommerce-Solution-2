@@ -392,7 +392,7 @@ const updateProduct = async (req, res) => {
         }
 
         // Handle optional slug update
-        if (slug !== undefined) {
+        if (slug !== undefined && product.slug !== "kemei-6331-3in1-trimmer") {
             const oldSlug = product.slug;
             const newSlug = generateSlug(title, slug); // Pass title for fallback in case of empty slug
             if (oldSlug && oldSlug !== newSlug) {
@@ -665,7 +665,8 @@ const updateProduct = async (req, res) => {
         product.brand = brandId;
         product.tags = tagIds.length > 0 ? tagIds : product.tags;
         product.images = updatedImages;
-        product.variants = updatedVariants;
+        // Stock belongs to inventory, never replace it with a stale edit form.
+        if (product.slug !== "kemei-6331-3in1-trimmer") product.variants = updatedVariants;
         product.volumeTiers = updatedVolumeTiers;
         product.metaDescription = metaDescription || product.metaDescription;
         if (parsedFaqs !== null) {
