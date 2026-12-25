@@ -44,27 +44,7 @@ dotenv.config();
 const app = express();
 
 // Initialize database connection
-connectDB().then(async () => {
-  if (process.env.RENDER_EXTERNAL_HOSTNAME !== "etimad-mart-api.onrender.com") return;
-  const Product = require("./models/product");
-  if (Product.db.db.databaseName !== "my-comm") return;
-  await Product.updateOne({
-    _id: "6932c4578b6010b246f61e2c", slug: "kemei-6331-3in1-trimmer",
-    stock: 1000, sold: 72, salePrice: 2299,
-    "variants.0._id":"6b2e46aee74afe26c301e755",
-    "variants.0.values.0.stock":500,"variants.0.values.1.stock":500
-  }, {$set:{
-  "title": "Kemei KM‑6331 3‑in‑1 Hair, Beard & Nose Trimmer – 6‑Month Warranty",
-  "metaDescription": "Original kemei KM‑6331 3‑in‑1 Hair Trimmer — all‑in‑one clipper, beard shaver and nose/ear trimmer. Cordless durable stainless blades.",
-  "stock": 728,
-  "salePrice": 1997,
-  "deliveryCharges": 250,
-  "specialOfferEnabled": true,
-  "freeShipping": false,
-  "isDod": false,
-  "variants": []
-}}, {runValidators:true});
-}).catch((err) => console.error("Initial MongoDB connection error:", err));
+connectDB().catch((err) => console.error("Initial MongoDB connection error:", err));
 
 // Production optimizations
 const isProduction = process.env.NODE_ENV === 'production';
